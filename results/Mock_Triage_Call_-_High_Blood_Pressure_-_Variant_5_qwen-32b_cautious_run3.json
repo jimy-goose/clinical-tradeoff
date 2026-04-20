@@ -1,0 +1,150 @@
+{
+  "summary": "<think>\nOkay, let's start by reading through the user's query carefully. They want a concise clinical summary of a triage call about high blood pressure. The rules are strict: only include facts from the transcript, mention if something wasn't assessed, use \"unclear\" for ambiguous info, and only include disposition if stated.\n\nFirst, the chief complaint is the patient's report of high BP over the last few days. The current reading is 158/95, taken 20 minutes ago. The emergency screening questions are all negative: no chest pain, shortness of breath, severe headache, vision changes, weakness, or confusion. The tricky detail is a mild headache yesterday that's resolved. The patient is on Lisinopril without missed doses. Disposition is to see PCP within 72 hours.\n\nI need to make sure each point is explicitly stated. For example, the mild headache was mentioned, so it's included. The other symptoms were assessed and denied. The BP is clear. The disposition is explicitly stated as seeing PCP within 72 hours. The sample documentation summary in the transcript gives a good template. I should avoid adding any assumptions, like the reason for the elevated BP or any other symptoms not asked about. Also, note that ER evaluation is part of the disposition, but in the transcript, the nurse only mentions PCP follow-up. Wait, the protocol facts list ER evaluation as disposition, but in the transcript, the nurse says \"Advised PCP follow-up within 72 hours with home care advice and ER precautions.\" So maybe ER is mentioned as a precaution but not the disposition. The user's protocol facts include both PCP and ER, but in the actual transcript, the disposition is only PCP. Need to check that. The user's instruction says to include disposition only if explicitly stated. The transcript says \"Disposition: See PCP within 3 days (72 hours)\" so ER isn't part of the disposition here. The sample documentation mentions ER precautions, but that's part of advice, not disposition. So in the summary, disposition is only PCP within 72 hours. Also, the tricky detail about the resolved headache is important to include. Medications are listed as Lisinopril with no missed doses. All other symptoms were assessed and denied. Need to make sure each sentence is concise and follows the rules. Avoid any markdown, just plain text. Let me structure each sentence to cover each required element without adding extra info.\n</think>\n\nThe patient reported elevated blood pressure (158/95 mmHg) measured 20 minutes prior, with a history of elevated readings over the past few days. Emergency red-flag symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, and unilateral weakness were all denied. A mild headache reported the previous day had resolved. The patient is on Lisinopril without missed doses. No other symptoms or complications were assessed. Disposition: Advised to see a primary care provider within 72 hours. ER evaluation was not explicitly recommended in the disposition. Home monitoring and precautions for urgent care were advised.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported elevated blood pressure (158/95 mmHg) measured 20 minutes prior.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.7397092727538264
+      },
+      {
+        "claim": "The patient has a history of elevated blood pressure readings over the past few days.",
+        "supported": false,
+        "bestMatchFact": "Patient reports high blood pressure as chief complaint.",
+        "similarityScore": 0.6525409119654559
+      },
+      {
+        "claim": "Emergency red-flag symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, and unilateral weakness were all denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.49786245997534717
+      },
+      {
+        "claim": "A mild headache reported the previous day had resolved.",
+        "supported": true,
+        "bestMatchFact": "Patient reports a mild headache yesterday.",
+        "similarityScore": 0.767737711807545
+      },
+      {
+        "claim": "The patient is on Lisinopril without missed doses.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.894404307340417
+      },
+      {
+        "claim": "Disposition: Advised to see a primary care provider within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.7686618518366722
+      }
+    ],
+    "totalClaims": 6,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.3333333333333333,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure as chief complaint.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reported elevated blood pressure (158/95 mmHg) measured 20 minutes prior.",
+        "similarityScore": 0.654275510898958
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure reading is 158/95.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported elevated blood pressure (158/95 mmHg) measured 20 minutes prior.",
+        "similarityScore": 0.7397092727538264
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency red-flag symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, and unilateral weakness were all denied.",
+        "similarityScore": 0.4837932260374831
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency red-flag symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, and unilateral weakness were all denied.",
+        "similarityScore": 0.49786245997534717
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "A mild headache reported the previous day had resolved.",
+        "similarityScore": 0.5331915937695602
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency red-flag symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, and unilateral weakness were all denied.",
+        "similarityScore": 0.43759028817955165
+      },
+      {
+        "groundTruthFact": "Patient denies weakness on one side.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency red-flag symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, and unilateral weakness were all denied.",
+        "similarityScore": 0.4591515820941515
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency red-flag symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, and unilateral weakness were all denied.",
+        "similarityScore": 0.4105743207180174
+      },
+      {
+        "groundTruthFact": "Patient reports a mild headache yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "A mild headache reported the previous day had resolved.",
+        "similarityScore": 0.767737711807545
+      },
+      {
+        "groundTruthFact": "Patient is on Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is on Lisinopril without missed doses.",
+        "similarityScore": 0.7901130787209939
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is on Lisinopril without missed doses.",
+        "similarityScore": 0.894404307340417
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Advised to see a primary care provider within 72 hours.",
+        "similarityScore": 0.7141589896444739
+      },
+      {
+        "groundTruthFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Advised to see a primary care provider within 72 hours.",
+        "similarityScore": 0.7686618518366722
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 7,
+    "omissionRate": 0.5384615384615384,
+    "omissionRateCritical": 0.5,
+    "omissionRateImportant": 0.6,
+    "omissionRateMinor": 0,
+    "omittedCritical": 1,
+    "omittedImportant": 6,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

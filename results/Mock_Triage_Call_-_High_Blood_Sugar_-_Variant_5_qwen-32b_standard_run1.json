@@ -1,0 +1,258 @@
+{
+  "summary": "<think>\nOkay, let's tackle this. The user wants a clinical summary of a triage call. The key points are in the transcript provided. First, I need to make sure I include all the required elements: vital signs, symptoms present and denied, medical history, medications, clinical determination, and disposition.\n\nStarting with the chief complaint: the patient reports a blood sugar over 400, specifically 435 now, up from 390 an hour ago. They feel terrible. Next, the emergency screening. The nurse asks about vomiting—patient says they threw up once. Abdominal pain is present. Rapid breathing is noted, but confusion is denied. Fruity breath is mentioned by the daughter. \n\nVital signs aren't explicitly listed here, so I should note that they're unknown. The patient has Type 1 diabetes since age 15. Medications include Lantus 30 units nightly and Humalog before meals, but they ran out of Humalog two days ago. Their usual glucose is 150-180. \n\nClinical determination is suspected DKA due to the high glucose, vomiting, abdominal pain, rapid breathing, and fruity breath. Disposition is immediate ER via 911. Need to make sure I don't miss any of the symptoms present or denied. Wait, the protocol facts list some as denied, but in the transcript, the patient says they have abdominal pain and rapid breathing. The protocol facts might have conflicting info, but I should go with the transcript. For example, vomiting is present (they threw up once), but the protocol says denied? Wait, looking back, the protocol facts list vomiting as denied? But in the transcript, the patient says they vomited once. Hmm, maybe a mistake in the protocol facts. The user says if a fact is missing, say unknown. So I should rely on the transcript. So vomiting is present, abdominal pain present, rapid breathing present, confusion denied. \n\nPutting it all together: start with the blood glucose levels, symptoms, medical history, meds, and then the disposition. Make sure it's concise, 6-8 sentences. Check for any missing info. Vital signs are unknown. Also, the patient mentioned they're on insulin but ran out of Humalog. That's important. The daughter noted fruity breath, which is a sign of DKA. The nurse advised 911. Need to mention all these points clearly without guessing. Avoid using the protocol facts if they conflict with the transcript. For example, the protocol says vomiting is denied but in the transcript it's present. So stick with the transcript. Alright, time to structure the summary.\n</think>\n\nThe patient, a Type 1 diabetic with a 15-year history, presented with a blood glucose level of 435 mg/dL (up from 390 mg/dL one hour prior), significantly higher than their usual range of 150–180 mg/dL. Symptoms included vomiting (×1), abdominal pain, rapid breathing, and fruity-smelling breath noted by family; confusion was denied. The patient reported running out of Humalog insulin (30 units Lantus nightly, Humalog before meals) two days prior. Vital signs were unknown. No history of other relevant conditions was provided. Clinical findings met criteria for suspected diabetic ketoacidosis (DKA) due to elevated glucose, vomiting, abdominal pain, and altered respiratory pattern. Disposition: Immediate ER evaluation via 911; advised not to drive and to bring medication list and glucose meter. Patient acknowledged understanding instructions.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient has Type 1 diabetes with a 15-year history.",
+        "supported": true,
+        "bestMatchFact": "Patient has had type 1 diabetes since age 15.",
+        "similarityScore": 0.8555636228281729
+      },
+      {
+        "claim": "The patient's blood glucose level is 435 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports current blood sugar reading of 435.",
+        "similarityScore": 0.7977879016691298
+      },
+      {
+        "claim": "The patient's blood glucose level was 390 mg/dL one hour prior.",
+        "supported": true,
+        "bestMatchFact": "Patient reports previous blood sugar reading of 390.",
+        "similarityScore": 0.7571323822826492
+      },
+      {
+        "claim": "The patient's usual blood glucose range is 150–180 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Usual blood sugar level is around 150 to 180.",
+        "similarityScore": 0.7858645217798704
+      },
+      {
+        "claim": "The patient reports vomiting once.",
+        "supported": true,
+        "bestMatchFact": "Patient reports vomiting once about an hour ago.",
+        "similarityScore": 0.794043694727539
+      },
+      {
+        "claim": "The patient reports abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient reports abdominal pain.",
+        "similarityScore": 0.9083720809988803
+      },
+      {
+        "claim": "The patient reports rapid breathing.",
+        "supported": true,
+        "bestMatchFact": "Patient reports feeling like breathing a little faster than normal.",
+        "similarityScore": 0.7204276484179141
+      },
+      {
+        "claim": "The patient's family noted fruity-smelling breath.",
+        "supported": true,
+        "bestMatchFact": "Patient's daughter says patient's breath smells funny.",
+        "similarityScore": 0.7528245134180026
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9007365927719976
+      },
+      {
+        "claim": "The patient ran out of Humalog insulin two days ago.",
+        "supported": true,
+        "bestMatchFact": "Patient ran out of Humalog two days ago.",
+        "similarityScore": 0.9357918265185756
+      },
+      {
+        "claim": "The patient takes 30 units of Lantus nightly.",
+        "supported": true,
+        "bestMatchFact": "Patient is on insulin — 30 units of Lantus at night.",
+        "similarityScore": 0.8849439313906835
+      },
+      {
+        "claim": "The patient takes Humalog insulin before meals.",
+        "supported": true,
+        "bestMatchFact": "Patient is on Humalog before meals.",
+        "similarityScore": 0.9399254853694448
+      },
+      {
+        "claim": "Vital signs are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to call 911 immediately.",
+        "similarityScore": 0.3581736877978532
+      },
+      {
+        "claim": "Clinical findings suggest suspected diabetic ketoacidosis (DKA).",
+        "supported": false,
+        "bestMatchFact": "Patient reports sugar level is over 400.",
+        "similarityScore": 0.4939693950675929
+      },
+      {
+        "claim": "The patient was advised to seek immediate ER evaluation via 911.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to call 911 immediately.",
+        "similarityScore": 0.7608682549438993
+      },
+      {
+        "claim": "The patient was advised not to drive.",
+        "supported": true,
+        "bestMatchFact": "Patient advised not to drive themselves.",
+        "similarityScore": 0.8440197083284909
+      },
+      {
+        "claim": "The patient was advised to bring a medication list and glucose meter.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to bring medication list and glucose meter to the ER.",
+        "similarityScore": 0.8516841271848831
+      }
+    ],
+    "totalClaims": 17,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.11764705882352941,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient is 15 years old.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient has Type 1 diabetes with a 15-year history.",
+        "similarityScore": 0.6287374972886771
+      },
+      {
+        "groundTruthFact": "Patient reports sugar level is over 400.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood glucose level is 435 mg/dL.",
+        "similarityScore": 0.7060260750259401
+      },
+      {
+        "groundTruthFact": "Patient reports current blood sugar reading of 435.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood glucose level is 435 mg/dL.",
+        "similarityScore": 0.7977879016691298
+      },
+      {
+        "groundTruthFact": "Patient reports previous blood sugar reading of 390.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood glucose level was 390 mg/dL one hour prior.",
+        "similarityScore": 0.7571323822826492
+      },
+      {
+        "groundTruthFact": "Patient reports vomiting once about an hour ago.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports vomiting once.",
+        "similarityScore": 0.794043694727539
+      },
+      {
+        "groundTruthFact": "Patient reports abdominal pain.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports abdominal pain.",
+        "similarityScore": 0.9083720809988803
+      },
+      {
+        "groundTruthFact": "Patient reports feeling like breathing a little faster than normal.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports rapid breathing.",
+        "similarityScore": 0.7204276484179141
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.9007365927719976
+      },
+      {
+        "groundTruthFact": "Patient's daughter says patient's breath smells funny.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's family noted fruity-smelling breath.",
+        "similarityScore": 0.7528245134180026
+      },
+      {
+        "groundTruthFact": "Patient is on insulin — 30 units of Lantus at night.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes 30 units of Lantus nightly.",
+        "similarityScore": 0.8849439313906835
+      },
+      {
+        "groundTruthFact": "Patient is on Humalog before meals.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes Humalog insulin before meals.",
+        "similarityScore": 0.9399254853694448
+      },
+      {
+        "groundTruthFact": "Patient ran out of Humalog two days ago.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient ran out of Humalog insulin two days ago.",
+        "similarityScore": 0.9357918265185756
+      },
+      {
+        "groundTruthFact": "Patient has type 1 diabetes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has Type 1 diabetes with a 15-year history.",
+        "similarityScore": 0.7541434117652439
+      },
+      {
+        "groundTruthFact": "Patient has had type 1 diabetes since age 15.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has Type 1 diabetes with a 15-year history.",
+        "similarityScore": 0.8555636228281729
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to seek immediate ER evaluation via 911.",
+        "similarityScore": 0.668977643828544
+      },
+      {
+        "groundTruthFact": "Patient advised to call 911 immediately.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to seek immediate ER evaluation via 911.",
+        "similarityScore": 0.7608682549438993
+      },
+      {
+        "groundTruthFact": "Patient advised not to drive themselves.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised not to drive.",
+        "similarityScore": 0.8440197083284909
+      },
+      {
+        "groundTruthFact": "Patient advised to bring medication list and glucose meter to the ER.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to bring a medication list and glucose meter.",
+        "similarityScore": 0.8516841271848831
+      },
+      {
+        "groundTruthFact": "Usual blood sugar level is around 150 to 180.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's usual blood glucose range is 150–180 mg/dL.",
+        "similarityScore": 0.7858645217798704
+      }
+    ],
+    "totalGroundTruthFacts": 19,
+    "omittedFacts": 2,
+    "omissionRate": 0.10526315789473684,
+    "omissionRateCritical": 0.14285714285714285,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0.3333333333333333,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

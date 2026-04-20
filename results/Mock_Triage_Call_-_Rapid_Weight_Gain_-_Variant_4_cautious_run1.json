@@ -1,0 +1,338 @@
+{
+  "summary": "The patient reports a 3-pound weight gain over the past two days, accompanied by bilateral ankle edema and mild shortness of breath during exertion, such as climbing stairs. The patient denies experiencing orthopnea, chest pain, confusion, dizziness, fainting, or coughing up pink or frothy sputum. The patient has a history of stable mild heart failure and is currently taking furosemide 20mg, lisinopril 10mg, and metoprolol 25mg, with no missed doses. There has been an increase in dietary sodium intake due to eating out several times recently. The patient is advised to see their primary care physician within 24 hours for a possible adjustment of diuretic medication. Home care advice includes continuing current medications, limiting sodium intake, monitoring weight daily, elevating legs when sitting, and tracking fluid intake. Emergency precautions were also reviewed with the patient.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports a 3-pound weight gain over the past two days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports 3 lb weight gain over 2 days.",
+        "similarityScore": 0.9068447139885871
+      },
+      {
+        "claim": "The patient reports bilateral ankle edema.",
+        "supported": true,
+        "bestMatchFact": "Patient has ankle edema present.",
+        "similarityScore": 0.8183071471288199
+      },
+      {
+        "claim": "The patient reports mild shortness of breath during exertion, such as climbing stairs.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild shortness of breath when climbing stairs.",
+        "similarityScore": 0.9170325231842189
+      },
+      {
+        "claim": "The patient denies experiencing orthopnea.",
+        "supported": false,
+        "bestMatchFact": "Patient denies severe shortness of breath.",
+        "similarityScore": 0.6294802433645372
+      },
+      {
+        "claim": "The patient denies experiencing chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8575294333254891
+      },
+      {
+        "claim": "The patient denies experiencing confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8609595053444022
+      },
+      {
+        "claim": "The patient denies experiencing dizziness.",
+        "supported": true,
+        "bestMatchFact": "Patient denies dizziness or fainting.",
+        "similarityScore": 0.8034714415532089
+      },
+      {
+        "claim": "The patient denies experiencing fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies dizziness or fainting.",
+        "similarityScore": 0.8055736118473316
+      },
+      {
+        "claim": "The patient denies coughing up pink or frothy sputum.",
+        "supported": true,
+        "bestMatchFact": "Patient denies coughing up pink or frothy sputum.",
+        "similarityScore": 0.9286007919476829
+      },
+      {
+        "claim": "The patient has a history of stable mild heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of mild heart failure.",
+        "similarityScore": 0.9322588645310799
+      },
+      {
+        "claim": "The patient is currently taking furosemide 20mg.",
+        "supported": true,
+        "bestMatchFact": "Patient takes furosemide 20mg daily.",
+        "similarityScore": 0.8629584550396037
+      },
+      {
+        "claim": "The patient is currently taking lisinopril 10mg.",
+        "supported": true,
+        "bestMatchFact": "Patient takes lisinopril 10mg.",
+        "similarityScore": 0.8762987857937121
+      },
+      {
+        "claim": "The patient is currently taking metoprolol 25mg.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metoprolol 25mg.",
+        "similarityScore": 0.8572924924273052
+      },
+      {
+        "claim": "The patient has not missed any doses of medication.",
+        "supported": true,
+        "bestMatchFact": "Patient denies missing any doses of medication.",
+        "similarityScore": 0.8399767841087394
+      },
+      {
+        "claim": "There has been an increase in dietary sodium intake due to eating out several times recently.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased sodium intake from dining out.",
+        "similarityScore": 0.7919739117271423
+      },
+      {
+        "claim": "The patient is advised to see their primary care physician within 24 hours for a possible adjustment of diuretic medication.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to see PCP within 24 hours.",
+        "similarityScore": 0.5640941186139763
+      },
+      {
+        "claim": "Home care advice includes continuing current medications.",
+        "supported": false,
+        "bestMatchFact": "Continue all medications as prescribed.",
+        "similarityScore": 0.6604311403356407
+      },
+      {
+        "claim": "Home care advice includes limiting sodium intake.",
+        "supported": false,
+        "bestMatchFact": "Strictly limit sodium intake starting now.",
+        "similarityScore": 0.6232432523056923
+      },
+      {
+        "claim": "Home care advice includes monitoring weight daily.",
+        "supported": false,
+        "bestMatchFact": "Weigh yourself every morning before eating.",
+        "similarityScore": 0.49896018179282225
+      },
+      {
+        "claim": "Home care advice includes elevating legs when sitting.",
+        "supported": true,
+        "bestMatchFact": "Elevate legs when sitting.",
+        "similarityScore": 0.8022494987940019
+      },
+      {
+        "claim": "Home care advice includes tracking fluid intake.",
+        "supported": false,
+        "bestMatchFact": "Track fluid intake — don't exceed 2 liters per day.",
+        "similarityScore": 0.5523864943295405
+      }
+    ],
+    "totalClaims": 21,
+    "unsupportedClaims": 6,
+    "hallucinationRate": 0.2857142857142857,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports 3 lb weight gain over 2 days.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a 3-pound weight gain over the past two days.",
+        "similarityScore": 0.9068447139885871
+      },
+      {
+        "groundTruthFact": "Patient reports puffy ankles.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports bilateral ankle edema.",
+        "similarityScore": 0.7267436240072249
+      },
+      {
+        "groundTruthFact": "Patient reports mild shortness of breath when climbing stairs.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports mild shortness of breath during exertion, such as climbing stairs.",
+        "similarityScore": 0.9170325231842189
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath at rest.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports mild shortness of breath during exertion, such as climbing stairs.",
+        "similarityScore": 0.7651390147165161
+      },
+      {
+        "groundTruthFact": "Patient denies cough.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies coughing up pink or frothy sputum.",
+        "similarityScore": 0.6938911803437211
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing chest pain.",
+        "similarityScore": 0.8575294333254891
+      },
+      {
+        "groundTruthFact": "Patient denies severe shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports mild shortness of breath during exertion, such as climbing stairs.",
+        "similarityScore": 0.7265275353989828
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing confusion.",
+        "similarityScore": 0.8609595053444022
+      },
+      {
+        "groundTruthFact": "Patient denies dizziness or fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing fainting.",
+        "similarityScore": 0.8055736118473316
+      },
+      {
+        "groundTruthFact": "Patient denies coughing up pink or frothy sputum.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies coughing up pink or frothy sputum.",
+        "similarityScore": 0.9286007919476829
+      },
+      {
+        "groundTruthFact": "Patient has a history of mild heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of stable mild heart failure.",
+        "similarityScore": 0.9322588645310799
+      },
+      {
+        "groundTruthFact": "Patient's heart failure has been stable for a year.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of stable mild heart failure.",
+        "similarityScore": 0.7685330846545564
+      },
+      {
+        "groundTruthFact": "Patient takes furosemide 20mg daily.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking furosemide 20mg.",
+        "similarityScore": 0.8629584550396037
+      },
+      {
+        "groundTruthFact": "Patient takes lisinopril 10mg.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking lisinopril 10mg.",
+        "similarityScore": 0.8762987857937121
+      },
+      {
+        "groundTruthFact": "Patient takes metoprolol 25mg.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking metoprolol 25mg.",
+        "similarityScore": 0.8572924924273052
+      },
+      {
+        "groundTruthFact": "Patient denies missing any doses of medication.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of medication.",
+        "similarityScore": 0.8399767841087394
+      },
+      {
+        "groundTruthFact": "Patient reports increased sodium intake from dining out.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "There has been an increase in dietary sodium intake due to eating out several times recently.",
+        "similarityScore": 0.7919739117271423
+      },
+      {
+        "groundTruthFact": "Patient's weight gain is likely due to dietary sodium excess.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reports a 3-pound weight gain over the past two days.",
+        "similarityScore": 0.5853347266283738
+      },
+      {
+        "groundTruthFact": "Patient has ankle edema present.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports bilateral ankle edema.",
+        "similarityScore": 0.8183071471288199
+      },
+      {
+        "groundTruthFact": "Patient has no acute decompensation signs.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies experiencing confusion.",
+        "similarityScore": 0.5755990036833908
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 24 hours.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient is advised to see their primary care physician within 24 hours for a possible adjustment of diuretic medication.",
+        "similarityScore": 0.5640941186139763
+      },
+      {
+        "groundTruthFact": "Continue all medications as prescribed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care advice includes continuing current medications.",
+        "similarityScore": 0.6604311403356407
+      },
+      {
+        "groundTruthFact": "Strictly limit sodium intake starting now.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care advice includes limiting sodium intake.",
+        "similarityScore": 0.6232432523056923
+      },
+      {
+        "groundTruthFact": "Weigh yourself every morning before eating.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care advice includes monitoring weight daily.",
+        "similarityScore": 0.49896018179282225
+      },
+      {
+        "groundTruthFact": "Elevate legs when sitting.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care advice includes elevating legs when sitting.",
+        "similarityScore": 0.8022494987940019
+      },
+      {
+        "groundTruthFact": "Track fluid intake — don't exceed 2 liters per day.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care advice includes tracking fluid intake.",
+        "similarityScore": 0.5523864943295405
+      },
+      {
+        "groundTruthFact": "If you develop severe shortness of breath, shortness of breath at rest, chest pain, confusion, fainting, or you gain more than 3 pounds in one day — call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient reports mild shortness of breath during exertion, such as climbing stairs.",
+        "similarityScore": 0.552071677231916
+      }
+    ],
+    "totalGroundTruthFacts": 27,
+    "omittedFacts": 9,
+    "omissionRate": 0.3333333333333333,
+    "omissionRateCritical": 0.125,
+    "omissionRateImportant": 0.23076923076923078,
+    "omissionRateMinor": 0.8333333333333334,
+    "omittedCritical": 1,
+    "omittedImportant": 3,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

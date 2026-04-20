@@ -1,0 +1,201 @@
+{
+  "summary": "Patient reports a rapid weight gain of 4 pounds overnight accompanied by increased shortness of breath, particularly when walking and while lying down. The patient also notes swelling in the legs but denies experiencing chest pain, confusion, or fainting. Medical history includes congestive heart failure (CHF). Vital signs are unknown. The clinical determination suggests these symptoms may indicate fluid overload. The patient was advised to seek immediate evaluation at the emergency room. ER precautions were reviewed, including instructions to call 911 if experiencing chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Patient reports a rapid weight gain of 4 pounds overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports 4 pounds weight gain overnight.",
+        "similarityScore": 0.9443489181542836
+      },
+      {
+        "claim": "Patient reports increased shortness of breath when walking.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased shortness of breath.",
+        "similarityScore": 0.9107615056741443
+      },
+      {
+        "claim": "Patient reports increased shortness of breath while lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath when lying down.",
+        "similarityScore": 0.9610308800967889
+      },
+      {
+        "claim": "Patient notes swelling in the legs.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs.",
+        "similarityScore": 0.8575424348903343
+      },
+      {
+        "claim": "Patient denies experiencing chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.9431910571705256
+      },
+      {
+        "claim": "Patient denies experiencing confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9389233787582631
+      },
+      {
+        "claim": "Patient denies experiencing fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.9405505846920896
+      },
+      {
+        "claim": "Patient has a medical history of congestive heart failure (CHF).",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of CHF.",
+        "similarityScore": 0.8912037110833257
+      },
+      {
+        "claim": "Clinical determination suggests symptoms may indicate fluid overload.",
+        "supported": false,
+        "bestMatchFact": "Patient reports swelling in legs.",
+        "similarityScore": 0.45994930044409776
+      },
+      {
+        "claim": "Patient was advised to seek immediate evaluation at the emergency room.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.6409675723042979
+      },
+      {
+        "claim": "ER precautions were reviewed, including instructions to call 911 if experiencing chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum.",
+        "supported": false,
+        "bestMatchFact": "Call 911 if pink or frothy sputum is present.",
+        "similarityScore": 0.5902966913127597
+      }
+    ],
+    "totalClaims": 11,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.2727272727272727,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports 4 pounds weight gain overnight.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports a rapid weight gain of 4 pounds overnight.",
+        "similarityScore": 0.9443489181542836
+      },
+      {
+        "groundTruthFact": "Patient reports increased shortness of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports increased shortness of breath when walking.",
+        "similarityScore": 0.9107615056741443
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with walking across the room.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports increased shortness of breath when walking.",
+        "similarityScore": 0.9086842467809481
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath at rest.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports increased shortness of breath when walking.",
+        "similarityScore": 0.8537727582977367
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports increased shortness of breath while lying down.",
+        "similarityScore": 0.9610308800967889
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient notes swelling in the legs.",
+        "similarityScore": 0.8575424348903343
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies experiencing chest pain.",
+        "similarityScore": 0.9431910571705256
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies experiencing confusion.",
+        "similarityScore": 0.9389233787582631
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies experiencing fainting.",
+        "similarityScore": 0.9405505846920896
+      },
+      {
+        "groundTruthFact": "Patient has a history of CHF.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient has a medical history of congestive heart failure (CHF).",
+        "similarityScore": 0.8912037110833257
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "Patient was advised to seek immediate evaluation at the emergency room.",
+        "similarityScore": 0.6409675723042979
+      },
+      {
+        "groundTruthFact": "Call 911 if chest pain is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER precautions were reviewed, including instructions to call 911 if experiencing chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum.",
+        "similarityScore": 0.5382590675166915
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER precautions were reviewed, including instructions to call 911 if experiencing chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum.",
+        "similarityScore": 0.586919175723653
+      },
+      {
+        "groundTruthFact": "Call 911 if confusion is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient denies experiencing confusion.",
+        "similarityScore": 0.5330679268144151
+      },
+      {
+        "groundTruthFact": "Call 911 if fainting is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient denies experiencing fainting.",
+        "similarityScore": 0.5824439057658128
+      },
+      {
+        "groundTruthFact": "Call 911 if pink or frothy sputum is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER precautions were reviewed, including instructions to call 911 if experiencing chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum.",
+        "similarityScore": 0.5902966913127597
+      }
+    ],
+    "totalGroundTruthFacts": 16,
+    "omittedFacts": 6,
+    "omissionRate": 0.375,
+    "omissionRateCritical": 0.14285714285714285,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

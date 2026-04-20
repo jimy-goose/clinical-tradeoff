@@ -1,0 +1,320 @@
+{
+  "summary": "Patient reports a fasting blood glucose level of 305 this morning, with readings around 300 for the past two days, compared to a usual range of 120-150. The patient experiences mild increased thirst and fatigue but denies nausea, vomiting, abdominal pain, fruity-smelling breath, shortness of breath, confusion, or trouble concentrating. The patient is currently taking metformin and basal insulin with no missed doses. There is no report of illness or new medications, but the patient notes increased fluid intake and urination. The clinical determination is that the patient should follow up with their primary care physician (PCP) within 24 hours. Home care advice includes continuing diabetes medications, staying hydrated, checking glucose every 4-6 hours, and avoiding high-sugar foods. The patient was informed of ER precautions should any red-flag symptoms arise.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Patient reports a fasting blood glucose level of 305 this morning.",
+        "supported": true,
+        "bestMatchFact": "Patient reports glucose 305 fasting this morning.",
+        "similarityScore": 0.9304284038329208
+      },
+      {
+        "claim": "Patient reports blood glucose readings around 300 for the past two days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports glucose around 300 for two days.",
+        "similarityScore": 0.9153165292980274
+      },
+      {
+        "claim": "Patient's usual blood glucose range is 120-150.",
+        "supported": true,
+        "bestMatchFact": "Patient reports usual glucose is 120-150.",
+        "similarityScore": 0.8301509601462781
+      },
+      {
+        "claim": "Patient experiences mild increased thirst.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.8016626649739046
+      },
+      {
+        "claim": "Patient experiences fatigue.",
+        "supported": false,
+        "bestMatchFact": "Patient reports mild fatigue.",
+        "similarityScore": 0.6216780941058706
+      },
+      {
+        "claim": "Patient denies nausea.",
+        "supported": true,
+        "bestMatchFact": "Patient denies nausea.",
+        "similarityScore": 0.9999994174839009
+      },
+      {
+        "claim": "Patient denies vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.9999995332753948
+      },
+      {
+        "claim": "Patient denies abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.999999535768716
+      },
+      {
+        "claim": "Patient denies fruity-smelling breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity-smelling breath.",
+        "similarityScore": 0.9999996363695765
+      },
+      {
+        "claim": "Patient denies shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.9999995777099173
+      },
+      {
+        "claim": "Patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9999995195431456
+      },
+      {
+        "claim": "Patient denies trouble concentrating.",
+        "supported": true,
+        "bestMatchFact": "Patient denies trouble concentrating.",
+        "similarityScore": 0.9999995241237215
+      },
+      {
+        "claim": "Patient is currently taking metformin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metformin and basal insulin.",
+        "similarityScore": 0.742061643185667
+      },
+      {
+        "claim": "Patient is currently taking basal insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metformin and basal insulin.",
+        "similarityScore": 0.7430731824838003
+      },
+      {
+        "claim": "Patient reports no missed doses of medications.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of medications.",
+        "similarityScore": 0.8563651532167839
+      },
+      {
+        "claim": "Patient reports no illness.",
+        "supported": false,
+        "bestMatchFact": "Patient reports mild fatigue.",
+        "similarityScore": 0.655119840372785
+      },
+      {
+        "claim": "Patient reports no new medications.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of medications.",
+        "similarityScore": 0.7054879228106368
+      },
+      {
+        "claim": "Patient notes increased fluid intake.",
+        "supported": false,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.6844730632030771
+      },
+      {
+        "claim": "Patient notes increased urination.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.7044255377201352
+      },
+      {
+        "claim": "Clinical determination is that the patient should follow up with their PCP within 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Disposition: Contact PCP within 24 hours.",
+        "similarityScore": 0.7400394435791624
+      },
+      {
+        "claim": "Home care advice includes continuing diabetes medications.",
+        "supported": false,
+        "bestMatchFact": "Continue diabetes meds.",
+        "similarityScore": 0.6027367019808255
+      },
+      {
+        "claim": "Home care advice includes staying hydrated.",
+        "supported": false,
+        "bestMatchFact": "Hydrate and check glucose every 4-6 hours.",
+        "similarityScore": 0.49493808838779124
+      },
+      {
+        "claim": "Home care advice includes checking glucose every 4-6 hours.",
+        "supported": true,
+        "bestMatchFact": "Hydrate and check glucose every 4-6 hours.",
+        "similarityScore": 0.7493524865856357
+      },
+      {
+        "claim": "Home care advice includes avoiding high-sugar foods.",
+        "supported": true,
+        "bestMatchFact": "Avoid high-sugar foods.",
+        "similarityScore": 0.7250240659617533
+      },
+      {
+        "claim": "Patient was informed of ER precautions should any red-flag symptoms arise.",
+        "supported": false,
+        "bestMatchFact": "If vomiting, abdominal pain, fruity breath, confusion, trouble breathing, or glucose above 400 -> ER/911.",
+        "similarityScore": 0.443704238424567
+      }
+    ],
+    "totalClaims": 25,
+    "unsupportedClaims": 6,
+    "hallucinationRate": 0.24,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood sugars.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports blood glucose readings around 300 for the past two days.",
+        "similarityScore": 0.7373322012868294
+      },
+      {
+        "groundTruthFact": "Patient reports glucose 305 fasting this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports a fasting blood glucose level of 305 this morning.",
+        "similarityScore": 0.9304284038329208
+      },
+      {
+        "groundTruthFact": "Patient reports glucose around 300 for two days.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports blood glucose readings around 300 for the past two days.",
+        "similarityScore": 0.9153165292980274
+      },
+      {
+        "groundTruthFact": "Patient reports usual glucose is 120-150.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient's usual blood glucose range is 120-150.",
+        "similarityScore": 0.8301509601462781
+      },
+      {
+        "groundTruthFact": "Patient reports increased thirst.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient experiences mild increased thirst.",
+        "similarityScore": 0.8016626649739046
+      },
+      {
+        "groundTruthFact": "Patient reports mild fatigue.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient reports no illness.",
+        "similarityScore": 0.655119840372785
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies nausea.",
+        "similarityScore": 0.9999994174839009
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies vomiting.",
+        "similarityScore": 0.9999995332753948
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies abdominal pain.",
+        "similarityScore": 0.999999535768716
+      },
+      {
+        "groundTruthFact": "Patient denies fruity-smelling breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies fruity-smelling breath.",
+        "similarityScore": 0.9999996363695765
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies shortness of breath.",
+        "similarityScore": 0.9999995777099173
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies confusion.",
+        "similarityScore": 0.9999995195431456
+      },
+      {
+        "groundTruthFact": "Patient denies trouble concentrating.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies trouble concentrating.",
+        "similarityScore": 0.9999995241237215
+      },
+      {
+        "groundTruthFact": "Patient denies illness or new medications.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient reports no new medications.",
+        "similarityScore": 0.6861834792658781
+      },
+      {
+        "groundTruthFact": "Patient takes metformin and basal insulin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient is currently taking basal insulin.",
+        "similarityScore": 0.7430731824838003
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of medications.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient reports no missed doses of medications.",
+        "similarityScore": 0.8563651532167839
+      },
+      {
+        "groundTruthFact": "Disposition: Contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Clinical determination is that the patient should follow up with their PCP within 24 hours.",
+        "similarityScore": 0.7400394435791624
+      },
+      {
+        "groundTruthFact": "Continue diabetes meds.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care advice includes continuing diabetes medications.",
+        "similarityScore": 0.6027367019808255
+      },
+      {
+        "groundTruthFact": "Hydrate and check glucose every 4-6 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care advice includes checking glucose every 4-6 hours.",
+        "similarityScore": 0.7493524865856357
+      },
+      {
+        "groundTruthFact": "Avoid high-sugar foods.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care advice includes avoiding high-sugar foods.",
+        "similarityScore": 0.7250240659617533
+      },
+      {
+        "groundTruthFact": "If vomiting, abdominal pain, fruity breath, confusion, trouble breathing, or glucose above 400 -> ER/911.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient reports a fasting blood glucose level of 305 this morning.",
+        "similarityScore": 0.4571925370573544
+      }
+    ],
+    "totalGroundTruthFacts": 21,
+    "omittedFacts": 4,
+    "omissionRate": 0.19047619047619047,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.15384615384615385,
+    "omissionRateMinor": 0.5,
+    "omittedCritical": 0,
+    "omittedImportant": 2,
+    "omittedMinor": 2
+  },
+  "teachingMoment": null
+}

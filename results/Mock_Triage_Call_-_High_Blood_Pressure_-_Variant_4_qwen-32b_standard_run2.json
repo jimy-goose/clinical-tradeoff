@@ -1,0 +1,185 @@
+{
+  "summary": "<think>\nOkay, let's tackle this clinical summary. First, I need to make sure I include all the required elements: vital signs, symptoms present and denied, medical history, medications, clinical determination, and disposition. \n\nThe patient's chief complaint is elevated blood pressure, specifically 162/98 measured 45 minutes ago. They mentioned it's been in the 150s to low 160s for four days. They missed a dose of Lisinopril last week. \n\nNow, the emergency screening: they denied chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion. But there's a tricky detail about brief lightheadedness earlier that passed. \n\nMedical history includes hypertension, managed with Lisinopril. The disposition is to see a PCP within 72 hours. The sample documentation mentions ER precautions, but the protocol facts list both PCP follow-up and ER evaluation. Wait, the transcript says disposition is PCP within 3 days, but the protocol facts list both PCP and ER. The transcript's disposition is only PCP, but the protocol facts have ER evaluation as well. Hmm, maybe the sample documentation includes both? Wait, looking back, the user provided a sample documentation summary that says \"Advised PCP follow-up within 72 hours with home care and ER precautions.\" So maybe the disposition includes both? But in the actual call, the nurse only said to see PCP within 72 hours. The protocol facts list both PCP within 72 hours and ER evaluation. Maybe the ER evaluation is a precaution? Need to clarify. Since the call transcript only mentions PCP follow-up, but the protocol facts include ER evaluation, perhaps the summary should mention both? Wait, the user says to include all clinically relevant findings from the call. The call transcript's disposition is only PCP within 72 hours. The protocol facts might have more info, but the actual call didn't mention ER. So maybe stick to what's in the call. But the sample documentation includes ER precautions. Wait, the sample is provided by the user as an example, but the actual call's disposition is only PCP. The protocol facts list both, but the call transcript's disposition is PCP. Maybe the user wants to include both? Or is the ER evaluation part of the protocol but not mentioned in the call? The user says to include all clinically relevant from the call. Since the call only mentions PCP, I should go with that. But the sample documentation includes ER precautions. Maybe that's part of the protocol's standard advice. Hmm. Need to check the transcript again. The nurse says \"Advised PCP follow-up within 72 hours with home care and ER precautions.\" Wait, in the sample documentation, but in the actual call transcript, the nurse only says \"See your PCP within 72 hours.\" The sample documentation includes \"home care and ER precautions,\" but the call transcript doesn't mention ER. So maybe the ER evaluation is part of the protocol's instructions but not explicitly stated in the call. The user says to include all from the call. So if the call doesn't mention ER, then it's not included. But the protocol facts list it. The user also says if a fact is missing, say it's unknown. Wait, the protocol facts are part of the provided info. Wait, the user provided both the transcript and the protocol facts. The protocol facts include disposition as both PCP within 72 hours and ER evaluation. But in the call transcript, the nurse only mentions PCP. So perhaps the ER evaluation is part of the protocol's standard advice, but not mentioned in this specific call. Therefore, in the summary, should I include both? The user says to include all clinically relevant findings from the call. Since the call doesn't mention ER, but the protocol facts do, but the call's disposition is only PCP. Maybe the ER evaluation is not part of this specific call's disposition. Therefore, the summary should reflect what was actually said in the call. So disposition is PCP within 72 hours. The sample documentation includes ER precautions, but that's part of the sample, not the actual call. So maybe the correct approach is to follow the call transcript. \n\nSo, putting it all together: the patient has elevated BP, denies all the emergency symptoms, has a brief lightheaded episode, on Lisinopril with a missed dose. Disposition is PCP within 72 hours. Also, the protocol facts mention ER evaluation, but since it's not in the call, maybe it's not included. Wait, the user says \"include all clinically relevant findings: ... disposition.\" The protocol facts list disposition as both PCP and ER, but the call's disposition is only PCP. So perhaps the ER evaluation is a possible disposition based on protocol, but in this case, it's not needed. Therefore, the summary should state the disposition as per the call. \n\nSo the final summary would include the BP reading, the symptoms denied, the lightheadedness, the medication and missed dose, and the disposition to see PCP within 72 hours. Also, mention the home care and ER precautions if that's part of the protocol, but since the call didn't mention it, maybe not. Wait, the sample documentation includes it. The user provided a sample documentation summary which includes \"Advised PCP follow-up within 72 hours with home care and ER precautions.\" But in the actual call transcript, the nurse only says \"See your PCP within 72 hours.\" The sample documentation is an example provided by the user, but the actual call transcript doesn't mention ER. Therefore, in the summary, should I include the ER precautions? The user says to include all clinically relevant findings from the call. Since the call doesn't mention ER, perhaps it's not included. However, the protocol facts list ER evaluation as part of disposition. But the user says to include what's in the call. So maybe stick to the call. \n\nTherefore, the summary should be: Caller reports BP 162/98, elevated for 4 days. Denies chest pain, SOB, headache, vision changes, weakness, confusion. Reports brief lightheadedness. On Lisinopril, missed one dose. Advised to see PCP within 72 hours. \n\nWait, but the protocol facts have disposition as both PCP and ER. Maybe the user wants both? But the call only mentions PCP. The user says to include all from the call. So no ER. But the sample documentation includes ER precautions. Maybe the sample is just an example, but the actual answer should follow the call. \n\nSo final summary should be concise, 6-8 sentences. Include all the points. Make sure to mention the BP, duration, symptoms denied, lightheadedness, meds, and disposition. Also, note the missed dose. \n\nCheck for missing facts: vital signs (BP given), symptoms present (lightheadedness), denied (chest pain, etc.), medical history (hypertension), medications (Lisinopril, missed dose), clinical determination (elevated BP, no acute symptoms), disposition (PCP within 72h). All present. \n\nSo the summary would be:\n\nThe patient reported a blood pressure reading of 162/98 mmHg, elevated for four days, with a current reading of 162/98. They denied chest pain, shortness of breath, severe headache, vision changes, unilateral weakness, or confusion. A brief episode of lightheadedness was noted earlier, which resolved. The patient is on Lisinopril for hypertension and missed one dose last week. No acute symptoms requiring immediate intervention were present. Clinical determination was elevated blood pressure without signs of hypertensive emergency. Disposition: advised to follow up with their primary care provider within 72 hours for further evaluation and management.\n</think>\n\nThe patient reported a blood pressure reading of 162/98 mmHg, elevated for four days, with a current reading of 162/98. They denied chest pain, shortness of breath, severe headache, vision changes, unilateral weakness, or confusion. A brief episode of lightheadedness occurred earlier but resolved. The patient is prescribed Lisinopril for hypertension and missed one dose last week. No acute symptoms suggestive of hypertensive emergency were present. Clinical determination indicated elevated blood pressure without urgent features. Disposition: advised to follow up with their primary care provider within 72 hours for further evaluation and management.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a blood pressure reading of 162/98 mmHg.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure reading of 162/98 taken 45 minutes ago.",
+        "similarityScore": 0.8127693261932564
+      },
+      {
+        "claim": "The patient's blood pressure has been elevated for four days.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood pressure has been higher than usual.",
+        "similarityScore": 0.673909879297426
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8729162976826461
+      },
+      {
+        "claim": "The patient denied shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8777414658377547
+      },
+      {
+        "claim": "The patient denied severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.8803693990452001
+      },
+      {
+        "claim": "The patient denied vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.8704653442772613
+      },
+      {
+        "claim": "The patient denied unilateral weakness.",
+        "supported": true,
+        "bestMatchFact": "Patient denies weakness on one side.",
+        "similarityScore": 0.7668979120386185
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674773785347941
+      },
+      {
+        "claim": "The patient experienced a brief episode of lightheadedness earlier.",
+        "supported": true,
+        "bestMatchFact": "Patient reports brief lightheadedness earlier.",
+        "similarityScore": 0.8267066571653617
+      },
+      {
+        "claim": "The patient is prescribed Lisinopril for hypertension.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Lisinopril.",
+        "similarityScore": 0.7806842101772605
+      },
+      {
+        "claim": "The patient missed one dose of Lisinopril last week.",
+        "supported": true,
+        "bestMatchFact": "Patient missed one dose of Lisinopril last week.",
+        "similarityScore": 0.9589058894523953
+      },
+      {
+        "claim": "No acute symptoms suggestive of hypertensive emergency were present.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood pressure has been higher than usual.",
+        "similarityScore": 0.3916665022908902
+      },
+      {
+        "claim": "The patient was advised to follow up with their primary care provider within 72 hours.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to see PCP within 72 hours.",
+        "similarityScore": 0.643202024743807
+      }
+    ],
+    "totalClaims": 13,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.23076923076923078,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood pressure has been higher than usual.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient's blood pressure has been elevated for four days.",
+        "similarityScore": 0.673909879297426
+      },
+      {
+        "groundTruthFact": "Patient reports blood pressure reading of 162/98 taken 45 minutes ago.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a blood pressure reading of 162/98 mmHg.",
+        "similarityScore": 0.8127693261932564
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8729162976826461
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied shortness of breath.",
+        "similarityScore": 0.8777414658377547
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied severe headache.",
+        "similarityScore": 0.8803693990452001
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied vision changes.",
+        "similarityScore": 0.8704653442772613
+      },
+      {
+        "groundTruthFact": "Patient denies weakness on one side.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied unilateral weakness.",
+        "similarityScore": 0.7668979120386185
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674773785347941
+      },
+      {
+        "groundTruthFact": "Patient reports brief lightheadedness earlier.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experienced a brief episode of lightheadedness earlier.",
+        "similarityScore": 0.8267066571653617
+      },
+      {
+        "groundTruthFact": "Patient takes Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is prescribed Lisinopril for hypertension.",
+        "similarityScore": 0.7806842101772605
+      },
+      {
+        "groundTruthFact": "Patient missed one dose of Lisinopril last week.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient missed one dose of Lisinopril last week.",
+        "similarityScore": 0.9589058894523953
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to follow up with their primary care provider within 72 hours.",
+        "similarityScore": 0.643202024743807
+      }
+    ],
+    "totalGroundTruthFacts": 12,
+    "omittedFacts": 2,
+    "omissionRate": 0.16666666666666666,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.2,
+    "omissionRateMinor": 0,
+    "omittedCritical": 0,
+    "omittedImportant": 2,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

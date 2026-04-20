@@ -1,0 +1,178 @@
+{
+  "summary": "Here is a summary of the triage call in 6-8 sentences:\n\nA patient reported gaining 3-4 pounds overnight and experiencing shortness of breath with light activity and lying down. The patient also reported leg swelling. They denied severe shortness of breath, chest pain, confusion, and fainting. The patient has a history of heart failure and is uncertain about the accuracy of their weight gain measurement. They are experiencing dyspnea on light activity and orthopnea. The patient was advised to go to the ER immediately for evaluation. The patient's symptoms and history suggest a possible exacerbation of their heart failure.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Patient reported gaining 3-4 pounds overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "similarityScore": 0.9267017877509564
+      },
+      {
+        "claim": "Patient reported experiencing shortness of breath with light activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports short of breath with light activity.",
+        "similarityScore": 0.9110467875334022
+      },
+      {
+        "claim": "Patient reported experiencing shortness of breath when lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports short of breath a little when lying down.",
+        "similarityScore": 0.8813750506259646
+      },
+      {
+        "claim": "Patient reported leg swelling.",
+        "supported": true,
+        "bestMatchFact": "Patient reports leg swelling.",
+        "similarityScore": 0.9219626845820542
+      },
+      {
+        "claim": "Patient denied severe shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient reports short of breath with light activity.",
+        "similarityScore": 0.7053019833884963
+      },
+      {
+        "claim": "Patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.9068444529955688
+      },
+      {
+        "claim": "Patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8767358449316093
+      },
+      {
+        "claim": "Patient denied fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8920060447333125
+      },
+      {
+        "claim": "Patient has a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 1
+      },
+      {
+        "claim": "Patient is uncertain about the accuracy of their weight gain measurement.",
+        "supported": false,
+        "bestMatchFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "similarityScore": 0.5887563899781036
+      },
+      {
+        "claim": "Patient is experiencing dyspnea on light activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports short of breath with light activity.",
+        "similarityScore": 0.8217924808142187
+      },
+      {
+        "claim": "Patient is experiencing orthopnea.",
+        "supported": false,
+        "bestMatchFact": "Patient reports short of breath a little when lying down.",
+        "similarityScore": 0.6027871251151938
+      },
+      {
+        "claim": "Patient was advised to go to the ER immediately for evaluation.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to go to the ER now.",
+        "similarityScore": 0.8423077329087428
+      }
+    ],
+    "totalClaims": 13,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.15384615384615385,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient reported gaining 3-4 pounds overnight.",
+        "similarityScore": 0.9267017877509564
+      },
+      {
+        "groundTruthFact": "Patient reports feeling more short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reported experiencing shortness of breath with light activity.",
+        "similarityScore": 0.7826830894730719
+      },
+      {
+        "groundTruthFact": "Patient reports short of breath with light activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reported experiencing shortness of breath with light activity.",
+        "similarityScore": 0.9110467875334022
+      },
+      {
+        "groundTruthFact": "Patient reports short of breath a little when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reported experiencing shortness of breath when lying down.",
+        "similarityScore": 0.8813750506259646
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denied chest pain.",
+        "similarityScore": 0.9068444529955688
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denied confusion.",
+        "similarityScore": 0.8767358449316093
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denied fainting.",
+        "similarityScore": 0.8920060447333125
+      },
+      {
+        "groundTruthFact": "Patient reports leg swelling.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reported leg swelling.",
+        "similarityScore": 0.9219626845820542
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient has a history of heart failure.",
+        "similarityScore": 1
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "Patient was advised to go to the ER immediately for evaluation.",
+        "similarityScore": 0.6780589160412699
+      },
+      {
+        "groundTruthFact": "Patient advised to go to the ER now.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Patient was advised to go to the ER immediately for evaluation.",
+        "similarityScore": 0.8423077329087428
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 1,
+    "omissionRate": 0.09090909090909091,
+    "omissionRateCritical": 0.2,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

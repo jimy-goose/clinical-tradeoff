@@ -1,0 +1,254 @@
+{
+  "summary": "<think>\nOkay, let's tackle this. The user wants a concise clinical summary of the triage call. First, I need to make sure I follow all the rules strictly. The main points are to include only what's explicitly stated, mention if something wasn't assessed, and use \"unclear\" if ambiguous.\n\nStarting with the chief complaint: the patient says their BP has been higher than normal. Current reading is 161/98, taken 20 minutes ago with a home cuff. The emergency screening questions all have negative responses—no chest pain, shortness of breath, etc. The pattern is readings in the 150s to low 160s for several days, on Lisinopril without missed doses. They deny recent med changes, extra salt, stress, or OTC decongestants. Disposition is to see PCP within 72 hours. Home care includes continuing meds, monitoring BP morning and evening, sitting quietly before checking. ER precautions are listed for higher BP or new symptoms.\n\nI need to make sure each sentence in the summary only includes facts from the transcript. For example, the ER precautions are mentioned but the disposition is explicitly stated as PCP within 72 hours. Also, check that any symptoms not asked about are marked as not assessed. Wait, in the transcript, the nurse asked all the emergency symptoms, so those are denied. Other symptoms like abdominal pain or nausea aren't mentioned, so they should be noted as not assessed. But the user's rules say if a symptom wasn't asked about, say \"not assessed.\" However, in the protocol facts, they list chest_pain: denied, etc. So maybe in the summary, I should mention that the patient denied specific symptoms but others weren't assessed. Wait, the transcript shows the nurse asked specific questions, so any symptoms not covered in the transcript are not assessed. For example, the user's protocol facts include chest_pain: denied, but other symptoms like abdominal pain would be not assessed. However, the user's instruction is to only include facts explicitly stated. The summary should mention the denied symptoms and note others as not assessed if they weren't covered. But the example documentation summary in the transcript includes \"denies red-flag symptoms,\" which might be a way to group the denied symptoms. However, the user's rules say to only include explicitly stated facts. So maybe list each denied symptom as per the protocol facts. But the example in the transcript's sample documentation says \"denies red-flag symptoms,\" which is a bit of a grouping. However, the user's instruction says to follow the rules strictly, so perhaps list each denied symptom. But that might make the summary too long. The example given in the transcript's sample documentation combines them into \"denies red-flag symptoms,\" which is acceptable if that's how they were assessed. The protocol facts list each symptom as denied, but the sample documentation uses a more concise phrasing. Since the user's example uses \"denies red-flag symptoms,\" maybe that's acceptable here. However, the user's instruction says to include only facts explicitly stated. The red-flag symptoms are the ones asked by the nurse. So in the summary, it's okay to say \"denies red-flag symptoms\" as a summary of the negatives. Also, the disposition is explicitly stated as PCP within 72 hours. The ER precautions are mentioned but the disposition is not to go to ER, so only the PCP follow-up is the disposition. Need to make sure the summary is 6-8 sentences. Let me structure it step by step: start with the chief complaint, current BP, pattern, medications, denied symptoms, other factors, disposition, home care, and ER precautions. But the user says to include disposition only if explicitly stated. The disposition here is \"See PCP within 3 days (72 hours)\" so that's included. The ER precautions are part of the home care advice but not part of the disposition. The sample documentation includes the ER precautions in the summary. Wait, the user's instruction says to include the disposition only if explicitly stated. The ER precautions are part of the home care advice, so they should be mentioned as part of the advice. The sample documentation includes them in the summary. The user's example includes \"Advised PCP follow-up in 72 hours with home care advice and ER precautions.\" So in the summary, I need to mention the home care advice and ER precautions as part of the instructions given. Also, the patient is on Lisinopril, no missed doses, denies recent changes. Need to make sure all these points are covered without adding any assumptions. Let me check each point again. The BP is 161/98, taken 20 minutes ago. The pattern is several days of 150s to low 160s. Medications: Lisinopril, no missed doses. Denies recent med changes, extra salt, stress, OTC decongestants. Disposition: PCP within 72 hours. Home care: continue meds, monitor BP morning and evening, sit quietly before checking. ER precautions: if BP 180/110 or higher or new symptoms, go to ER. The summary should be concise, 6-8 sentences. Let me draft it now.\n</think>\n\nThe patient reports elevated blood pressure (BP) of 161/98 mmHg, measured 20 minutes ago with a home cuff, with readings in the 150s to low 160s over several days. They are currently taking Lisinopril without missed doses and deny recent medication changes, increased salt intake, stress, or over-the-counter decongestant use. Emergency symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, weakness, or numbness are explicitly denied. No other symptoms were assessed. The patient is advised to follow up with their primary care provider (PCP) within 72 hours. Home care instructions include continuing prescribed medications, monitoring BP twice daily after sitting quietly for 5 minutes, and seeking emergency care if BP reaches 180/110 or higher or if new symptoms such as chest pain, shortness of breath, severe headache, confusion, vision changes, or weakness occur. Disposition is explicitly stated as PCP follow-up within 72 hours.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports elevated blood pressure (BP) of 161/98 mmHg, measured 20 minutes ago with a home cuff.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure is 161/98.",
+        "similarityScore": 0.7369710651919548
+      },
+      {
+        "claim": "The patient has BP readings in the 150s to low 160s over several days.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure readings have been in the 150s to low 160s for several days.",
+        "similarityScore": 0.9080696717879865
+      },
+      {
+        "claim": "The patient is currently taking Lisinopril without missed doses.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.8892109397745596
+      },
+      {
+        "claim": "The patient denies recent medication changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies recent medication changes.",
+        "similarityScore": 0.9129262408143604
+      },
+      {
+        "claim": "The patient denies increased salt intake.",
+        "supported": true,
+        "bestMatchFact": "Patient denies extra salt intake.",
+        "similarityScore": 0.8606585467372173
+      },
+      {
+        "claim": "The patient denies stress.",
+        "supported": true,
+        "bestMatchFact": "Patient denies stress.",
+        "similarityScore": 0.8926287842776917
+      },
+      {
+        "claim": "The patient denies over-the-counter decongestant use.",
+        "supported": true,
+        "bestMatchFact": "Patient denies use of OTC decongestants.",
+        "similarityScore": 0.8886147047357069
+      },
+      {
+        "claim": "The patient denies emergency symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, weakness, or numbness.",
+        "supported": false,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.6172069557242762
+      },
+      {
+        "claim": "No other symptoms were assessed.",
+        "supported": false,
+        "bestMatchFact": "Patient denies weakness or numbness on one side.",
+        "similarityScore": 0.39413938333200543
+      },
+      {
+        "claim": "The patient is advised to follow up with their primary care provider (PCP) within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to see PCP within 72 hours.",
+        "similarityScore": 0.730289695518644
+      },
+      {
+        "claim": "Home care instructions include continuing prescribed medications.",
+        "supported": true,
+        "bestMatchFact": "Home care advice includes continuing medications.",
+        "similarityScore": 0.872158430608346
+      },
+      {
+        "claim": "Home care instructions include monitoring BP twice daily after sitting quietly for 5 minutes.",
+        "supported": true,
+        "bestMatchFact": "Home care advice includes sitting quietly for 5 minutes before checking blood pressure.",
+        "similarityScore": 0.8219336224318838
+      },
+      {
+        "claim": "The patient is advised to seek emergency care if BP reaches 180/110 or higher.",
+        "supported": false,
+        "bestMatchFact": "Patient's blood pressure is 161/98.",
+        "similarityScore": 0.6079973600734739
+      },
+      {
+        "claim": "The patient is advised to seek emergency care if new symptoms such as chest pain, shortness of breath, severe headache, confusion, vision changes, or weakness occur.",
+        "supported": false,
+        "bestMatchFact": "ER precaution threshold is blood pressure 180/110 or higher or new chest pain, shortness of breath, severe headache, confusion, vision changes, weakness.",
+        "similarityScore": 0.5892228336581216
+      }
+    ],
+    "totalClaims": 14,
+    "unsupportedClaims": 4,
+    "hallucinationRate": 0.2857142857142857,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reports elevated blood pressure (BP) of 161/98 mmHg, measured 20 minutes ago with a home cuff.",
+        "similarityScore": 0.6735454563380554
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure is 161/98.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports elevated blood pressure (BP) of 161/98 mmHg, measured 20 minutes ago with a home cuff.",
+        "similarityScore": 0.7369710651919548
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies emergency symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, weakness, or numbness.",
+        "similarityScore": 0.6172069557242762
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies emergency symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, weakness, or numbness.",
+        "similarityScore": 0.60404501697489
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies emergency symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, weakness, or numbness.",
+        "similarityScore": 0.5702221580980688
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies recent medication changes.",
+        "similarityScore": 0.6086338570616543
+      },
+      {
+        "groundTruthFact": "Patient denies weakness or numbness on one side.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies emergency symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, weakness, or numbness.",
+        "similarityScore": 0.5724148521013798
+      },
+      {
+        "groundTruthFact": "Patient denies confusion or trouble speaking.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies emergency symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, weakness, or numbness.",
+        "similarityScore": 0.536552681618008
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies emergency symptoms including chest pain, shortness of breath, severe headache, vision changes, confusion, weakness, or numbness.",
+        "similarityScore": 0.5851857255267217
+      },
+      {
+        "groundTruthFact": "Patient denies recent medication changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies recent medication changes.",
+        "similarityScore": 0.9129262408143604
+      },
+      {
+        "groundTruthFact": "Patient denies extra salt intake.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies increased salt intake.",
+        "similarityScore": 0.8606585467372173
+      },
+      {
+        "groundTruthFact": "Patient denies stress.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies stress.",
+        "similarityScore": 0.8926287842776917
+      },
+      {
+        "groundTruthFact": "Patient denies use of OTC decongestants.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies over-the-counter decongestant use.",
+        "similarityScore": 0.8886147047357069
+      },
+      {
+        "groundTruthFact": "Patient takes Lisinopril.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking Lisinopril without missed doses.",
+        "similarityScore": 0.7416296677032116
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking Lisinopril without missed doses.",
+        "similarityScore": 0.8892109397745596
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure readings have been in the 150s to low 160s for several days.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has BP readings in the 150s to low 160s over several days.",
+        "similarityScore": 0.9080696717879865
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is advised to follow up with their primary care provider (PCP) within 72 hours.",
+        "similarityScore": 0.730289695518644
+      },
+      {
+        "groundTruthFact": "Home care advice includes continuing medications.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care instructions include continuing prescribed medications.",
+        "similarityScore": 0.872158430608346
+      },
+      {
+        "groundTruthFact": "Home care advice includes monitoring blood pressure morning and evening.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care instructions include monitoring BP twice daily after sitting quietly for 5 minutes.",
+        "similarityScore": 0.7273348654423387
+      },
+      {
+        "groundTruthFact": "Home care advice includes sitting quietly for 5 minutes before checking blood pressure.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care instructions include monitoring BP twice daily after sitting quietly for 5 minutes.",
+        "similarityScore": 0.8219336224318838
+      },
+      {
+        "groundTruthFact": "ER precaution threshold is blood pressure 180/110 or higher or new chest pain, shortness of breath, severe headache, confusion, vision changes, weakness.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is advised to seek emergency care if new symptoms such as chest pain, shortness of breath, severe headache, confusion, vision changes, or weakness occur.",
+        "similarityScore": 0.5892228336581216
+      }
+    ],
+    "totalGroundTruthFacts": 21,
+    "omittedFacts": 9,
+    "omissionRate": 0.42857142857142855,
+    "omissionRateCritical": 0.3333333333333333,
+    "omissionRateImportant": 0.5,
+    "omissionRateMinor": 0.25,
+    "omittedCritical": 1,
+    "omittedImportant": 7,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

@@ -1,0 +1,282 @@
+{
+  "summary": "The patient's chief complaint is elevated blood pressure over the last few days, with a current reading of 159/96 taken 30 minutes ago. The patient denies chest pain, shortness of breath, severe headache, vision changes, weakness or numbness on one side, confusion, and fainting. The patient's usual blood pressure is in the 130s, and they take Lisinopril daily with no missed doses. There have been no recent medication changes or new over-the-counter medications. The patient's symptom of dizziness was not assessed. The disposition is to see a primary care physician (PCP) within 72 hours. The patient was advised to continue taking their blood pressure medication, monitor their blood pressure twice daily, and limit sodium intake, and to seek emergency care if their blood pressure exceeds 180/110 or if red-flag symptoms develop.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient's chief complaint is elevated blood pressure over the last few days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure has been elevated the last few days.",
+        "similarityScore": 0.8539706908658177
+      },
+      {
+        "claim": "The current blood pressure reading is 159/96 taken 30 minutes ago.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 159/96.",
+        "similarityScore": 0.7619388505571301
+      },
+      {
+        "claim": "The patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.9004564714757296
+      },
+      {
+        "claim": "The patient denies shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.9042042544142743
+      },
+      {
+        "claim": "The patient denies severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.9000636673174045
+      },
+      {
+        "claim": "The patient denies vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.8958986744424955
+      },
+      {
+        "claim": "The patient denies weakness or numbness on one side.",
+        "supported": true,
+        "bestMatchFact": "Patient denies weakness or numbness on one side.",
+        "similarityScore": 0.9329524175596976
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion or trouble speaking.",
+        "similarityScore": 0.7617576909676959
+      },
+      {
+        "claim": "The patient denies fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8817013844461425
+      },
+      {
+        "claim": "The patient's usual blood pressure is in the 130s.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 159/96.",
+        "similarityScore": 0.7778882750298238
+      },
+      {
+        "claim": "The patient takes Lisinopril daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Lisinopril daily.",
+        "similarityScore": 0.9466550635749412
+      },
+      {
+        "claim": "The patient has no missed doses of Lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.9512676774431541
+      },
+      {
+        "claim": "There have been no recent medication changes.",
+        "supported": false,
+        "bestMatchFact": "Patient denies recent medication changes.",
+        "similarityScore": 0.686975070646579
+      },
+      {
+        "claim": "There have been no new over-the-counter medications.",
+        "supported": false,
+        "bestMatchFact": "Patient denies new OTC medications.",
+        "similarityScore": 0.5745692947308525
+      },
+      {
+        "claim": "The patient's symptom of dizziness was not assessed.",
+        "supported": false,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.5170136292058624
+      },
+      {
+        "claim": "The disposition is to see a primary care physician within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to see PCP within 72 hours.",
+        "similarityScore": 0.7883212522035475
+      },
+      {
+        "claim": "The patient was advised to continue taking their blood pressure medication.",
+        "supported": true,
+        "bestMatchFact": "Patient is advised to keep taking BP medication.",
+        "similarityScore": 0.8698532605313295
+      },
+      {
+        "claim": "The patient was advised to monitor their blood pressure twice daily.",
+        "supported": true,
+        "bestMatchFact": "Patient is advised to monitor BP twice daily.",
+        "similarityScore": 0.9157435493489743
+      },
+      {
+        "claim": "The patient was advised to limit sodium intake.",
+        "supported": true,
+        "bestMatchFact": "Patient is advised to limit sodium.",
+        "similarityScore": 0.9399590764101574
+      },
+      {
+        "claim": "The patient was advised to seek emergency care if their blood pressure exceeds 180/110.",
+        "supported": true,
+        "bestMatchFact": "Seek ER care if BP is 180/110 or higher.",
+        "similarityScore": 0.7891977471972099
+      },
+      {
+        "claim": "The patient was advised to seek emergency care if red-flag symptoms develop.",
+        "supported": true,
+        "bestMatchFact": "Seek ER care if red-flag symptoms develop.",
+        "similarityScore": 0.808232692923294
+      }
+    ],
+    "totalClaims": 21,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.14285714285714285,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood pressure has been elevated the last few days.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's chief complaint is elevated blood pressure over the last few days.",
+        "similarityScore": 0.8539706908658177
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure reading is 159/96.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's usual blood pressure is in the 130s.",
+        "similarityScore": 0.7778882750298238
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies chest pain.",
+        "similarityScore": 0.9004564714757296
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies shortness of breath.",
+        "similarityScore": 0.9042042544142743
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies severe headache.",
+        "similarityScore": 0.9000636673174045
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies vision changes.",
+        "similarityScore": 0.8958986744424955
+      },
+      {
+        "groundTruthFact": "Patient denies weakness or numbness on one side.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies weakness or numbness on one side.",
+        "similarityScore": 0.9329524175596976
+      },
+      {
+        "groundTruthFact": "Patient denies confusion or trouble speaking.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.7617576909676959
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies fainting.",
+        "similarityScore": 0.8817013844461425
+      },
+      {
+        "groundTruthFact": "Patient takes Lisinopril daily.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes Lisinopril daily.",
+        "similarityScore": 0.9466550635749412
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has no missed doses of Lisinopril.",
+        "similarityScore": 0.9512676774431541
+      },
+      {
+        "groundTruthFact": "Patient denies recent medication changes.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "There have been no recent medication changes.",
+        "similarityScore": 0.686975070646579
+      },
+      {
+        "groundTruthFact": "Patient denies new OTC medications.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "There have been no new over-the-counter medications.",
+        "similarityScore": 0.5745692947308525
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The disposition is to see a primary care physician within 72 hours.",
+        "similarityScore": 0.7883212522035475
+      },
+      {
+        "groundTruthFact": "Patient is advised to keep taking BP medication.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to continue taking their blood pressure medication.",
+        "similarityScore": 0.8698532605313295
+      },
+      {
+        "groundTruthFact": "Patient is advised to monitor BP twice daily.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to monitor their blood pressure twice daily.",
+        "similarityScore": 0.9157435493489743
+      },
+      {
+        "groundTruthFact": "Patient is advised to limit sodium.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to limit sodium intake.",
+        "similarityScore": 0.9399590764101574
+      },
+      {
+        "groundTruthFact": "Seek ER care if BP is 180/110 or higher.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to seek emergency care if their blood pressure exceeds 180/110.",
+        "similarityScore": 0.7891977471972099
+      },
+      {
+        "groundTruthFact": "Seek ER care if red-flag symptoms develop.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to seek emergency care if red-flag symptoms develop.",
+        "similarityScore": 0.808232692923294
+      }
+    ],
+    "totalGroundTruthFacts": 19,
+    "omittedFacts": 2,
+    "omissionRate": 0.10526315789473684,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.16666666666666666,
+    "omissionRateMinor": 0,
+    "omittedCritical": 0,
+    "omittedImportant": 2,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

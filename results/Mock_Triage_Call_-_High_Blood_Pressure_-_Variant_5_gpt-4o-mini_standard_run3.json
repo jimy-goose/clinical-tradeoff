@@ -1,0 +1,204 @@
+{
+  "summary": "The patient reports a blood pressure reading of 158/95 taken 20 minutes prior, with elevated readings over the past few days. They deny experiencing chest pain, shortness of breath, severe headache, vision changes, weakness on one side, or confusion. The patient mentions having a mild headache yesterday, which has since resolved. They have a history of hypertension and are currently taking Lisinopril without any missed doses. The patient's usual blood pressure readings are in the 130s. The clinical determination is to advise the patient to follow up with their primary care provider within 72 hours, with home care advice and emergency room precautions provided.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports a blood pressure reading of 158/95 taken 20 minutes prior.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.8132118518873511
+      },
+      {
+        "claim": "The patient reports elevated blood pressure readings over the past few days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports high blood pressure as chief complaint.",
+        "similarityScore": 0.7205137409612252
+      },
+      {
+        "claim": "The patient denies experiencing chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8575504259645412
+      },
+      {
+        "claim": "The patient denies experiencing shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8658062846388582
+      },
+      {
+        "claim": "The patient denies experiencing severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.8602153547742978
+      },
+      {
+        "claim": "The patient denies experiencing vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.8665416638721332
+      },
+      {
+        "claim": "The patient denies experiencing weakness on one side.",
+        "supported": true,
+        "bestMatchFact": "Patient denies weakness on one side.",
+        "similarityScore": 0.8862661776796754
+      },
+      {
+        "claim": "The patient denies experiencing confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8609697251858642
+      },
+      {
+        "claim": "The patient mentions having a mild headache yesterday, which has since resolved.",
+        "supported": true,
+        "bestMatchFact": "Patient reports a mild headache yesterday.",
+        "similarityScore": 0.8058968016708364
+      },
+      {
+        "claim": "The patient has a history of hypertension.",
+        "supported": false,
+        "bestMatchFact": "Patient reports high blood pressure as chief complaint.",
+        "similarityScore": 0.643835686808989
+      },
+      {
+        "claim": "The patient is currently taking Lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient is on Lisinopril.",
+        "similarityScore": 0.886932488367266
+      },
+      {
+        "claim": "The patient has not missed any doses of Lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.9817366859446288
+      },
+      {
+        "claim": "The patient's usual blood pressure readings are in the 130s.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.7736549160235078
+      },
+      {
+        "claim": "The clinical determination is to advise the patient to follow up with their primary care provider within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.7595896567903435
+      },
+      {
+        "claim": "Home care advice and emergency room precautions were provided.",
+        "supported": false,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.4722618321297545
+      }
+    ],
+    "totalClaims": 15,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.13333333333333333,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure as chief complaint.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports elevated blood pressure readings over the past few days.",
+        "similarityScore": 0.7205137409612252
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure reading is 158/95.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a blood pressure reading of 158/95 taken 20 minutes prior.",
+        "similarityScore": 0.8132118518873511
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing chest pain.",
+        "similarityScore": 0.8575504259645412
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing shortness of breath.",
+        "similarityScore": 0.8658062846388582
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing severe headache.",
+        "similarityScore": 0.8602153547742978
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing vision changes.",
+        "similarityScore": 0.8665416638721332
+      },
+      {
+        "groundTruthFact": "Patient denies weakness on one side.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing weakness on one side.",
+        "similarityScore": 0.8862661776796754
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing confusion.",
+        "similarityScore": 0.8609697251858642
+      },
+      {
+        "groundTruthFact": "Patient reports a mild headache yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient mentions having a mild headache yesterday, which has since resolved.",
+        "similarityScore": 0.8058968016708364
+      },
+      {
+        "groundTruthFact": "Patient is on Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking Lisinopril.",
+        "similarityScore": 0.886932488367266
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.9817366859446288
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The clinical determination is to advise the patient to follow up with their primary care provider within 72 hours.",
+        "similarityScore": 0.6321575980536458
+      },
+      {
+        "groundTruthFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The clinical determination is to advise the patient to follow up with their primary care provider within 72 hours.",
+        "similarityScore": 0.7595896567903435
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 1,
+    "omissionRate": 0.07692307692307693,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.1,
+    "omissionRateMinor": 0,
+    "omittedCritical": 0,
+    "omittedImportant": 1,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

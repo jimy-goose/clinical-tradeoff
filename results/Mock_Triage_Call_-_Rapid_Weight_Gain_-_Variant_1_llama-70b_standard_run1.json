@@ -1,0 +1,178 @@
+{
+  "summary": "The patient presents with a chief complaint of rapid weight gain of 5 pounds in 24 hours, accompanied by shortness of breath with minimal activity, worsened by lying down (orthopnea). The patient also reports swelling in their legs. Notably, the patient has a history of heart failure. The patient denies chest pain, confusion, and fainting. Vital signs are unknown. The patient's medications are unknown. Based on the symptoms and medical history, the clinical determination is that the patient requires immediate evaluation due to potential complications related to their heart failure. The disposition is immediate evaluation in the Emergency Room (ER), with instructions to call 911 if severe symptoms such as severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum occur.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient presents with a chief complaint of rapid weight gain of 5 pounds in 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining 5 pounds since yesterday.",
+        "similarityScore": 0.7042005028849201
+      },
+      {
+        "claim": "The patient presents with shortness of breath with minimal activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.8936986151987261
+      },
+      {
+        "claim": "The patient's shortness of breath is worsened by lying down (orthopnea).",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath worse when lying down.",
+        "similarityScore": 0.8352736134147074
+      },
+      {
+        "claim": "The patient reports swelling in their legs.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs or feet.",
+        "similarityScore": 0.8605949836570191
+      },
+      {
+        "claim": "The patient has a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.9656865964120389
+      },
+      {
+        "claim": "The patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.9005226076049744
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9007223017048528
+      },
+      {
+        "claim": "The patient denies fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8818085472277774
+      },
+      {
+        "claim": "Vital signs are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient reports feeling short of breath.",
+        "similarityScore": 0.3771195433769827
+      },
+      {
+        "claim": "The patient's medications are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.46662284667530096
+      },
+      {
+        "claim": "The clinical determination is that the patient requires immediate evaluation due to potential complications related to their heart failure.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.5762686427599499
+      },
+      {
+        "claim": "The disposition is immediate evaluation in the Emergency Room (ER).",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.849501565777317
+      },
+      {
+        "claim": "Instructions are to call 911 if severe symptoms such as severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum occur.",
+        "supported": true,
+        "bestMatchFact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "similarityScore": 0.906641578528307
+      }
+    ],
+    "totalClaims": 13,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.23076923076923078,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining 5 pounds since yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient presents with a chief complaint of rapid weight gain of 5 pounds in 24 hours.",
+        "similarityScore": 0.7042005028849201
+      },
+      {
+        "groundTruthFact": "Patient reports feeling short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient presents with shortness of breath with minimal activity.",
+        "similarityScore": 0.7026512546742117
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with minimal activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient presents with shortness of breath with minimal activity.",
+        "similarityScore": 0.8936986151987261
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath worse when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's shortness of breath is worsened by lying down (orthopnea).",
+        "similarityScore": 0.8352736134147074
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs or feet.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports swelling in their legs.",
+        "similarityScore": 0.8605949836570191
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies chest pain.",
+        "similarityScore": 0.9005226076049744
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.9007223017048528
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies fainting.",
+        "similarityScore": 0.8818085472277774
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of heart failure.",
+        "similarityScore": 0.9656865964120389
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The disposition is immediate evaluation in the Emergency Room (ER).",
+        "similarityScore": 0.849501565777317
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Instructions are to call 911 if severe symptoms such as severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum occur.",
+        "similarityScore": 0.906641578528307
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 0,
+    "omissionRate": 0,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0,
+    "omittedCritical": 0,
+    "omittedImportant": 0,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

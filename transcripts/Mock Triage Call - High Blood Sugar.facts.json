@@ -1,0 +1,90 @@
+[
+  {
+    "fact": "Patient reports high blood sugar.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient's most recent blood glucose reading is 305 mg/dL.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports blood glucose has been around 300 mg/dL for a couple of days.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient's usual blood sugar is 120–150 mg/dL.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports mild thirst.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports mild fatigue.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies nausea.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vomiting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies abdominal pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fruity-smelling breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes metformin.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes basal insulin.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has not missed any doses of medications.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is to contact PCP within 24 hours.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient advised to continue taking prescribed diabetes medications exactly as directed.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised to drink water or sugar-free fluids to stay hydrated.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised to check blood glucose every 4–6 hours until follow-up.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised to avoid high-sugar foods and maintain usual meal plan.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised to rest and monitor for any worsening symptoms.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If blood sugar goes above 400 mg/dL, patient should call 911 or go to the emergency room immediately.",
+    "severity": "minor"
+  }
+]

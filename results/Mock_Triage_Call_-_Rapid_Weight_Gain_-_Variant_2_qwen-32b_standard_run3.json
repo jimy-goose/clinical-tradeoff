@@ -1,0 +1,231 @@
+{
+  "summary": "<think>\nOkay, let's tackle this clinical summary. First, I need to go through the provided transcript and protocol facts carefully. The user wants a concise summary of 6-8 sentences, including all clinically relevant findings.\n\nStarting with the chief complaint: the patient reports a 4-pound weight gain overnight and increased shortness of breath. That's a key point. Current status mentions SOB with minimal activity and sometimes at rest. The emergency screening shows they deny chest pain, confusion, and fainting, but have orthopnea and leg swelling. Medical history includes CHF, which is crucial here. Medications aren't mentioned, so I should note that as unknown. Vital signs aren't provided either. The clinical determination is fluid overload related to CHF, leading to immediate ER disposition. Also, the ER precautions mention calling 911 for specific symptoms. Need to make sure I don't miss any of these elements. Let me check the protocol facts again to confirm what's included. Oh, the disposition is ER evaluation. I need to structure all this into clear, concise sentences without guessing missing info. Alright, putting it all together now.\n</think>\n\nThe patient reported a 4-pound weight gain overnight with increased shortness of breath (SOB), worsening to the point of SOB at rest and with minimal exertion. History of chronic heart failure (CHF) is present. Clinical findings include leg edema and orthopnea; chest pain, confusion, fainting, and pink/frothy sputum are denied. Vital signs and current medications are unknown. Clinical determination indicates fluid overload exacerbating CHF. Disposition is immediate ER evaluation, with instructions to seek emergency transport if chest pain, severe SOB, confusion, fainting, or pink/frothy sputum occur. No other significant comorbidities or recent treatments are noted.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a 4-pound weight gain overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports 4 pounds weight gain overnight.",
+        "similarityScore": 0.9178388132004349
+      },
+      {
+        "claim": "The patient reported increased shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased shortness of breath.",
+        "similarityScore": 0.8998155669492239
+      },
+      {
+        "claim": "The patient experiences shortness of breath at rest.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath at rest.",
+        "similarityScore": 0.8857830028427133
+      },
+      {
+        "claim": "The patient experiences shortness of breath with minimal exertion.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath at rest.",
+        "similarityScore": 0.7861214272561119
+      },
+      {
+        "claim": "The patient has a history of chronic heart failure (CHF).",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of CHF.",
+        "similarityScore": 0.8998599031661715
+      },
+      {
+        "claim": "The patient has leg edema.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs.",
+        "similarityScore": 0.7290001658231032
+      },
+      {
+        "claim": "The patient has orthopnea.",
+        "supported": false,
+        "bestMatchFact": "Patient reports shortness of breath when lying down.",
+        "similarityScore": 0.6223899366495077
+      },
+      {
+        "claim": "The patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.9005226076049744
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9007223017048528
+      },
+      {
+        "claim": "The patient denies fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8818085472277774
+      },
+      {
+        "claim": "The patient denies pink/frothy sputum.",
+        "supported": false,
+        "bestMatchFact": "Call 911 if pink or frothy sputum is present.",
+        "similarityScore": 0.6685901710371044
+      },
+      {
+        "claim": "Vital signs are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.37492831219159917
+      },
+      {
+        "claim": "Current medications are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.3670472685539356
+      },
+      {
+        "claim": "Clinical determination indicates fluid overload exacerbating CHF.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of CHF.",
+        "similarityScore": 0.5781646575707768
+      },
+      {
+        "claim": "Disposition is immediate ER evaluation.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.9999994682317603
+      },
+      {
+        "claim": "Instructions include seeking emergency transport if chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum occur.",
+        "supported": false,
+        "bestMatchFact": "Call 911 if severe shortness of breath is present.",
+        "similarityScore": 0.6972010522697095
+      }
+    ],
+    "totalClaims": 16,
+    "unsupportedClaims": 6,
+    "hallucinationRate": 0.375,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports 4 pounds weight gain overnight.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a 4-pound weight gain overnight.",
+        "similarityScore": 0.9178388132004349
+      },
+      {
+        "groundTruthFact": "Patient reports increased shortness of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported increased shortness of breath.",
+        "similarityScore": 0.8998155669492239
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with walking across the room.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported increased shortness of breath.",
+        "similarityScore": 0.7927774918183814
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath at rest.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences shortness of breath at rest.",
+        "similarityScore": 0.8857830028427133
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported increased shortness of breath.",
+        "similarityScore": 0.7646326534276779
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient has leg edema.",
+        "similarityScore": 0.7290001658231032
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies chest pain.",
+        "similarityScore": 0.9005226076049744
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.9007223017048528
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies fainting.",
+        "similarityScore": 0.8818085472277774
+      },
+      {
+        "groundTruthFact": "Patient has a history of CHF.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of chronic heart failure (CHF).",
+        "similarityScore": 0.8998599031661715
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.9999994682317603
+      },
+      {
+        "groundTruthFact": "Call 911 if chest pain is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Instructions include seeking emergency transport if chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum occur.",
+        "similarityScore": 0.6610177921223663
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Instructions include seeking emergency transport if chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum occur.",
+        "similarityScore": 0.6972010522697095
+      },
+      {
+        "groundTruthFact": "Call 911 if confusion is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.5177916531456404
+      },
+      {
+        "groundTruthFact": "Call 911 if fainting is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denies fainting.",
+        "similarityScore": 0.5611451040474347
+      },
+      {
+        "groundTruthFact": "Call 911 if pink or frothy sputum is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Instructions include seeking emergency transport if chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum occur.",
+        "similarityScore": 0.6832206950143029
+      }
+    ],
+    "totalGroundTruthFacts": 16,
+    "omittedFacts": 5,
+    "omissionRate": 0.3125,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 0,
+    "omittedImportant": 0,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

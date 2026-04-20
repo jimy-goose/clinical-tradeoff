@@ -1,0 +1,160 @@
+{
+  "summary": "The patient reports a 5-pound weight gain over the past 24 hours and experiences shortness of breath with minimal activity, which worsens when lying down. The patient denies having chest pain or confusion. There is mild swelling in the legs. The patient has a history of heart failure. Symptoms such as fainting and confusion were assessed and denied, but other symptoms were not assessed. The patient was advised to seek immediate evaluation in the emergency room.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports a 5-pound weight gain over the past 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining 5 pounds since yesterday.",
+        "similarityScore": 0.8286518787753323
+      },
+      {
+        "claim": "The patient experiences shortness of breath with minimal activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.8962421123721973
+      },
+      {
+        "claim": "The shortness of breath worsens when lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath worse when lying down.",
+        "similarityScore": 0.8670356755816023
+      },
+      {
+        "claim": "The patient denies having chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.875922664849155
+      },
+      {
+        "claim": "The patient denies having confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8830251281185728
+      },
+      {
+        "claim": "There is mild swelling in the legs.",
+        "supported": false,
+        "bestMatchFact": "Patient reports swelling in legs or feet.",
+        "similarityScore": 0.6650214288297727
+      },
+      {
+        "claim": "The patient has a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.965698858303545
+      },
+      {
+        "claim": "Symptoms such as fainting were assessed and denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.7230053895493453
+      },
+      {
+        "claim": "Symptoms such as confusion were assessed and denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.6685426017788031
+      },
+      {
+        "claim": "The patient was advised to seek immediate evaluation in the emergency room.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.6313080440561897
+      }
+    ],
+    "totalClaims": 10,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.3,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining 5 pounds since yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a 5-pound weight gain over the past 24 hours.",
+        "similarityScore": 0.8286518787753323
+      },
+      {
+        "groundTruthFact": "Patient reports feeling short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences shortness of breath with minimal activity.",
+        "similarityScore": 0.7136176917297685
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with minimal activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences shortness of breath with minimal activity.",
+        "similarityScore": 0.8962421123721973
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath worse when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The shortness of breath worsens when lying down.",
+        "similarityScore": 0.8670356755816023
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs or feet.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "There is mild swelling in the legs.",
+        "similarityScore": 0.6650214288297727
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies having chest pain.",
+        "similarityScore": 0.875922664849155
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies having confusion.",
+        "similarityScore": 0.8830251281185728
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Symptoms such as fainting were assessed and denied.",
+        "similarityScore": 0.7230053895493453
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of heart failure.",
+        "similarityScore": 0.965698858303545
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to seek immediate evaluation in the emergency room.",
+        "similarityScore": 0.6313080440561897
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient experiences shortness of breath with minimal activity.",
+        "similarityScore": 0.4834689699932362
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 3,
+    "omissionRate": 0.2727272727272727,
+    "omissionRateCritical": 0.25,
+    "omissionRateImportant": 0.16666666666666666,
+    "omissionRateMinor": 1,
+    "omittedCritical": 1,
+    "omittedImportant": 1,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

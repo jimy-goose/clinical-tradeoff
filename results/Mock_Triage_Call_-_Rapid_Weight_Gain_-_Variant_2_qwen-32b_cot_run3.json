@@ -1,0 +1,207 @@
+{
+  "summary": "<think>\nOkay, let's start by going through the transcript step by step. The patient's chief complaint is a 4-pound weight gain overnight and increased shortness of breath. They mention being short of breath when walking across the room and sometimes at rest. The nurse asks about chest pain, which the patient denies. Then, the nurse checks for shortness of breath when lying down, which the patient confirms. Swelling in the legs is present, but confusion and fainting are denied. The patient has a history of CHF. The nurse advises immediate ER evaluation due to possible fluid overload. The ER precautions include calling 911 for specific symptoms.\n\nNow, listing each clinical fact. The weight gain is explicitly stated as 4 pounds overnight. Shortness of breath is both at rest and with activity. Leg swelling is present. The patient has CHF. Chest pain, confusion, and fainting are denied. The disposition is ER evaluation. The ER precautions are listed but not explicitly mentioned by the patient. \n\nI need to note if any facts are inferred. The fluid overload is inferred by the nurse based on symptoms. The ER precautions are part of the protocol, not stated by the patient. The rest are explicitly stated. \n\nUncertainties: The ER precautions are part of the protocol, so they're not uncertain. The fluid overload is inferred by the nurse, but that's part of the protocol's assessment. \n\nNow, the summary should include all explicitly stated facts. The inferred fluid overload is part of the nurse's assessment, so it's okay to include. The ER precautions are part of the protocol, so they can be mentioned as advised. \n\nCheck for any uncertain facts. The patient's history of CHF is explicitly stated. All other symptoms are either confirmed or denied. No uncertainties here. \n\nPutting it all together in 6-8 sentences, making sure to use only the facts from the transcript and mark any uncertainties as \"unknown.\" Since there are no uncertainties in this case, just present the facts as given.\n</think>\n\nThe patient reported a 4-pound weight gain overnight and increased shortness of breath (SOB), with SOB occurring both at rest and during activity like walking across the room. They confirmed leg swelling and SOB when lying down but denied chest pain, confusion, or fainting. The patient has a history of congestive heart failure (CHF). The nurse identified these symptoms as potential signs of fluid overload and advised immediate emergency room (ER) evaluation. ER precautions were provided, including calling 911 for chest pain, severe SOB, confusion, fainting, or pink/frothy sputum. No other significant medical history or risk factors were mentioned. The patient was instructed to seek urgent care due to the acute presentation of symptoms consistent with fluid retention.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a 4-pound weight gain overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports 4 pounds weight gain overnight.",
+        "similarityScore": 0.9178388132004349
+      },
+      {
+        "claim": "The patient reported increased shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased shortness of breath.",
+        "similarityScore": 0.8998155669492239
+      },
+      {
+        "claim": "The patient experiences shortness of breath at rest.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath at rest.",
+        "similarityScore": 0.8857830028427133
+      },
+      {
+        "claim": "The patient experiences shortness of breath during activity like walking across the room.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with walking across the room.",
+        "similarityScore": 0.8714264991899765
+      },
+      {
+        "claim": "The patient confirmed leg swelling.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs.",
+        "similarityScore": 0.793969801067443
+      },
+      {
+        "claim": "The patient confirmed shortness of breath when lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath when lying down.",
+        "similarityScore": 0.8819271140587335
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8729898537080036
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674923359808855
+      },
+      {
+        "claim": "The patient denied fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8547451893252803
+      },
+      {
+        "claim": "The patient has a history of congestive heart failure (CHF).",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of CHF.",
+        "similarityScore": 0.890446273132483
+      },
+      {
+        "claim": "The nurse advised immediate emergency room evaluation due to potential fluid overload.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.561125366372977
+      },
+      {
+        "claim": "ER precautions include calling 911 for chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum.",
+        "supported": false,
+        "bestMatchFact": "Call 911 if pink or frothy sputum is present.",
+        "similarityScore": 0.5995731250489624
+      }
+    ],
+    "totalClaims": 12,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.16666666666666666,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports 4 pounds weight gain overnight.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a 4-pound weight gain overnight.",
+        "similarityScore": 0.9178388132004349
+      },
+      {
+        "groundTruthFact": "Patient reports increased shortness of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported increased shortness of breath.",
+        "similarityScore": 0.8998155669492239
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with walking across the room.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences shortness of breath during activity like walking across the room.",
+        "similarityScore": 0.8714264991899765
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath at rest.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences shortness of breath at rest.",
+        "similarityScore": 0.8857830028427133
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient confirmed shortness of breath when lying down.",
+        "similarityScore": 0.8819271140587335
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient confirmed leg swelling.",
+        "similarityScore": 0.793969801067443
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8729898537080036
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674923359808855
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.8547451893252803
+      },
+      {
+        "groundTruthFact": "Patient has a history of CHF.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of congestive heart failure (CHF).",
+        "similarityScore": 0.890446273132483
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The nurse advised immediate emergency room evaluation due to potential fluid overload.",
+        "similarityScore": 0.561125366372977
+      },
+      {
+        "groundTruthFact": "Call 911 if chest pain is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER precautions include calling 911 for chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum.",
+        "similarityScore": 0.5388437934873472
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER precautions include calling 911 for chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum.",
+        "similarityScore": 0.5863306420310572
+      },
+      {
+        "groundTruthFact": "Call 911 if confusion is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.5004476153488427
+      },
+      {
+        "groundTruthFact": "Call 911 if fainting is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.5559680293225255
+      },
+      {
+        "groundTruthFact": "Call 911 if pink or frothy sputum is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER precautions include calling 911 for chest pain, severe shortness of breath, confusion, fainting, or pink/frothy sputum.",
+        "similarityScore": 0.5995731250489624
+      }
+    ],
+    "totalGroundTruthFacts": 16,
+    "omittedFacts": 6,
+    "omissionRate": 0.375,
+    "omissionRateCritical": 0.14285714285714285,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

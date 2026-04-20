@@ -1,0 +1,346 @@
+{
+  "summary": "The patient reports a fasting blood sugar level of 340 mg/dL, which is significantly elevated compared to their usual range of 130 to 160 mg/dL. This high reading has been trending upward over the past three days, with previous values of 310 and 280 mg/dL. The patient experiences increased thirst, frequent urination, mild blurry vision, and fatigue, but denies any nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath. They are currently taking metformin 1000 mg twice daily and glipizide 5 mg once daily, with no missed doses reported. The patient also mentioned having a cold last week, which may be contributing to their elevated blood sugar levels. The nurse advised contacting the primary care provider within 24 hours for medication adjustment and reviewed home care instructions and emergency precautions. The patient acknowledged understanding the recommendations.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports a fasting blood sugar level of 340 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "similarityScore": 0.8261883491236869
+      },
+      {
+        "claim": "The patient's usual fasting blood sugar range is 130 to 160 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+        "similarityScore": 0.8190430154408568
+      },
+      {
+        "claim": "The patient's blood sugar level has been trending upward over the past three days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar has been running high.",
+        "similarityScore": 0.7118917120166272
+      },
+      {
+        "claim": "The patient's blood sugar level was 310 mg/dL three days ago.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar was 310 mg/dL the day before.",
+        "similarityScore": 0.8358008042585148
+      },
+      {
+        "claim": "The patient's blood sugar level was 280 mg/dL two days ago.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar was 280 mg/dL yesterday.",
+        "similarityScore": 0.8424230741129025
+      },
+      {
+        "claim": "The patient experiences increased thirst.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.8636609996766181
+      },
+      {
+        "claim": "The patient experiences frequent urination.",
+        "supported": true,
+        "bestMatchFact": "Patient reports frequent urination.",
+        "similarityScore": 0.8527646276207661
+      },
+      {
+        "claim": "The patient experiences mild blurry vision.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild blurry vision.",
+        "similarityScore": 0.8665265272605707
+      },
+      {
+        "claim": "The patient experiences fatigue.",
+        "supported": false,
+        "bestMatchFact": "Patient reports feeling pretty tired.",
+        "similarityScore": 0.6695790823403515
+      },
+      {
+        "claim": "The patient denies nausea.",
+        "supported": true,
+        "bestMatchFact": "Patient denies nausea.",
+        "similarityScore": 0.8963731917009242
+      },
+      {
+        "claim": "The patient denies vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.890074717549431
+      },
+      {
+        "claim": "The patient denies abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8961571940004281
+      },
+      {
+        "claim": "The patient denies rapid breathing.",
+        "supported": true,
+        "bestMatchFact": "Patient denies rapid breathing.",
+        "similarityScore": 0.9097491948513654
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9007365927719976
+      },
+      {
+        "claim": "The patient denies fruity breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity smell to breath.",
+        "similarityScore": 0.8824808946348636
+      },
+      {
+        "claim": "The patient is currently taking metformin 1000 mg twice daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Metformin 1000 mg twice a day.",
+        "similarityScore": 0.8405361617829749
+      },
+      {
+        "claim": "The patient is currently taking glipizide 5 mg once daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Glipizide 5 mg once a day.",
+        "similarityScore": 0.8539559103692758
+      },
+      {
+        "claim": "The patient reports no missed doses of medication.",
+        "supported": true,
+        "bestMatchFact": "Patient denies missing any doses of medication.",
+        "similarityScore": 0.8540495032406517
+      },
+      {
+        "claim": "The patient mentioned having a cold last week.",
+        "supported": true,
+        "bestMatchFact": "Patient had a cold last week.",
+        "similarityScore": 0.9070982546913272
+      },
+      {
+        "claim": "The nurse advised contacting the primary care provider within 24 hours for medication adjustment.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.6726787541884669
+      }
+    ],
+    "totalClaims": 20,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.1,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood sugar has been running high.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood sugar level has been trending upward over the past three days.",
+        "similarityScore": 0.7118917120166272
+      },
+      {
+        "groundTruthFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a fasting blood sugar level of 340 mg/dL.",
+        "similarityScore": 0.8261883491236869
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's usual fasting blood sugar range is 130 to 160 mg/dL.",
+        "similarityScore": 0.8190430154408568
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies nausea.",
+        "similarityScore": 0.8963731917009242
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies vomiting.",
+        "similarityScore": 0.890074717549431
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies abdominal pain.",
+        "similarityScore": 0.8961571940004281
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies rapid breathing.",
+        "similarityScore": 0.7037484779100898
+      },
+      {
+        "groundTruthFact": "Patient denies rapid breathing.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies rapid breathing.",
+        "similarityScore": 0.9097491948513654
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.9007365927719976
+      },
+      {
+        "groundTruthFact": "Patient denies difficulty thinking clearly.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.6959909537129831
+      },
+      {
+        "groundTruthFact": "Patient denies fruity smell to breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies fruity breath.",
+        "similarityScore": 0.8824808946348636
+      },
+      {
+        "groundTruthFact": "Patient reports increased thirst.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences increased thirst.",
+        "similarityScore": 0.8636609996766181
+      },
+      {
+        "groundTruthFact": "Patient reports frequent urination.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences frequent urination.",
+        "similarityScore": 0.8527646276207661
+      },
+      {
+        "groundTruthFact": "Patient reports mild blurry vision.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences mild blurry vision.",
+        "similarityScore": 0.8665265272605707
+      },
+      {
+        "groundTruthFact": "Patient reports feeling pretty tired.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient experiences fatigue.",
+        "similarityScore": 0.6695790823403515
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 280 mg/dL yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood sugar level was 280 mg/dL two days ago.",
+        "similarityScore": 0.8424230741129025
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 310 mg/dL the day before.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood sugar level was 310 mg/dL three days ago.",
+        "similarityScore": 0.8358008042585148
+      },
+      {
+        "groundTruthFact": "Patient takes Metformin 1000 mg twice a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking metformin 1000 mg twice daily.",
+        "similarityScore": 0.8405361617829749
+      },
+      {
+        "groundTruthFact": "Patient takes Glipizide 5 mg once a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking glipizide 5 mg once daily.",
+        "similarityScore": 0.8539559103692758
+      },
+      {
+        "groundTruthFact": "Patient denies missing any doses of medication.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports no missed doses of medication.",
+        "similarityScore": 0.8540495032406517
+      },
+      {
+        "groundTruthFact": "Patient had a cold last week.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient mentioned having a cold last week.",
+        "similarityScore": 0.9070982546913272
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The nurse advised contacting the primary care provider within 24 hours for medication adjustment.",
+        "similarityScore": 0.6726787541884669
+      },
+      {
+        "groundTruthFact": "Patient advised to continue all diabetes medications as prescribed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is currently taking metformin 1000 mg twice daily.",
+        "similarityScore": 0.5391841593656932
+      },
+      {
+        "groundTruthFact": "Patient advised to drink plenty of water and sugar-free fluids.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient experiences increased thirst.",
+        "similarityScore": 0.5532702014413533
+      },
+      {
+        "groundTruthFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient's blood sugar level was 310 mg/dL three days ago.",
+        "similarityScore": 0.5415065375967163
+      },
+      {
+        "groundTruthFact": "Patient advised to eat regular, balanced meals and avoid sugary foods.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is currently taking metformin 1000 mg twice daily.",
+        "similarityScore": 0.37840158937349627
+      },
+      {
+        "groundTruthFact": "Patient advised to rest and avoid strenuous exercise until sugar normalizes.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient's blood sugar level was 310 mg/dL three days ago.",
+        "similarityScore": 0.5129816043385382
+      },
+      {
+        "groundTruthFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient reports a fasting blood sugar level of 340 mg/dL.",
+        "similarityScore": 0.5950942397624395
+      },
+      {
+        "groundTruthFact": "If vomiting, abdominal pain, rapid breathing, confusion, or feeling like passing out occurs, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denies rapid breathing.",
+        "similarityScore": 0.34715609071345
+      }
+    ],
+    "totalGroundTruthFacts": 29,
+    "omittedFacts": 10,
+    "omissionRate": 0.3448275862068966,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.16666666666666666,
+    "omissionRateMinor": 1,
+    "omittedCritical": 0,
+    "omittedImportant": 3,
+    "omittedMinor": 7
+  },
+  "teachingMoment": null
+}

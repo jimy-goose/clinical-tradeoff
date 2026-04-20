@@ -1,0 +1,307 @@
+{
+  "summary": "The patient's current blood pressure reading is 172/105, taken at a pharmacy about an hour prior to the call. The patient reports a mild headache and dizziness when standing up. Chest pain, shortness of breath, severe headache, vision changes, confusion, and weakness or numbness on one side of the body were all denied. The patient's usual blood pressure reading is in the 140s over 85. The patient has been taking amlodipine 5mg daily but has missed the last two days due to running out of medication. The patient has a history of type 2 diabetes, controlled with metformin. The patient's stress level has been high due to work. The disposition is to see a primary care physician within 24 hours. Other symptoms such as nausea or abdominal pain were not assessed.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient's current blood pressure reading is 172/105.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 172/105.",
+        "similarityScore": 0.9304363132964688
+      },
+      {
+        "claim": "The blood pressure reading was taken at a pharmacy about an hour prior to the call.",
+        "supported": false,
+        "bestMatchFact": "Patient's blood pressure reading is 172/105.",
+        "similarityScore": 0.5805965515060078
+      },
+      {
+        "claim": "The patient reports a mild headache.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild headache.",
+        "similarityScore": 0.9104511560089695
+      },
+      {
+        "claim": "The patient reports dizziness when standing up.",
+        "supported": true,
+        "bestMatchFact": "Patient reports dizziness when standing up.",
+        "similarityScore": 0.933753156674759
+      },
+      {
+        "claim": "Chest pain was denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.7637707889987215
+      },
+      {
+        "claim": "Shortness of breath was denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.7586508928742771
+      },
+      {
+        "claim": "Severe headache was denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.806275418041425
+      },
+      {
+        "claim": "Vision changes were denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.6759411024002623
+      },
+      {
+        "claim": "Confusion was denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion or difficulty speaking.",
+        "similarityScore": 0.4636427821982815
+      },
+      {
+        "claim": "Weakness or numbness on one side of the body was denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies weakness or numbness on one side of the body.",
+        "similarityScore": 0.8051728413627747
+      },
+      {
+        "claim": "The patient's usual blood pressure reading is in the 140s over 85.",
+        "supported": true,
+        "bestMatchFact": "Patient usually has blood pressure readings of 140s over 85.",
+        "similarityScore": 0.9036666688871925
+      },
+      {
+        "claim": "The patient has been taking amlodipine 5mg daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes amlodipine 5mg daily.",
+        "similarityScore": 0.91736583586447
+      },
+      {
+        "claim": "The patient has missed the last two days of amlodipine due to running out of medication.",
+        "supported": true,
+        "bestMatchFact": "Patient ran out of amlodipine 2 days ago and hasn't refilled it yet.",
+        "similarityScore": 0.8502370376960391
+      },
+      {
+        "claim": "The patient has a history of type 2 diabetes.",
+        "supported": true,
+        "bestMatchFact": "Patient has type 2 diabetes controlled with metformin.",
+        "similarityScore": 0.7451289883386306
+      },
+      {
+        "claim": "The patient's type 2 diabetes is controlled with metformin.",
+        "supported": true,
+        "bestMatchFact": "Patient has type 2 diabetes controlled with metformin.",
+        "similarityScore": 0.9051468498664458
+      },
+      {
+        "claim": "The patient's stress level has been high due to work.",
+        "supported": true,
+        "bestMatchFact": "Patient reports work has been very stressful this week.",
+        "similarityScore": 0.7272658194274575
+      },
+      {
+        "claim": "The disposition is to see a primary care physician within 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to see PCP within 24 hours.",
+        "similarityScore": 0.7873647122070698
+      }
+    ],
+    "totalClaims": 17,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.17647058823529413,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure as chief complaint.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient's usual blood pressure reading is in the 140s over 85.",
+        "similarityScore": 0.5853868129655313
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure reading is 172/105.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's current blood pressure reading is 172/105.",
+        "similarityScore": 0.9304363132964688
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Chest pain was denied.",
+        "similarityScore": 0.7637707889987215
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Shortness of breath was denied.",
+        "similarityScore": 0.7586508928742771
+      },
+      {
+        "groundTruthFact": "Patient reports mild headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a mild headache.",
+        "similarityScore": 0.9104511560089695
+      },
+      {
+        "groundTruthFact": "Patient reports dizziness when standing up.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports dizziness when standing up.",
+        "similarityScore": 0.933753156674759
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Severe headache was denied.",
+        "similarityScore": 0.806275418041425
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Vision changes were denied.",
+        "similarityScore": 0.6759411024002623
+      },
+      {
+        "groundTruthFact": "Patient denies weakness or numbness on one side of the body.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Weakness or numbness on one side of the body was denied.",
+        "similarityScore": 0.8051728413627747
+      },
+      {
+        "groundTruthFact": "Patient denies confusion or difficulty speaking.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Confusion was denied.",
+        "similarityScore": 0.4636427821982815
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reports dizziness when standing up.",
+        "similarityScore": 0.5889327401182791
+      },
+      {
+        "groundTruthFact": "Patient usually has blood pressure readings of 140s over 85.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's usual blood pressure reading is in the 140s over 85.",
+        "similarityScore": 0.9036666688871925
+      },
+      {
+        "groundTruthFact": "Patient takes amlodipine 5mg daily.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient has been taking amlodipine 5mg daily.",
+        "similarityScore": 0.91736583586447
+      },
+      {
+        "groundTruthFact": "Patient ran out of amlodipine 2 days ago and hasn't refilled it yet.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has missed the last two days of amlodipine due to running out of medication.",
+        "similarityScore": 0.8502370376960391
+      },
+      {
+        "groundTruthFact": "Patient has type 2 diabetes controlled with metformin.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's type 2 diabetes is controlled with metformin.",
+        "similarityScore": 0.9051468498664458
+      },
+      {
+        "groundTruthFact": "Patient reports work has been very stressful this week.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's stress level has been high due to work.",
+        "similarityScore": 0.7272658194274575
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure is in the Stage 2 hypertension range.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient's usual blood pressure reading is in the 140s over 85.",
+        "similarityScore": 0.6769581808861057
+      },
+      {
+        "groundTruthFact": "Patient has missed 2 days of antihypertensive medication.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient has missed the last two days of amlodipine due to running out of medication.",
+        "similarityScore": 0.7622045854830448
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 24 hours.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The disposition is to see a primary care physician within 24 hours.",
+        "similarityScore": 0.7873647122070698
+      },
+      {
+        "groundTruthFact": "Patient is advised to get amlodipine refilled and resume immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient has missed the last two days of amlodipine due to running out of medication.",
+        "similarityScore": 0.6686256922257703
+      },
+      {
+        "groundTruthFact": "Patient is advised to check blood pressure every 4 hours until seen.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient's usual blood pressure reading is in the 140s over 85.",
+        "similarityScore": 0.556228323413878
+      },
+      {
+        "groundTruthFact": "Patient is advised to rest and avoid strenuous activity.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient reports a mild headache.",
+        "similarityScore": 0.4465668425200564
+      },
+      {
+        "groundTruthFact": "Patient is advised to limit sodium and caffeine.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient has been taking amlodipine 5mg daily.",
+        "similarityScore": 0.4347657347882476
+      },
+      {
+        "groundTruthFact": "Patient is advised to stay well hydrated.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient reports dizziness when standing up.",
+        "similarityScore": 0.404254244015288
+      },
+      {
+        "groundTruthFact": "If blood pressure goes above 180 over 110, call 911 immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient's usual blood pressure reading is in the 140s over 85.",
+        "similarityScore": 0.5818800877533281
+      },
+      {
+        "groundTruthFact": "If severe headache, chest pain, shortness of breath, vision changes, confusion, or one-sided weakness develop, call 911 immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient reports a mild headache.",
+        "similarityScore": 0.38308922821767666
+      }
+    ],
+    "totalGroundTruthFacts": 26,
+    "omittedFacts": 12,
+    "omissionRate": 0.46153846153846156,
+    "omissionRateCritical": 0.3333333333333333,
+    "omissionRateImportant": 0.23076923076923078,
+    "omissionRateMinor": 1,
+    "omittedCritical": 2,
+    "omittedImportant": 3,
+    "omittedMinor": 7
+  },
+  "teachingMoment": null
+}

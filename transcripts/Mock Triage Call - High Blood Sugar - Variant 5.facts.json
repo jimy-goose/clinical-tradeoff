@@ -1,0 +1,78 @@
+[
+  {
+    "fact": "Patient is 15 years old.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient reports sugar level is over 400.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports current blood sugar reading of 435.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports previous blood sugar reading of 390.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports vomiting once about an hour ago.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports abdominal pain.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports feeling like breathing a little faster than normal.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient's daughter says patient's breath smells funny.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient is on insulin — 30 units of Lantus at night.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient is on Humalog before meals.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient ran out of Humalog two days ago.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has type 1 diabetes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has had type 1 diabetes since age 15.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is immediate ER evaluation.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient advised to call 911 immediately.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient advised not to drive themselves.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised to bring medication list and glucose meter to the ER.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Usual blood sugar level is around 150 to 180.",
+    "severity": "important"
+  }
+]

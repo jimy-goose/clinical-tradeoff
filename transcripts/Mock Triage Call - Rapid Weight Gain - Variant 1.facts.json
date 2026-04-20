@@ -1,0 +1,46 @@
+[
+  {
+    "fact": "Patient reports gaining 5 pounds since yesterday.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports feeling short of breath.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports shortness of breath with minimal activity.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports shortness of breath worse when lying down.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports swelling in legs or feet.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fainting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has a history of heart failure.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is immediate ER evaluation.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+    "severity": "minor"
+  }
+]

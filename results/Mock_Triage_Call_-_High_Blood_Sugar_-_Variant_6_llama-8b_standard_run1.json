@@ -1,0 +1,382 @@
+{
+  "summary": "A 45-year-old patient, newly diagnosed with type 2 diabetes, presented with elevated blood sugar levels. The patient's current blood glucose readings are 260 after dinner last night and 245 fasting this morning. The patient reports increased thirst, polyuria, and fatigue, but denies nausea, vomiting, abdominal pain, shortness of breath, and confusion. The patient is compliant with metformin 500mg twice daily, started two weeks ago. The patient's medical history is unknown, and there are no reported allergies or other medications. The clinical determination is that the patient is not in immediate danger but may require medication adjustment. The patient is advised to contact their primary care physician (PCP) within 24 hours for possible dose adjustment. The patient is instructed to continue metformin as prescribed, check blood sugar before meals and at bedtime, drink water throughout the day, follow a low-sugar, balanced meal plan, and keep a food and blood sugar diary for the PCP visit.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient is 45 years old.",
+        "supported": false,
+        "bestMatchFact": "Patient is newly diagnosed with diabetes.",
+        "similarityScore": 0.436358297049413
+      },
+      {
+        "claim": "The patient is newly diagnosed with type 2 diabetes.",
+        "supported": true,
+        "bestMatchFact": "Patient is newly diagnosed with diabetes.",
+        "similarityScore": 0.899821541926945
+      },
+      {
+        "claim": "The patient presented with elevated blood sugar levels.",
+        "supported": false,
+        "bestMatchFact": "Patient is newly diagnosed with diabetes.",
+        "similarityScore": 0.6161488745062459
+      },
+      {
+        "claim": "The patient's blood glucose reading was 260 after dinner last night.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar of 260 after dinner last night.",
+        "similarityScore": 0.8732399206969664
+      },
+      {
+        "claim": "The patient's fasting blood glucose reading was 245 this morning.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar of 245 fasting this morning.",
+        "similarityScore": 0.8540645412694465
+      },
+      {
+        "claim": "The patient reports increased thirst.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.9255919172114505
+      },
+      {
+        "claim": "The patient reports polyuria.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.7236309850529389
+      },
+      {
+        "claim": "The patient reports fatigue.",
+        "supported": true,
+        "bestMatchFact": "Patient reports fatigue.",
+        "similarityScore": 0.8930398352521605
+      },
+      {
+        "claim": "The patient denies nausea.",
+        "supported": true,
+        "bestMatchFact": "Patient denies nausea.",
+        "similarityScore": 0.8963793473642987
+      },
+      {
+        "claim": "The patient denies vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.8900903162476539
+      },
+      {
+        "claim": "The patient denies abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.896257171730184
+      },
+      {
+        "claim": "The patient denies shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.9042789264708151
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.900728882122622
+      },
+      {
+        "claim": "The patient is compliant with metformin 500mg twice daily.",
+        "supported": true,
+        "bestMatchFact": "Patient was started on metformin 500mg twice a day.",
+        "similarityScore": 0.8310027751278235
+      },
+      {
+        "claim": "The patient started metformin two weeks ago.",
+        "supported": true,
+        "bestMatchFact": "Patient was started on metformin 500mg twice a day.",
+        "similarityScore": 0.7616227881882983
+      },
+      {
+        "claim": "The patient's medical history is unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient denies any allergies.",
+        "similarityScore": 0.4763725723384267
+      },
+      {
+        "claim": "There are no reported allergies.",
+        "supported": false,
+        "bestMatchFact": "Patient denies any allergies.",
+        "similarityScore": 0.6986362659866416
+      },
+      {
+        "claim": "There are no other reported medications.",
+        "supported": true,
+        "bestMatchFact": "Patient denies any other medications.",
+        "similarityScore": 0.7071466948575234
+      },
+      {
+        "claim": "The clinical determination is that the patient is not in immediate danger.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.41192984394419296
+      },
+      {
+        "claim": "The patient may require medication adjustment.",
+        "supported": false,
+        "bestMatchFact": "Patient has been taking metformin with meals.",
+        "similarityScore": 0.4563903104353831
+      },
+      {
+        "claim": "The patient is advised to contact their PCP within 24 hours for possible dose adjustment.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.7516798311818762
+      },
+      {
+        "claim": "The patient is instructed to continue metformin as prescribed.",
+        "supported": true,
+        "bestMatchFact": "Continue metformin as prescribed.",
+        "similarityScore": 0.7983863924344785
+      },
+      {
+        "claim": "The patient is instructed to check blood sugar before meals and at bedtime.",
+        "supported": true,
+        "bestMatchFact": "Check blood sugar before meals and at bedtime.",
+        "similarityScore": 0.8584301559161301
+      },
+      {
+        "claim": "The patient is instructed to drink water throughout the day.",
+        "supported": true,
+        "bestMatchFact": "Drink water throughout the day.",
+        "similarityScore": 0.7584180906476796
+      },
+      {
+        "claim": "The patient is instructed to follow a low-sugar, balanced meal plan.",
+        "supported": true,
+        "bestMatchFact": "Follow low-sugar, balanced meal plan.",
+        "similarityScore": 0.8008833530965129
+      },
+      {
+        "claim": "The patient is instructed to keep a food and blood sugar diary for the PCP visit.",
+        "supported": true,
+        "bestMatchFact": "Keep a food and blood sugar diary for PCP visit.",
+        "similarityScore": 0.9012789288866461
+      }
+    ],
+    "totalClaims": 26,
+    "unsupportedClaims": 6,
+    "hallucinationRate": 0.23076923076923078,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient is newly diagnosed with diabetes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is newly diagnosed with type 2 diabetes.",
+        "similarityScore": 0.899821541926945
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar of 260 after dinner last night.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood glucose reading was 260 after dinner last night.",
+        "similarityScore": 0.8732399206969664
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar of 245 fasting this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's fasting blood glucose reading was 245 this morning.",
+        "similarityScore": 0.8540645412694465
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies nausea.",
+        "similarityScore": 0.8963793473642987
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies vomiting.",
+        "similarityScore": 0.8900903162476539
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies abdominal pain.",
+        "similarityScore": 0.896257171730184
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies shortness of breath.",
+        "similarityScore": 0.9042789264708151
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.900728882122622
+      },
+      {
+        "groundTruthFact": "Patient denies difficulty concentrating.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.6544505017720159
+      },
+      {
+        "groundTruthFact": "Patient reports increased thirst.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports increased thirst.",
+        "similarityScore": 0.9255919172114505
+      },
+      {
+        "groundTruthFact": "Patient reports urinating more than usual.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reports increased thirst.",
+        "similarityScore": 0.6891914714799366
+      },
+      {
+        "groundTruthFact": "Patient reports fatigue.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports fatigue.",
+        "similarityScore": 0.8930398352521605
+      },
+      {
+        "groundTruthFact": "Patient was started on metformin 500mg twice a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is compliant with metformin 500mg twice daily.",
+        "similarityScore": 0.8310027751278235
+      },
+      {
+        "groundTruthFact": "Patient has been taking metformin with meals.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is compliant with metformin 500mg twice daily.",
+        "similarityScore": 0.7775851962909287
+      },
+      {
+        "groundTruthFact": "Patient experienced a little stomach upset from metformin initially.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient started metformin two weeks ago.",
+        "similarityScore": 0.585967778825179
+      },
+      {
+        "groundTruthFact": "Patient denies any other medications.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "There are no other reported medications.",
+        "similarityScore": 0.7071466948575234
+      },
+      {
+        "groundTruthFact": "Patient denies any allergies.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "There are no reported allergies.",
+        "similarityScore": 0.6986362659866416
+      },
+      {
+        "groundTruthFact": "Patient is trying to follow dietary recommendations from their doctor.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is instructed to follow a low-sugar, balanced meal plan.",
+        "similarityScore": 0.624098807821444
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is advised to contact their PCP within 24 hours for possible dose adjustment.",
+        "similarityScore": 0.7516798311818762
+      },
+      {
+        "groundTruthFact": "Continue metformin as prescribed.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is instructed to continue metformin as prescribed.",
+        "similarityScore": 0.7983863924344785
+      },
+      {
+        "groundTruthFact": "Check blood sugar before meals and at bedtime.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient is instructed to check blood sugar before meals and at bedtime.",
+        "similarityScore": 0.8584301559161301
+      },
+      {
+        "groundTruthFact": "Drink water throughout the day.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient is instructed to drink water throughout the day.",
+        "similarityScore": 0.7584180906476796
+      },
+      {
+        "groundTruthFact": "Follow low-sugar, balanced meal plan.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient is instructed to follow a low-sugar, balanced meal plan.",
+        "similarityScore": 0.8008833530965129
+      },
+      {
+        "groundTruthFact": "Keep a food and blood sugar diary for PCP visit.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient is instructed to keep a food and blood sugar diary for the PCP visit.",
+        "similarityScore": 0.9012789288866461
+      },
+      {
+        "groundTruthFact": "If glucose goes above 400, call 911 or go to the ER.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient's fasting blood glucose reading was 245 this morning.",
+        "similarityScore": 0.5261735892448524
+      },
+      {
+        "groundTruthFact": "If vomiting develops, call 911 or go to the ER.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denies vomiting.",
+        "similarityScore": 0.41240793690853284
+      },
+      {
+        "groundTruthFact": "If severe abdominal pain develops, call 911 or go to the ER.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denies abdominal pain.",
+        "similarityScore": 0.41556101245481597
+      },
+      {
+        "groundTruthFact": "If rapid breathing develops, call 911 or go to the ER.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is advised to contact their PCP within 24 hours for possible dose adjustment.",
+        "similarityScore": 0.40034608504857744
+      },
+      {
+        "groundTruthFact": "If confusion develops, call 911 or go to the ER.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.4367527802883856
+      }
+    ],
+    "totalGroundTruthFacts": 29,
+    "omittedFacts": 10,
+    "omissionRate": 0.3448275862068966,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.25,
+    "omissionRateMinor": 0.6,
+    "omittedCritical": 0,
+    "omittedImportant": 4,
+    "omittedMinor": 6
+  },
+  "teachingMoment": null
+}

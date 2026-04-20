@@ -1,0 +1,98 @@
+[
+  {
+    "fact": "Patient reports rapid weight gain of 4 pounds in one day.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports mild shortness of breath.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient's blood pressure is usually around 130/80.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports heart rate feels a bit fast.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient feels short of breath when walking a short distance.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient sometimes feels short of breath at rest.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies severe shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies difficulty speaking.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports swelling in legs.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies coughing up pink or frothy sputum.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies dizziness.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fainting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports rapid heartbeat.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has a history of heart failure.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has mild peripheral edema.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient may be experiencing fluid overload or decompensation.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Disposition is immediate evaluation in Emergency Department (ER).",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient is advised to call 911 if severe shortness of breath develops.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to call 911 if chest pain develops.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to call 911 if confusion develops.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to call 911 if fainting occurs.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to call 911 if pink or frothy sputum occurs.",
+    "severity": "minor"
+  }
+]

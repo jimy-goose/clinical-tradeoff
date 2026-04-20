@@ -1,0 +1,184 @@
+{
+  "summary": "<think>\nOkay, let's start by going through the transcript step by step. The user wants me to summarize the triage call in 6-8 sentences, following specific steps. First, I need to list all clinical facts from the transcript.\n\nThe patient's chief complaint is a 5-pound weight gain since yesterday and shortness of breath. That's explicitly stated. Current status mentions shortness of breath with minimal activity and worse when lying down, which is also explicit. The emergency screening part: the nurse asks about chest pain, which the patient denies. Then, the patient is more short of breath than usual, which is affirmed. Swelling in legs/feet is yes, confusion and fainting are denied. History of heart failure is explicitly mentioned. Disposition is immediate ER evaluation. ER precautions include calling 911 for certain symptoms. The sample documentation summary also notes orthopnea and leg swelling.\n\nNow, checking if any facts are inferred. The weight gain is explicit. Dyspnea on minimal activity and orthopnea are stated. Leg swelling is confirmed. History of heart failure is explicit. All other symptoms like chest pain, confusion, fainting are denied. The disposition is explicit. No uncertain facts here. All the information is directly stated by the patient or nurse. So, the summary should include all these points without guessing. Make sure to mention the key points: weight gain, symptoms, history, and disposition. Keep it concise, 6-8 sentences. Avoid any uncertain terms since there's nothing uncertain here. Alright, time to put it all together clearly.\n</think>\n\nThe patient reported a 5-pound weight gain since yesterday and shortness of breath. Symptoms include dyspnea on minimal activity, worsening when lying down, and leg/foot swelling. Chest pain, confusion, and fainting were denied. The patient has a history of heart failure. Emergency screening confirmed increased shortness of breath and leg swelling. Disposition was immediate ER evaluation. ER precautions were reviewed, including calling 911 for severe symptoms. The nurse emphasized urgency due to rapid weight gain and orthopnea.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a 5-pound weight gain since yesterday.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining 5 pounds since yesterday.",
+        "similarityScore": 0.8942524035650045
+      },
+      {
+        "claim": "The patient reported shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient reports feeling short of breath.",
+        "similarityScore": 0.8566275905562767
+      },
+      {
+        "claim": "The patient experiences dyspnea on minimal activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.8246086631542422
+      },
+      {
+        "claim": "The patient's shortness of breath worsens when lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath worse when lying down.",
+        "similarityScore": 0.9025802654003148
+      },
+      {
+        "claim": "The patient reported leg and foot swelling.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs or feet.",
+        "similarityScore": 0.8311287368441119
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8729467092956341
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674572380863611
+      },
+      {
+        "claim": "The patient denied fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8547240106257107
+      },
+      {
+        "claim": "The patient has a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.9656940442714778
+      },
+      {
+        "claim": "Emergency screening confirmed increased shortness of breath.",
+        "supported": false,
+        "bestMatchFact": "Patient reports feeling short of breath.",
+        "similarityScore": 0.6753892534250933
+      },
+      {
+        "claim": "Emergency screening confirmed leg swelling.",
+        "supported": false,
+        "bestMatchFact": "Patient reports swelling in legs or feet.",
+        "similarityScore": 0.6117569597232563
+      },
+      {
+        "claim": "Disposition was immediate ER evaluation.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.9629598386917441
+      },
+      {
+        "claim": "ER precautions were reviewed, including calling 911 for severe symptoms.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.503939133720852
+      },
+      {
+        "claim": "The nurse emphasized urgency due to rapid weight gain and orthopnea.",
+        "supported": false,
+        "bestMatchFact": "Patient reports gaining 5 pounds since yesterday.",
+        "similarityScore": 0.48482740742270375
+      }
+    ],
+    "totalClaims": 14,
+    "unsupportedClaims": 4,
+    "hallucinationRate": 0.2857142857142857,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining 5 pounds since yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a 5-pound weight gain since yesterday.",
+        "similarityScore": 0.8942524035650045
+      },
+      {
+        "groundTruthFact": "Patient reports feeling short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported shortness of breath.",
+        "similarityScore": 0.8566275905562767
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with minimal activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences dyspnea on minimal activity.",
+        "similarityScore": 0.8246086631542422
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath worse when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's shortness of breath worsens when lying down.",
+        "similarityScore": 0.9025802654003148
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs or feet.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported leg and foot swelling.",
+        "similarityScore": 0.8311287368441119
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8729467092956341
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674572380863611
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.8547240106257107
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of heart failure.",
+        "similarityScore": 0.9656940442714778
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Disposition was immediate ER evaluation.",
+        "similarityScore": 0.9629598386917441
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Emergency screening confirmed increased shortness of breath.",
+        "similarityScore": 0.5754460633746488
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 1,
+    "omissionRate": 0.09090909090909091,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 0,
+    "omittedImportant": 0,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

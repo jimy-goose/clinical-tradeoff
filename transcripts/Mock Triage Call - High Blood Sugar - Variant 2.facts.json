@@ -1,0 +1,82 @@
+[
+  {
+    "fact": "Patient's chief complaint is high blood sugar.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports blood sugar reading of 298 before lunch.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports blood sugar has been around 300 for a couple of days.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports being more thirsty than usual.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports mild fatigue.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vomiting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies abdominal pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fruity-smelling breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies recent illness.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies medication changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes metformin.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient takes long-acting insulin.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has had no missed doses of medication.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is to contact PCP within 24 hours.",
+    "severity": "important"
+  },
+  {
+    "fact": "Home care advice includes continuing medications.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Home care advice includes fluids and glucose checks every 4-6 hours.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Home care advice includes avoiding high-sugar foods.",
+    "severity": "minor"
+  },
+  {
+    "fact": "ER precaution threshold is if glucose is above 400 or if vomiting, abdominal pain, confusion, or trouble breathing.",
+    "severity": "minor"
+  }
+]

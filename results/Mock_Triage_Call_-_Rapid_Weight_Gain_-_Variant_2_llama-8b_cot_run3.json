@@ -1,0 +1,207 @@
+{
+  "summary": "The patient, who has a history of congestive heart failure (CHF), experienced a 4-pound weight gain overnight and reported increased shortness of breath, particularly when lying down. The patient also reported swelling in their legs. They denied chest pain, confusion, and fainting. The patient's shortness of breath is severe enough to occur while walking across the room. The patient's symptoms are consistent with signs of fluid overload. The patient was advised to go to the ER immediately. The patient's history of CHF and current symptoms warrant an immediate ER evaluation.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient has a history of congestive heart failure (CHF).",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of CHF.",
+        "similarityScore": 0.8904598576180204
+      },
+      {
+        "claim": "The patient experienced a 4-pound weight gain overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports 4 pounds weight gain overnight.",
+        "similarityScore": 0.8763902392904204
+      },
+      {
+        "claim": "The patient reported increased shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased shortness of breath.",
+        "similarityScore": 0.8997727935885578
+      },
+      {
+        "claim": "The patient reported increased shortness of breath when lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath when lying down.",
+        "similarityScore": 0.9126078663463901
+      },
+      {
+        "claim": "The patient reported swelling in their legs.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs.",
+        "similarityScore": 0.8850064852721279
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8729162976826461
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674773785347941
+      },
+      {
+        "claim": "The patient denied fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8547058671851308
+      },
+      {
+        "claim": "The patient's shortness of breath occurs while walking across the room.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with walking across the room.",
+        "similarityScore": 0.8667960577777136
+      },
+      {
+        "claim": "The patient's symptoms are consistent with signs of fluid overload.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of CHF.",
+        "similarityScore": 0.516698437700546
+      },
+      {
+        "claim": "The patient was advised to go to the ER immediately.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.6102396775053935
+      },
+      {
+        "claim": "The patient's history of CHF and current symptoms warrant an immediate ER evaluation.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of CHF.",
+        "similarityScore": 0.7015571176866441
+      }
+    ],
+    "totalClaims": 12,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.16666666666666666,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports 4 pounds weight gain overnight.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient experienced a 4-pound weight gain overnight.",
+        "similarityScore": 0.8763902392904204
+      },
+      {
+        "groundTruthFact": "Patient reports increased shortness of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported increased shortness of breath.",
+        "similarityScore": 0.8997727935885578
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with walking across the room.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's shortness of breath occurs while walking across the room.",
+        "similarityScore": 0.8667960577777136
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath at rest.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported increased shortness of breath.",
+        "similarityScore": 0.8097024283210945
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported increased shortness of breath when lying down.",
+        "similarityScore": 0.9126078663463901
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported swelling in their legs.",
+        "similarityScore": 0.8850064852721279
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8729162976826461
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674773785347941
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.8547058671851308
+      },
+      {
+        "groundTruthFact": "Patient has a history of CHF.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of congestive heart failure (CHF).",
+        "similarityScore": 0.8904598576180204
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to go to the ER immediately.",
+        "similarityScore": 0.6102396775053935
+      },
+      {
+        "groundTruthFact": "Call 911 if chest pain is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to go to the ER immediately.",
+        "similarityScore": 0.5013238570914506
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient reported increased shortness of breath.",
+        "similarityScore": 0.5746973576161543
+      },
+      {
+        "groundTruthFact": "Call 911 if confusion is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.5004010319592279
+      },
+      {
+        "groundTruthFact": "Call 911 if fainting is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.5559401634580684
+      },
+      {
+        "groundTruthFact": "Call 911 if pink or frothy sputum is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to go to the ER immediately.",
+        "similarityScore": 0.45395255093796233
+      }
+    ],
+    "totalGroundTruthFacts": 16,
+    "omittedFacts": 6,
+    "omissionRate": 0.375,
+    "omissionRateCritical": 0.14285714285714285,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

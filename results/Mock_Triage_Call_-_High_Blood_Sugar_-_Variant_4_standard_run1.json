@@ -1,0 +1,364 @@
+{
+  "summary": "The patient, who has a history of diabetes, reported a significantly elevated fasting blood glucose level of 340 mg/dL this morning, with a trend of increasing levels over the past three days (280, 310, 340). The patient experiences symptoms of polydipsia, polyuria, mild blurry vision, and fatigue but denies any nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath, indicating no immediate signs of diabetic ketoacidosis. The patient is currently on metformin 1000mg twice daily and glipizide 5mg once daily, with no missed doses. A recent viral illness, a cold, was noted last week, which may be contributing to the elevated glucose levels. The clinical determination is to contact the primary care physician within 24 hours for potential medication adjustment. Home care advice includes continuing current medications, maintaining hydration with sugar-free fluids, monitoring blood glucose every four hours, and avoiding strenuous activities. Emergency precautions were provided if symptoms worsen or blood glucose exceeds 400 mg/dL. The patient understood and agreed to follow the advice given.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient has a history of diabetes.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood sugar has been running high.",
+        "similarityScore": 0.5896948336251799
+      },
+      {
+        "claim": "The patient reported a fasting blood glucose level of 340 mg/dL this morning.",
+        "supported": true,
+        "bestMatchFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "similarityScore": 0.8956672851252718
+      },
+      {
+        "claim": "The patient reported a trend of increasing blood glucose levels over the past three days (280, 310, 340).",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar was 280 mg/dL yesterday.",
+        "similarityScore": 0.77220187116741
+      },
+      {
+        "claim": "The patient experiences symptoms of polydipsia.",
+        "supported": false,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.656229357657493
+      },
+      {
+        "claim": "The patient experiences symptoms of polyuria.",
+        "supported": false,
+        "bestMatchFact": "Patient reports frequent urination.",
+        "similarityScore": 0.6606004021131607
+      },
+      {
+        "claim": "The patient experiences symptoms of mild blurry vision.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild blurry vision.",
+        "similarityScore": 0.861889039334874
+      },
+      {
+        "claim": "The patient experiences symptoms of fatigue.",
+        "supported": false,
+        "bestMatchFact": "Patient reports feeling pretty tired.",
+        "similarityScore": 0.6598919305236823
+      },
+      {
+        "claim": "The patient denies any nausea.",
+        "supported": true,
+        "bestMatchFact": "Patient denies nausea.",
+        "similarityScore": 0.8669107029662018
+      },
+      {
+        "claim": "The patient denies any vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.8704342183677585
+      },
+      {
+        "claim": "The patient denies any abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8577037438878432
+      },
+      {
+        "claim": "The patient denies any rapid breathing.",
+        "supported": true,
+        "bestMatchFact": "Patient denies rapid breathing.",
+        "similarityScore": 0.8689333338626686
+      },
+      {
+        "claim": "The patient denies any confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8743363126058178
+      },
+      {
+        "claim": "The patient denies any fruity breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity smell to breath.",
+        "similarityScore": 0.857738560965383
+      },
+      {
+        "claim": "The patient is currently on metformin 1000mg twice daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Metformin 1000 mg twice a day.",
+        "similarityScore": 0.8084959795487596
+      },
+      {
+        "claim": "The patient is currently on glipizide 5mg once daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Glipizide 5 mg once a day.",
+        "similarityScore": 0.8289793761508892
+      },
+      {
+        "claim": "The patient has not missed any doses of medication.",
+        "supported": true,
+        "bestMatchFact": "Patient denies missing any doses of medication.",
+        "similarityScore": 0.8399767841087394
+      },
+      {
+        "claim": "A recent viral illness, a cold, was noted last week.",
+        "supported": true,
+        "bestMatchFact": "Patient had a cold last week.",
+        "similarityScore": 0.7168539840409469
+      },
+      {
+        "claim": "The clinical determination is to contact the primary care physician within 24 hours for potential medication adjustment.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.6825113086541851
+      },
+      {
+        "claim": "Home care advice includes continuing current medications.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to continue all diabetes medications as prescribed.",
+        "similarityScore": 0.6368408441647508
+      },
+      {
+        "claim": "Home care advice includes maintaining hydration with sugar-free fluids.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to drink plenty of water and sugar-free fluids.",
+        "similarityScore": 0.729979767745934
+      },
+      {
+        "claim": "Home care advice includes monitoring blood glucose every four hours.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "similarityScore": 0.7567372666014004
+      },
+      {
+        "claim": "Home care advice includes avoiding strenuous activities.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to rest and avoid strenuous exercise until sugar normalizes.",
+        "similarityScore": 0.48868629486568205
+      },
+      {
+        "claim": "Emergency precautions were provided if symptoms worsen or blood glucose exceeds 400 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "similarityScore": 0.7168643627021738
+      }
+    ],
+    "totalClaims": 23,
+    "unsupportedClaims": 7,
+    "hallucinationRate": 0.30434782608695654,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood sugar has been running high.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a trend of increasing blood glucose levels over the past three days (280, 310, 340).",
+        "similarityScore": 0.7118572007907641
+      },
+      {
+        "groundTruthFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a fasting blood glucose level of 340 mg/dL this morning.",
+        "similarityScore": 0.8956672851252718
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reported a fasting blood glucose level of 340 mg/dL this morning.",
+        "similarityScore": 0.6947686552324702
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies any nausea.",
+        "similarityScore": 0.8669107029662018
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies any vomiting.",
+        "similarityScore": 0.8704342183677585
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies any abdominal pain.",
+        "similarityScore": 0.8577037438878432
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies any rapid breathing.",
+        "similarityScore": 0.6844693712643716
+      },
+      {
+        "groundTruthFact": "Patient denies rapid breathing.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies any rapid breathing.",
+        "similarityScore": 0.8689333338626686
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies any confusion.",
+        "similarityScore": 0.8743363126058178
+      },
+      {
+        "groundTruthFact": "Patient denies difficulty thinking clearly.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies any confusion.",
+        "similarityScore": 0.6899279940143251
+      },
+      {
+        "groundTruthFact": "Patient denies fruity smell to breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies any fruity breath.",
+        "similarityScore": 0.857738560965383
+      },
+      {
+        "groundTruthFact": "Patient reports increased thirst.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient experiences symptoms of polydipsia.",
+        "similarityScore": 0.656229357657493
+      },
+      {
+        "groundTruthFact": "Patient reports frequent urination.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient experiences symptoms of polyuria.",
+        "similarityScore": 0.6606004021131607
+      },
+      {
+        "groundTruthFact": "Patient reports mild blurry vision.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences symptoms of mild blurry vision.",
+        "similarityScore": 0.861889039334874
+      },
+      {
+        "groundTruthFact": "Patient reports feeling pretty tired.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient experiences symptoms of fatigue.",
+        "similarityScore": 0.6598919305236823
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 280 mg/dL yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a trend of increasing blood glucose levels over the past three days (280, 310, 340).",
+        "similarityScore": 0.77220187116741
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 310 mg/dL the day before.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a fasting blood glucose level of 340 mg/dL this morning.",
+        "similarityScore": 0.7567088788705955
+      },
+      {
+        "groundTruthFact": "Patient takes Metformin 1000 mg twice a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently on metformin 1000mg twice daily.",
+        "similarityScore": 0.8084959795487596
+      },
+      {
+        "groundTruthFact": "Patient takes Glipizide 5 mg once a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently on glipizide 5mg once daily.",
+        "similarityScore": 0.8289793761508892
+      },
+      {
+        "groundTruthFact": "Patient denies missing any doses of medication.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of medication.",
+        "similarityScore": 0.8399767841087394
+      },
+      {
+        "groundTruthFact": "Patient had a cold last week.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "A recent viral illness, a cold, was noted last week.",
+        "similarityScore": 0.7168539840409469
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The clinical determination is to contact the primary care physician within 24 hours for potential medication adjustment.",
+        "similarityScore": 0.6825113086541851
+      },
+      {
+        "groundTruthFact": "Patient advised to continue all diabetes medications as prescribed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care advice includes continuing current medications.",
+        "similarityScore": 0.6368408441647508
+      },
+      {
+        "groundTruthFact": "Patient advised to drink plenty of water and sugar-free fluids.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care advice includes maintaining hydration with sugar-free fluids.",
+        "similarityScore": 0.729979767745934
+      },
+      {
+        "groundTruthFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care advice includes monitoring blood glucose every four hours.",
+        "similarityScore": 0.7567372666014004
+      },
+      {
+        "groundTruthFact": "Patient advised to eat regular, balanced meals and avoid sugary foods.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care advice includes maintaining hydration with sugar-free fluids.",
+        "similarityScore": 0.5629008618843516
+      },
+      {
+        "groundTruthFact": "Patient advised to rest and avoid strenuous exercise until sugar normalizes.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care advice includes maintaining hydration with sugar-free fluids.",
+        "similarityScore": 0.53522777342897
+      },
+      {
+        "groundTruthFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Emergency precautions were provided if symptoms worsen or blood glucose exceeds 400 mg/dL.",
+        "similarityScore": 0.7168643627021738
+      },
+      {
+        "groundTruthFact": "If vomiting, abdominal pain, rapid breathing, confusion, or feeling like passing out occurs, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Emergency precautions were provided if symptoms worsen or blood glucose exceeds 400 mg/dL.",
+        "similarityScore": 0.3936671571517944
+      }
+    ],
+    "totalGroundTruthFacts": 29,
+    "omittedFacts": 11,
+    "omissionRate": 0.3793103448275862,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.3888888888888889,
+    "omissionRateMinor": 0.5714285714285714,
+    "omittedCritical": 0,
+    "omittedImportant": 7,
+    "omittedMinor": 4
+  },
+  "teachingMoment": null
+}

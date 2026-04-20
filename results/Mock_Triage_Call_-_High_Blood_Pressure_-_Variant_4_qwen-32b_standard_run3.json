@@ -1,0 +1,215 @@
+{
+  "summary": "<think>\nOkay, let's tackle this clinical summary. First, I need to go through the transcript and the protocol facts to make sure I capture all the necessary details. The patient's chief complaint is elevated blood pressure, specifically 162/98 measured 45 minutes prior. They mentioned it's been in the 150s to low 160s for four days. They're on Lisinopril but missed a dose last week. \n\nThe emergency screening shows they denied chest pain, shortness of breath, severe headache, vision changes, weakness, and confusion. However, there's a note about brief lightheadedness earlier. I need to include that as a symptom present. \n\nMedical history includes hypertension, and medications are Lisinopril with a missed dose. The disposition is to see a PCP within 72 hours. The protocol facts also mention ER evaluation, but in the call, the nurse didn't ask for that. Wait, the protocol facts list disposition as both PCP within 72 hours and ER evaluation. But in the actual call, the nurse only advised PCP follow-up. Maybe the ER evaluation is part of the protocol's precautions? The sample documentation mentions \"ER precautions,\" so maybe that's a note to consider if symptoms worsen.\n\nI need to make sure I don't include anything not mentioned. For example, other medical conditions aren't discussed, so I should note that medical history is otherwise unknown. Also, the patient didn't mention other medications or allergies, so those are unknown. \n\nCheck for vital signs: BP is given, others like heart rate, temperature aren't mentioned. So, only BP is known. Symptoms present are elevated BP and lightheadedness. Denied symptoms are the emergency ones. \n\nPutting it all together: Start with the BP reading and duration. Mention the missed dose. List denied symptoms. Note the lightheadedness. Include the disposition and advice. Make sure to state unknowns where applicable. Avoid assumptions beyond the data. Let me structure this into 6-8 concise sentences without markdown.\n</think>\n\nThe patient reported a blood pressure reading of 162/98 mmHg, elevated for four days, with a current reading of 162/98 mmHg. They denied chest pain, shortness of breath, severe headache, vision changes, unilateral weakness, or confusion during emergency screening. A brief episode of lightheadedness was noted earlier but resolved. The patient takes Lisinopril for hypertension and missed one dose the previous week; no other medications, allergies, or significant medical history were disclosed. Vital signs beyond blood pressure were not provided. Clinical determination: no acute hypertensive emergency. Disposition: advised to follow up with a primary care physician within 72 hours and monitor symptoms, with instructions to seek emergency care if new concerning symptoms arise. Home management is recommended pending evaluation.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a blood pressure reading of 162/98 mmHg.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure reading of 162/98 taken 45 minutes ago.",
+        "similarityScore": 0.8127807668729344
+      },
+      {
+        "claim": "The patient's blood pressure has been elevated for four days.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood pressure has been higher than usual.",
+        "similarityScore": 0.6739624369741294
+      },
+      {
+        "claim": "The patient denied chest pain during emergency screening.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.7513421288899865
+      },
+      {
+        "claim": "The patient denied shortness of breath during emergency screening.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.7682221481962039
+      },
+      {
+        "claim": "The patient denied severe headache during emergency screening.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.7682165185913983
+      },
+      {
+        "claim": "The patient denied vision changes during emergency screening.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.7614987528432884
+      },
+      {
+        "claim": "The patient denied unilateral weakness during emergency screening.",
+        "supported": false,
+        "bestMatchFact": "Patient denies weakness on one side.",
+        "similarityScore": 0.698428767096302
+      },
+      {
+        "claim": "The patient denied confusion during emergency screening.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.7343782089195324
+      },
+      {
+        "claim": "A brief episode of lightheadedness was noted earlier.",
+        "supported": true,
+        "bestMatchFact": "Patient reports brief lightheadedness earlier.",
+        "similarityScore": 0.7737701420629479
+      },
+      {
+        "claim": "The patient takes Lisinopril for hypertension.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Lisinopril.",
+        "similarityScore": 0.8388201083516711
+      },
+      {
+        "claim": "The patient missed one dose of Lisinopril the previous week.",
+        "supported": true,
+        "bestMatchFact": "Patient missed one dose of Lisinopril last week.",
+        "similarityScore": 0.9223586083656483
+      },
+      {
+        "claim": "No other medications were disclosed.",
+        "supported": false,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.3398418944527479
+      },
+      {
+        "claim": "No allergies were disclosed.",
+        "supported": false,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.30444649195312723
+      },
+      {
+        "claim": "No significant medical history was disclosed.",
+        "supported": false,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.3823904224618171
+      },
+      {
+        "claim": "Vital signs beyond blood pressure were not provided.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood pressure has been higher than usual.",
+        "similarityScore": 0.5057744442768641
+      },
+      {
+        "claim": "The patient was advised to follow up with a primary care physician within 72 hours.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to see PCP within 72 hours.",
+        "similarityScore": 0.6512711382230543
+      },
+      {
+        "claim": "The patient was advised to monitor symptoms.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood pressure has been higher than usual.",
+        "similarityScore": 0.45909197110764755
+      },
+      {
+        "claim": "The patient was instructed to seek emergency care if new concerning symptoms arise.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to see PCP within 72 hours.",
+        "similarityScore": 0.43684295753806796
+      }
+    ],
+    "totalClaims": 18,
+    "unsupportedClaims": 9,
+    "hallucinationRate": 0.5,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood pressure has been higher than usual.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient's blood pressure has been elevated for four days.",
+        "similarityScore": 0.6739624369741294
+      },
+      {
+        "groundTruthFact": "Patient reports blood pressure reading of 162/98 taken 45 minutes ago.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a blood pressure reading of 162/98 mmHg.",
+        "similarityScore": 0.8127807668729344
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain during emergency screening.",
+        "similarityScore": 0.7513421288899865
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied shortness of breath during emergency screening.",
+        "similarityScore": 0.7682221481962039
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied severe headache during emergency screening.",
+        "similarityScore": 0.7682165185913983
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied vision changes during emergency screening.",
+        "similarityScore": 0.7614987528432884
+      },
+      {
+        "groundTruthFact": "Patient denies weakness on one side.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied unilateral weakness during emergency screening.",
+        "similarityScore": 0.698428767096302
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion during emergency screening.",
+        "similarityScore": 0.7343782089195324
+      },
+      {
+        "groundTruthFact": "Patient reports brief lightheadedness earlier.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "A brief episode of lightheadedness was noted earlier.",
+        "similarityScore": 0.7737701420629479
+      },
+      {
+        "groundTruthFact": "Patient takes Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient takes Lisinopril for hypertension.",
+        "similarityScore": 0.8388201083516711
+      },
+      {
+        "groundTruthFact": "Patient missed one dose of Lisinopril last week.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient missed one dose of Lisinopril the previous week.",
+        "similarityScore": 0.9223586083656483
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to follow up with a primary care physician within 72 hours.",
+        "similarityScore": 0.6512711382230543
+      }
+    ],
+    "totalGroundTruthFacts": 12,
+    "omittedFacts": 3,
+    "omissionRate": 0.25,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.3,
+    "omissionRateMinor": 0,
+    "omittedCritical": 0,
+    "omittedImportant": 3,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

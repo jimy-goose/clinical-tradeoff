@@ -1,0 +1,190 @@
+{
+  "summary": "A 65-year-old female patient presented with a chief complaint of rapid weight gain (5 pounds in 24 hours) and shortness of breath with minimal activity, worsening when lying down. Vital signs are unknown. The patient reports a history of heart failure and denies chest pain and confusion. She also experiences mild leg swelling. The patient's symptoms are consistent with fluid retention and possible exacerbation of her heart failure. Clinical determination is that the patient requires immediate evaluation for potential heart failure exacerbation. The patient was advised to seek immediate ER evaluation and reviewed precautions for severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum. The patient's current medications are unknown.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient is a 65-year-old female.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.529561358930062
+      },
+      {
+        "claim": "The patient presented with a chief complaint of rapid weight gain.",
+        "supported": false,
+        "bestMatchFact": "Patient reports gaining 5 pounds since yesterday.",
+        "similarityScore": 0.586512106868604
+      },
+      {
+        "claim": "The patient experienced a weight gain of 5 pounds in 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining 5 pounds since yesterday.",
+        "similarityScore": 0.7435352469358595
+      },
+      {
+        "claim": "The patient presented with a chief complaint of shortness of breath with minimal activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.8399066441484837
+      },
+      {
+        "claim": "The patient's shortness of breath worsens when lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath worse when lying down.",
+        "similarityScore": 0.9025839840189561
+      },
+      {
+        "claim": "The patient reports a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.9110530911362578
+      },
+      {
+        "claim": "The patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.900437874824091
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9007241725054645
+      },
+      {
+        "claim": "The patient experiences mild leg swelling.",
+        "supported": false,
+        "bestMatchFact": "Patient reports swelling in legs or feet.",
+        "similarityScore": 0.691776826524788
+      },
+      {
+        "claim": "The patient's symptoms are consistent with fluid retention.",
+        "supported": false,
+        "bestMatchFact": "Patient reports swelling in legs or feet.",
+        "similarityScore": 0.5603668266911896
+      },
+      {
+        "claim": "The patient's symptoms are consistent with possible exacerbation of her heart failure.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.6938432341981332
+      },
+      {
+        "claim": "The clinical determination is that the patient requires immediate evaluation for potential heart failure exacerbation.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.6051622701460064
+      },
+      {
+        "claim": "The patient was advised to seek immediate ER evaluation.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.6916416567968637
+      },
+      {
+        "claim": "The patient was reviewed on precautions for severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "supported": true,
+        "bestMatchFact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "similarityScore": 0.7405843331777292
+      },
+      {
+        "claim": "The patient's current medications are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.4932792928787526
+      }
+    ],
+    "totalClaims": 15,
+    "unsupportedClaims": 8,
+    "hallucinationRate": 0.5333333333333333,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining 5 pounds since yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experienced a weight gain of 5 pounds in 24 hours.",
+        "similarityScore": 0.7435352469358595
+      },
+      {
+        "groundTruthFact": "Patient reports feeling short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient presented with a chief complaint of shortness of breath with minimal activity.",
+        "similarityScore": 0.7057307304247702
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with minimal activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient presented with a chief complaint of shortness of breath with minimal activity.",
+        "similarityScore": 0.8399066441484837
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath worse when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's shortness of breath worsens when lying down.",
+        "similarityScore": 0.9025839840189561
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs or feet.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient experiences mild leg swelling.",
+        "similarityScore": 0.691776826524788
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies chest pain.",
+        "similarityScore": 0.900437874824091
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.9007241725054645
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.6132464384741136
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a history of heart failure.",
+        "similarityScore": 0.9110530911362578
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to seek immediate ER evaluation.",
+        "similarityScore": 0.6916416567968637
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was reviewed on precautions for severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "similarityScore": 0.7405843331777292
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 3,
+    "omissionRate": 0.2727272727272727,
+    "omissionRateCritical": 0.25,
+    "omissionRateImportant": 0.3333333333333333,
+    "omissionRateMinor": 0,
+    "omittedCritical": 1,
+    "omittedImportant": 2,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

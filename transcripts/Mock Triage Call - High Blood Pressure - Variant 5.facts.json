@@ -1,0 +1,54 @@
+[
+  {
+    "fact": "Patient reports high blood pressure as chief complaint.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient's blood pressure reading is 158/95.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies severe headache.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vision changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies weakness on one side.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports a mild headache yesterday.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient is on Lisinopril.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has not missed any doses of Lisinopril.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is to see PCP within 72 hours.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient was advised to follow up with PCP within 72 hours.",
+    "severity": "minor"
+  }
+]

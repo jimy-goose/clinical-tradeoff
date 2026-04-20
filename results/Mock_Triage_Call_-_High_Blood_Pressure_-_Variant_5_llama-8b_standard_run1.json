@@ -1,0 +1,246 @@
+{
+  "summary": "A 72-year-old patient presented with a chief complaint of high blood pressure, with a current blood pressure reading of 158/95 taken 20 minutes prior to the call. The patient denied any current red-flag symptoms, including chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion. The patient reported a mild headache the previous day, which has since resolved. The patient's medical history includes hypertension, for which they are currently taking Lisinopril without any missed doses. The patient's vital signs are unknown. The clinical determination was that the patient's blood pressure is elevated, but they do not require immediate emergency evaluation. The patient was advised to see their primary care physician (PCP) within 72 hours for follow-up and home care advice, with precautions for potential emergency evaluation if symptoms worsen.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient is 72 years old.",
+        "supported": false,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.5002897612425081
+      },
+      {
+        "claim": "The patient presented with a chief complaint of high blood pressure.",
+        "supported": true,
+        "bestMatchFact": "Patient reports high blood pressure as chief complaint.",
+        "similarityScore": 0.8362604565940481
+      },
+      {
+        "claim": "The patient's current blood pressure reading is 158/95.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.9286113860597064
+      },
+      {
+        "claim": "The blood pressure reading was taken 20 minutes prior to the call.",
+        "supported": false,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.574446241550064
+      },
+      {
+        "claim": "The patient denied any current red-flag symptoms.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.5184298848411849
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8729412298729317
+      },
+      {
+        "claim": "The patient denied shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8778257190186562
+      },
+      {
+        "claim": "The patient denied severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.8803479516898669
+      },
+      {
+        "claim": "The patient denied vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.8704603522391889
+      },
+      {
+        "claim": "The patient denied weakness on one side.",
+        "supported": true,
+        "bestMatchFact": "Patient denies weakness on one side.",
+        "similarityScore": 0.889451127837978
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674587137290894
+      },
+      {
+        "claim": "The patient reported a mild headache the previous day.",
+        "supported": true,
+        "bestMatchFact": "Patient reports a mild headache yesterday.",
+        "similarityScore": 0.8463482195676313
+      },
+      {
+        "claim": "The mild headache has since resolved.",
+        "supported": false,
+        "bestMatchFact": "Patient reports a mild headache yesterday.",
+        "similarityScore": 0.6512999959692203
+      },
+      {
+        "claim": "The patient's medical history includes hypertension.",
+        "supported": false,
+        "bestMatchFact": "Patient reports high blood pressure as chief complaint.",
+        "similarityScore": 0.6362704378647748
+      },
+      {
+        "claim": "The patient is currently taking Lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient is on Lisinopril.",
+        "similarityScore": 0.886932488367266
+      },
+      {
+        "claim": "The patient has not missed any doses of Lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.9817366859446288
+      },
+      {
+        "claim": "The patient's vital signs are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.49926792165248585
+      },
+      {
+        "claim": "The clinical determination was that the patient's blood pressure is elevated.",
+        "supported": false,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.6484750029827302
+      },
+      {
+        "claim": "The patient does not require immediate emergency evaluation.",
+        "supported": false,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.4805849175811815
+      },
+      {
+        "claim": "The patient was advised to see their primary care physician within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.8332705896649134
+      },
+      {
+        "claim": "The patient was advised on home care.",
+        "supported": false,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.5800977598946578
+      },
+      {
+        "claim": "The patient was advised on precautions for potential emergency evaluation if symptoms worsen.",
+        "supported": false,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.5884775106853417
+      }
+    ],
+    "totalClaims": 22,
+    "unsupportedClaims": 10,
+    "hallucinationRate": 0.45454545454545453,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure as chief complaint.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient presented with a chief complaint of high blood pressure.",
+        "similarityScore": 0.8362604565940481
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure reading is 158/95.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's current blood pressure reading is 158/95.",
+        "similarityScore": 0.9286113860597064
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8729412298729317
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied shortness of breath.",
+        "similarityScore": 0.8778257190186562
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied severe headache.",
+        "similarityScore": 0.8803479516898669
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied vision changes.",
+        "similarityScore": 0.8704603522391889
+      },
+      {
+        "groundTruthFact": "Patient denies weakness on one side.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied weakness on one side.",
+        "similarityScore": 0.889451127837978
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674587137290894
+      },
+      {
+        "groundTruthFact": "Patient reports a mild headache yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a mild headache the previous day.",
+        "similarityScore": 0.8463482195676313
+      },
+      {
+        "groundTruthFact": "Patient is on Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking Lisinopril.",
+        "similarityScore": 0.886932488367266
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.9817366859446288
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to see their primary care physician within 72 hours.",
+        "similarityScore": 0.6725135060018511
+      },
+      {
+        "groundTruthFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to see their primary care physician within 72 hours.",
+        "similarityScore": 0.8332705896649134
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 1,
+    "omissionRate": 0.07692307692307693,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.1,
+    "omissionRateMinor": 0,
+    "omittedCritical": 0,
+    "omittedImportant": 1,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

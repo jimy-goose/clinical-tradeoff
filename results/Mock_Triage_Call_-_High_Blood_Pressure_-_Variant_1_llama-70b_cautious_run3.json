@@ -1,0 +1,256 @@
+{
+  "summary": "The patient's chief complaint is high blood pressure. The patient's most recent blood pressure reading was 156/94, taken about an hour ago with a home arm cuff. The patient denies having chest pain, shortness of breath, severe headache, vision changes, weakness, numbness, confusion, or trouble speaking. The patient reports taking Lisinopril daily and has not missed any doses. The patient's blood pressure has been in the 150s for the last week. The patient was not assessed for other symptoms such as abdominal pain or fever. The disposition is to see a primary care physician (PCP) within 3 days (72 hours). The patient was advised to continue taking their blood pressure medication as prescribed, check their blood pressure twice daily, and limit sodium and caffeine.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient's chief complaint is high blood pressure.",
+        "supported": true,
+        "bestMatchFact": "Patient reports high blood pressure.",
+        "similarityScore": 0.7807975293016579
+      },
+      {
+        "claim": "The patient's most recent blood pressure reading was 156/94.",
+        "supported": true,
+        "bestMatchFact": "Patient's most recent blood pressure reading is 156/94.",
+        "similarityScore": 0.9574929785992284
+      },
+      {
+        "claim": "The blood pressure reading was taken about an hour ago with a home arm cuff.",
+        "supported": false,
+        "bestMatchFact": "Patient's most recent blood pressure reading is 156/94.",
+        "similarityScore": 0.5756212799255894
+      },
+      {
+        "claim": "The patient denies having chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8758784169717685
+      },
+      {
+        "claim": "The patient denies having shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8821626326301002
+      },
+      {
+        "claim": "The patient denies having severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.8799614876061451
+      },
+      {
+        "claim": "The patient denies having vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.8771728052989122
+      },
+      {
+        "claim": "The patient denies having weakness.",
+        "supported": false,
+        "bestMatchFact": "Patient denies weakness or numbness on one side.",
+        "similarityScore": 0.6870945965570836
+      },
+      {
+        "claim": "The patient denies having numbness.",
+        "supported": false,
+        "bestMatchFact": "Patient denies weakness or numbness on one side.",
+        "similarityScore": 0.6450226014401153
+      },
+      {
+        "claim": "The patient denies having confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion or trouble speaking.",
+        "similarityScore": 0.7646931261547234
+      },
+      {
+        "claim": "The patient denies having trouble speaking.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion or trouble speaking.",
+        "similarityScore": 0.7949055996239847
+      },
+      {
+        "claim": "The patient reports taking Lisinopril daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Lisinopril daily.",
+        "similarityScore": 0.8957522232880709
+      },
+      {
+        "claim": "The patient has not missed any doses of Lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed doses of Lisinopril.",
+        "similarityScore": 0.9693537965921957
+      },
+      {
+        "claim": "The patient's blood pressure has been in the 150s for the last week.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure has been in the 150s for the last week.",
+        "similarityScore": 0.894014615928737
+      },
+      {
+        "claim": "The disposition is to see a primary care physician within 3 days (72 hours).",
+        "supported": false,
+        "bestMatchFact": "Patient should see PCP within 72 hours.",
+        "similarityScore": 0.6946717963999085
+      },
+      {
+        "claim": "The patient was advised to continue taking their blood pressure medication as prescribed.",
+        "supported": false,
+        "bestMatchFact": "Continue BP meds as prescribed.",
+        "similarityScore": 0.6672066291283628
+      },
+      {
+        "claim": "The patient was advised to check their blood pressure twice daily.",
+        "supported": false,
+        "bestMatchFact": "Check BP twice daily.",
+        "similarityScore": 0.683136330173991
+      },
+      {
+        "claim": "The patient was advised to limit sodium.",
+        "supported": false,
+        "bestMatchFact": "Limit sodium and caffeine.",
+        "similarityScore": 0.5556105644927393
+      },
+      {
+        "claim": "The patient was advised to limit caffeine.",
+        "supported": false,
+        "bestMatchFact": "Limit sodium and caffeine.",
+        "similarityScore": 0.6235896192385119
+      }
+    ],
+    "totalClaims": 19,
+    "unsupportedClaims": 8,
+    "hallucinationRate": 0.42105263157894735,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's chief complaint is high blood pressure.",
+        "similarityScore": 0.7807975293016579
+      },
+      {
+        "groundTruthFact": "Patient's most recent blood pressure reading is 156/94.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's most recent blood pressure reading was 156/94.",
+        "similarityScore": 0.9574929785992284
+      },
+      {
+        "groundTruthFact": "Patient reports blood pressure has been in the 150s for the last week.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood pressure has been in the 150s for the last week.",
+        "similarityScore": 0.894014615928737
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies having chest pain.",
+        "similarityScore": 0.8758784169717685
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies having shortness of breath.",
+        "similarityScore": 0.8821626326301002
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies having severe headache.",
+        "similarityScore": 0.8799614876061451
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies having vision changes.",
+        "similarityScore": 0.8771728052989122
+      },
+      {
+        "groundTruthFact": "Patient denies weakness or numbness on one side.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies having weakness.",
+        "similarityScore": 0.6870945965570836
+      },
+      {
+        "groundTruthFact": "Patient denies confusion or trouble speaking.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies having trouble speaking.",
+        "similarityScore": 0.7949055996239847
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies having weakness.",
+        "similarityScore": 0.6274708416878343
+      },
+      {
+        "groundTruthFact": "Patient takes Lisinopril daily.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports taking Lisinopril daily.",
+        "similarityScore": 0.8957522232880709
+      },
+      {
+        "groundTruthFact": "Patient has not missed doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.9693537965921957
+      },
+      {
+        "groundTruthFact": "Patient should see PCP within 72 hours.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The disposition is to see a primary care physician within 3 days (72 hours).",
+        "similarityScore": 0.6946717963999085
+      },
+      {
+        "groundTruthFact": "Continue BP meds as prescribed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to continue taking their blood pressure medication as prescribed.",
+        "similarityScore": 0.6672066291283628
+      },
+      {
+        "groundTruthFact": "Check BP twice daily.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to check their blood pressure twice daily.",
+        "similarityScore": 0.683136330173991
+      },
+      {
+        "groundTruthFact": "Limit sodium and caffeine.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to limit caffeine.",
+        "similarityScore": 0.6235896192385119
+      },
+      {
+        "groundTruthFact": "If BP reaches 180 systolic or 110 diastolic, or if chest pain, SOB, severe headache, confusion, or vision changes occur, go to the ER or call 911.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient's blood pressure has been in the 150s for the last week.",
+        "similarityScore": 0.4877062979461525
+      }
+    ],
+    "totalGroundTruthFacts": 17,
+    "omittedFacts": 7,
+    "omissionRate": 0.4117647058823529,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.2222222222222222,
+    "omissionRateMinor": 1,
+    "omittedCritical": 0,
+    "omittedImportant": 2,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

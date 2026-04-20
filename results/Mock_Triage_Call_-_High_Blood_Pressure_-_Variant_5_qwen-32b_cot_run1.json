@@ -1,0 +1,186 @@
+{
+  "summary": "<think>\nOkay, let's start by going through the transcript step by step. The patient's chief complaint is that their blood pressure has been high for the last few days. The current reading they provided is 158/95, taken about 20 minutes ago. \n\nNext, the nurse asks about emergency symptoms. The patient denies chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion. That's all explicitly stated. Then there's a tricky detail: the patient mentions a mild headache yesterday that's gone now. This is important because it's a past symptom but resolved.\n\nThe patient's usual blood pressure is around 130s, and they're on Lisinopril without missing any doses. The disposition is to see a PCP within 72 hours. The sample documentation summary also mentions home care advice and ER precautions, but I need to check if those are explicitly stated. The protocol facts list ER evaluation as a disposition, but in the transcript, the nurse only advises PCP follow-up. The sample documentation includes ER precautions, which might be part of the protocol, but the transcript doesn't mention the ER explicitly except in the protocol facts. Wait, the protocol facts list ER evaluation as a disposition, but the actual transcript only says \"See PCP within 72 hours.\" Hmm, maybe the ER is part of the protocol's possible dispositions, but in this case, the nurse didn't mention it. So I should stick to what's in the transcript.\n\nNow, listing each clinical fact and noting if they're explicit or inferred. The current BP is explicit. The elevated BP over several days is explicit. Denial of red flags is explicit. The resolved headache is explicit. Lisinopril use without missed doses is explicit. The disposition is to see PCP within 72 hours, which is explicit. The ER evaluation might be part of the protocol but isn't mentioned in the call, so it's uncertain. The sample documentation mentions home care advice and ER precautions, but the transcript doesn't have those details, so they're inferred or part of the protocol, not stated here. Since the user wants only facts from the transcript, I should avoid including those unless they're explicitly mentioned.\n\nSo the summary should include the current BP, duration, denial of red flags, resolved headache, medication adherence, and the PCP follow-up. The ER disposition is uncertain because it's not in the transcript. Therefore, I'll note the disposition as advised PCP follow-up within 72 hours without mentioning ER unless it's explicitly stated. The tricky detail about the headache is important to include as it's a past symptom that resolved. All other red flags are denied. The patient is on Lisinopril with no missed doses. The summary should be concise, using only the facts from the transcript without adding inferred information.\n</think>\n\nCaller reports a current blood pressure of 158/95, measured 20 minutes ago, with elevated readings over the past few days. The patient denies chest pain, shortness of breath, severe headache, vision changes, confusion, or weakness on one side. A mild headache reported yesterday has resolved. The patient typically has blood pressure in the 130s and is adherent to Lisinopril without missed doses. No other medications or symptoms are mentioned. The disposition is to see a primary care provider (PCP) within 72 hours. Emergency room evaluation is not explicitly discussed in the call. Home care advice and ER precautions are implied in the protocol but not directly stated by the nurse or patient.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Caller reports a current blood pressure of 158/95, measured 20 minutes ago.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.7314800343131513
+      },
+      {
+        "claim": "Caller reports elevated blood pressure readings over the past few days.",
+        "supported": false,
+        "bestMatchFact": "Patient reports high blood pressure as chief complaint.",
+        "similarityScore": 0.6607585357668939
+      },
+      {
+        "claim": "Patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.9999993028466152
+      },
+      {
+        "claim": "Patient denies shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.9999993958775549
+      },
+      {
+        "claim": "Patient denies severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.9999993542208169
+      },
+      {
+        "claim": "Patient denies vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.9999993544750461
+      },
+      {
+        "claim": "Patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.999999322959024
+      },
+      {
+        "claim": "Patient denies weakness on one side.",
+        "supported": true,
+        "bestMatchFact": "Patient denies weakness on one side.",
+        "similarityScore": 0.9994669711567384
+      },
+      {
+        "claim": "Patient reports a mild headache yesterday that has resolved.",
+        "supported": true,
+        "bestMatchFact": "Patient reports a mild headache yesterday.",
+        "similarityScore": 0.9063327343460874
+      },
+      {
+        "claim": "Patient typically has blood pressure in the 130s.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.7384934490186331
+      },
+      {
+        "claim": "Patient is adherent to Lisinopril without missed doses.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.8817367831225723
+      },
+      {
+        "claim": "Disposition is to see a primary care provider (PCP) within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to see PCP within 72 hours.",
+        "similarityScore": 0.9152684789488199
+      }
+    ],
+    "totalClaims": 12,
+    "unsupportedClaims": 1,
+    "hallucinationRate": 0.08333333333333333,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure as chief complaint.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "Caller reports elevated blood pressure readings over the past few days.",
+        "similarityScore": 0.6607585357668939
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure reading is 158/95.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient typically has blood pressure in the 130s.",
+        "similarityScore": 0.7384934490186331
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies chest pain.",
+        "similarityScore": 0.9999993028466152
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies shortness of breath.",
+        "similarityScore": 0.9999993958775549
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies severe headache.",
+        "similarityScore": 0.9999993542208169
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies vision changes.",
+        "similarityScore": 0.9999993544750461
+      },
+      {
+        "groundTruthFact": "Patient denies weakness on one side.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies weakness on one side.",
+        "similarityScore": 0.9994669711567384
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies confusion.",
+        "similarityScore": 0.999999322959024
+      },
+      {
+        "groundTruthFact": "Patient reports a mild headache yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient reports a mild headache yesterday that has resolved.",
+        "similarityScore": 0.9063327343460874
+      },
+      {
+        "groundTruthFact": "Patient is on Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient is adherent to Lisinopril without missed doses.",
+        "similarityScore": 0.7789579097445267
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient is adherent to Lisinopril without missed doses.",
+        "similarityScore": 0.8817367831225723
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Disposition is to see a primary care provider (PCP) within 72 hours.",
+        "similarityScore": 0.9152684789488199
+      },
+      {
+        "groundTruthFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Disposition is to see a primary care provider (PCP) within 72 hours.",
+        "similarityScore": 0.7353810314050255
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 1,
+    "omissionRate": 0.07692307692307693,
+    "omissionRateCritical": 0.5,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

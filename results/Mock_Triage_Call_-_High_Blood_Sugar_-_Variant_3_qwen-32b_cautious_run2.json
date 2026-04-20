@@ -1,0 +1,192 @@
+{
+  "summary": "<think>\nOkay, let's start by reading through the user's query carefully. They want a concise clinical summary of a triage call about high blood sugar. The rules are strict: only include facts from the transcript, mention if something wasn't assessed, use \"unclear\" for ambiguous info, and only include disposition if stated.\n\nFirst, the chief complaint is the patient's high blood sugar since yesterday. The current readings are 312 and 290. The emergency screening questions all get denied for symptoms like vomiting, abdominal pain, etc. The tricky detail is the patient being unsure about missing or delaying a medication dose. They take metformin and long-acting insulin. The disposition is to contact the PCP within 24 hours.\n\nI need to make sure I don't add any assumptions. For example, the protocol facts mention blood glucose as 24, but the transcript says 312 and 290. Wait, that's conflicting. The user probably made a typo in the protocol facts. Since the transcript is the source, I should go with 312 and 290. Also, the disposition in the protocol says ER evaluation, but the transcript says PCP follow-up. The sample documentation mentions both, but the actual transcript's disposition is PCP within 24 hours. So I need to stick with that.\n\nCheck if all required elements are covered: current readings, denied symptoms, meds, disposition. Also, note that the patient is unsure about their medication adherence. Make sure to mention that they're on metformin and long-acting insulin. Avoid any info not in the transcript, like other symptoms not asked about. Use \"not assessed\" for things not mentioned. Wait, the protocol facts have blood_glucose as 24, but the actual readings are 312 and 290. That must be an error in the protocol facts. The user included that, but since the transcript is the source, I should use the numbers from there. Maybe the 24 is a mistake. Also, the disposition in the protocol says ER evaluation, but the transcript says PCP follow-up. The sample documentation includes both, but the actual disposition given is PCP within 24 hours. So I need to clarify that the disposition is PCP follow-up as per the transcript. \n\nPutting it all together: Start with the chief complaint, current readings, denied symptoms, meds, uncertainty about dose, and the disposition. Keep it concise, 6-8 sentences. Make sure not to include any ER disposition since the actual disposition is PCP. Check for any ambiguous info and use \"unclear\" if needed. The tricky detail is the patient's uncertainty about their medication, so that's important to include. Also, note that the usual glucose range is 120-150. All done, now structure the sentences accordingly.\n</think>\n\nThe patient reports elevated blood glucose levels of 312 mg/dL before dinner yesterday and 290 mg/dL this morning. They deny vomiting, abdominal pain, fruity breath, shortness of breath, and confusion. The patient is unsure whether they missed or delayed a dose of their medications, which include metformin and long-acting insulin. Their usual glucose range is 120–150 mg/dL. No other symptoms or complications were assessed. Disposition: Advised to contact their primary care provider (PCP) within 24 hours for follow-up. Emergency department evaluation was not explicitly recommended in the call.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports elevated blood glucose levels of 312 mg/dL before dinner yesterday.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "similarityScore": 0.8613333182397858
+      },
+      {
+        "claim": "The patient reports elevated blood glucose levels of 290 mg/dL this morning.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 290 this morning.",
+        "similarityScore": 0.8496015010989609
+      },
+      {
+        "claim": "The patient denies vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.890074717549431
+      },
+      {
+        "claim": "The patient denies abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8961571940004281
+      },
+      {
+        "claim": "The patient denies fruity breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity breath.",
+        "similarityScore": 0.9305293974661252
+      },
+      {
+        "claim": "The patient denies shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.9042044345258131
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9007365927719976
+      },
+      {
+        "claim": "The patient is unsure whether they missed or delayed a dose of their medications.",
+        "supported": true,
+        "bestMatchFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "similarityScore": 0.8223036946095924
+      },
+      {
+        "claim": "The patient takes metformin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metformin.",
+        "similarityScore": 0.9154817543379821
+      },
+      {
+        "claim": "The patient takes long-acting insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes long-acting insulin.",
+        "similarityScore": 0.9352179655336516
+      },
+      {
+        "claim": "The patient's usual glucose range is 120–150 mg/dL.",
+        "supported": false,
+        "bestMatchFact": "Patient's chief complaint is high blood sugar.",
+        "similarityScore": 0.5308721058513571
+      },
+      {
+        "claim": "No other symptoms or complications were assessed.",
+        "supported": false,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.3689742652010639
+      },
+      {
+        "claim": "Disposition: Advised to contact their primary care provider (PCP) within 24 hours for follow-up.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to follow up with PCP within 24 hours.",
+        "similarityScore": 0.8645446818895927
+      }
+    ],
+    "totalClaims": 13,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.15384615384615385,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient's chief complaint is high blood sugar.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reports elevated blood glucose levels of 290 mg/dL this morning.",
+        "similarityScore": 0.6424860652307426
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports elevated blood glucose levels of 312 mg/dL before dinner yesterday.",
+        "similarityScore": 0.8613333182397858
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 290 this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports elevated blood glucose levels of 290 mg/dL this morning.",
+        "similarityScore": 0.8496015010989609
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies vomiting.",
+        "similarityScore": 0.890074717549431
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies abdominal pain.",
+        "similarityScore": 0.8961571940004281
+      },
+      {
+        "groundTruthFact": "Patient denies fruity breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies fruity breath.",
+        "similarityScore": 0.9305293974661252
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies shortness of breath.",
+        "similarityScore": 0.9042044345258131
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.9007365927719976
+      },
+      {
+        "groundTruthFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is unsure whether they missed or delayed a dose of their medications.",
+        "similarityScore": 0.8223036946095924
+      },
+      {
+        "groundTruthFact": "Patient takes metformin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes metformin.",
+        "similarityScore": 0.9154817543379821
+      },
+      {
+        "groundTruthFact": "Patient takes long-acting insulin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes long-acting insulin.",
+        "similarityScore": 0.9352179655336516
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Advised to contact their primary care provider (PCP) within 24 hours for follow-up.",
+        "similarityScore": 0.7790775859622252
+      },
+      {
+        "groundTruthFact": "Patient advised to follow up with PCP within 24 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Advised to contact their primary care provider (PCP) within 24 hours for follow-up.",
+        "similarityScore": 0.8645446818895927
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 1,
+    "omissionRate": 0.07692307692307693,
+    "omissionRateCritical": 0.2,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

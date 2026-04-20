@@ -1,0 +1,166 @@
+{
+  "summary": "Patient reports a possible weight gain of 3-4 pounds overnight and is experiencing shortness of breath with light activity and when lying down. The patient also notes leg swelling but denies chest pain, confusion, or fainting. There is uncertainty regarding the accuracy of the scale used for weight measurement. The patient has a medical history of heart failure. Vital signs are unknown. Given the symptoms and history, the clinical determination is for immediate evaluation in the emergency room.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Patient reports a possible weight gain of 3-4 pounds overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "similarityScore": 0.9093626685529963
+      },
+      {
+        "claim": "Patient is experiencing shortness of breath with light activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports short of breath with light activity.",
+        "similarityScore": 0.9005713212837545
+      },
+      {
+        "claim": "Patient is experiencing shortness of breath when lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports short of breath a little when lying down.",
+        "similarityScore": 0.8534285860970526
+      },
+      {
+        "claim": "Patient notes leg swelling.",
+        "supported": true,
+        "bestMatchFact": "Patient reports leg swelling.",
+        "similarityScore": 0.8178684311375779
+      },
+      {
+        "claim": "Patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.9999992496062385
+      },
+      {
+        "claim": "Patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9999993327774434
+      },
+      {
+        "claim": "Patient denies fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.999999304782143
+      },
+      {
+        "claim": "There is uncertainty regarding the accuracy of the scale used for weight measurement.",
+        "supported": false,
+        "bestMatchFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "similarityScore": 0.3237630248061343
+      },
+      {
+        "claim": "Patient has a medical history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.9391433339048605
+      },
+      {
+        "claim": "Vital signs are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.37492831219159917
+      },
+      {
+        "claim": "Clinical determination is for immediate evaluation in the emergency room.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.6485397012610408
+      }
+    ],
+    "totalClaims": 11,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.2727272727272727,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient reports a possible weight gain of 3-4 pounds overnight.",
+        "similarityScore": 0.9093626685529963
+      },
+      {
+        "groundTruthFact": "Patient reports feeling more short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient is experiencing shortness of breath with light activity.",
+        "similarityScore": 0.7486887668065155
+      },
+      {
+        "groundTruthFact": "Patient reports short of breath with light activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient is experiencing shortness of breath with light activity.",
+        "similarityScore": 0.9005713212837545
+      },
+      {
+        "groundTruthFact": "Patient reports short of breath a little when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient is experiencing shortness of breath when lying down.",
+        "similarityScore": 0.8534285860970526
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies chest pain.",
+        "similarityScore": 0.9999992496062385
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies confusion.",
+        "similarityScore": 0.9999993327774434
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies fainting.",
+        "similarityScore": 0.999999304782143
+      },
+      {
+        "groundTruthFact": "Patient reports leg swelling.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient notes leg swelling.",
+        "similarityScore": 0.8178684311375779
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient has a medical history of heart failure.",
+        "similarityScore": 0.9391433339048605
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "Clinical determination is for immediate evaluation in the emergency room.",
+        "similarityScore": 0.6485397012610408
+      },
+      {
+        "groundTruthFact": "Patient advised to go to the ER now.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Clinical determination is for immediate evaluation in the emergency room.",
+        "similarityScore": 0.5038476831674191
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 2,
+    "omissionRate": 0.18181818181818182,
+    "omissionRateCritical": 0.2,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

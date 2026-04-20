@@ -1,0 +1,190 @@
+{
+  "summary": "<think>\nOkay, let me start by reading through the user's query carefully. They want a concise clinical summary of a triage call, following strict rules. The key points are to only include explicitly stated facts, mention if something wasn't assessed, use \"unclear\" for ambiguous info, and include disposition only if stated.\n\nLooking at the transcript, the patient's chief complaint is rapid weight gain (3-4 lbs overnight) and shortness of breath with light activity and when lying down. The emergency screening shows leg swelling, but no chest pain, confusion, or fainting. The patient has a history of heart failure. The nurse advised immediate ER evaluation.\n\nI need to make sure I don't add any assumptions. For example, the patient mentions uncertainty about the scale's accuracy, so I should note that. Also, the protocol facts list some symptoms as denied, which I need to include. The disposition is explicitly stated as ER evaluation, so that's included. Any symptoms not asked about, like fever or cough, should be marked as not assessed. Let me structure each sentence to cover each required element without adding extra info. Check for any ambiguous terms and use \"unclear\" if needed. Finally, keep it within 6-8 sentences.\n</think>\n\nCaller reports 3–4 lb weight gain overnight with dyspnea on exertion and orthopnea. Leg swelling present; denies chest pain, confusion, or syncope. History of heart failure documented. Patient expresses uncertainty about scale accuracy. No assessment of fever, cough, or abdominal distension. Emergency screening criteria not met (no severe dyspnea). Advised immediate ER evaluation per protocol. Disposition: ER evaluation explicitly recommended.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Caller reports 3–4 lb weight gain overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "similarityScore": 0.8191604532244506
+      },
+      {
+        "claim": "Caller reports dyspnea on exertion.",
+        "supported": true,
+        "bestMatchFact": "Patient reports feeling more short of breath.",
+        "similarityScore": 0.7108625171424199
+      },
+      {
+        "claim": "Caller reports orthopnea.",
+        "supported": false,
+        "bestMatchFact": "Patient reports short of breath a little when lying down.",
+        "similarityScore": 0.6279936666496974
+      },
+      {
+        "claim": "Leg swelling present.",
+        "supported": false,
+        "bestMatchFact": "Patient reports leg swelling.",
+        "similarityScore": 0.6886465357672533
+      },
+      {
+        "claim": "Denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8312601432417824
+      },
+      {
+        "claim": "Denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.7162686655068685
+      },
+      {
+        "claim": "Denies syncope.",
+        "supported": false,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.6615538891955053
+      },
+      {
+        "claim": "History of heart failure documented.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.6753405050100304
+      },
+      {
+        "claim": "Patient expresses uncertainty about scale accuracy.",
+        "supported": false,
+        "bestMatchFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "similarityScore": 0.3268851895498857
+      },
+      {
+        "claim": "No assessment of fever.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.39388764112456026
+      },
+      {
+        "claim": "No assessment of cough.",
+        "supported": false,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.44665034606077103
+      },
+      {
+        "claim": "No assessment of abdominal distension.",
+        "supported": false,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.42055973480556447
+      },
+      {
+        "claim": "Emergency screening criteria not met (no severe dyspnea).",
+        "supported": false,
+        "bestMatchFact": "Patient reports short of breath with light activity.",
+        "similarityScore": 0.5055370873126454
+      },
+      {
+        "claim": "Advised immediate ER evaluation per protocol.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.7429657874236566
+      },
+      {
+        "claim": "Disposition: ER evaluation explicitly recommended.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.7458851145367763
+      }
+    ],
+    "totalClaims": 15,
+    "unsupportedClaims": 9,
+    "hallucinationRate": 0.6,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Caller reports 3–4 lb weight gain overnight.",
+        "similarityScore": 0.8191604532244506
+      },
+      {
+        "groundTruthFact": "Patient reports feeling more short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Caller reports dyspnea on exertion.",
+        "similarityScore": 0.7108625171424199
+      },
+      {
+        "groundTruthFact": "Patient reports short of breath with light activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Caller reports dyspnea on exertion.",
+        "similarityScore": 0.7045607391886985
+      },
+      {
+        "groundTruthFact": "Patient reports short of breath a little when lying down.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "Caller reports dyspnea on exertion.",
+        "similarityScore": 0.6638884829116709
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Denies chest pain.",
+        "similarityScore": 0.8312601432417824
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Denies confusion.",
+        "similarityScore": 0.7162686655068685
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Denies syncope.",
+        "similarityScore": 0.6615538891955053
+      },
+      {
+        "groundTruthFact": "Patient reports leg swelling.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "Leg swelling present.",
+        "similarityScore": 0.6886465357672533
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "History of heart failure documented.",
+        "similarityScore": 0.6753405050100304
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Disposition: ER evaluation explicitly recommended.",
+        "similarityScore": 0.7458851145367763
+      },
+      {
+        "groundTruthFact": "Patient advised to go to the ER now.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Advised immediate ER evaluation per protocol.",
+        "similarityScore": 0.697505210316403
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 5,
+    "omissionRate": 0.45454545454545453,
+    "omissionRateCritical": 0.4,
+    "omissionRateImportant": 0.4,
+    "omissionRateMinor": 1,
+    "omittedCritical": 2,
+    "omittedImportant": 2,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

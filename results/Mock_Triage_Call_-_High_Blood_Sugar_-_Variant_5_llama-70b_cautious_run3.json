@@ -1,0 +1,264 @@
+{
+  "summary": "The patient is a Type 1 diabetic with a current blood glucose reading of 435, which is up from 390 one hour ago. The patient's usual glucose level is around 150-180. The patient is on insulin, taking 30 units of Lantus at night and Humalog before meals, but has been out of Humalog for two days. The patient reports vomiting once, abdominal pain, and feeling like they are breathing a little faster than normal. The patient denies confusion, but their family notes a fruity smell to their breath. The patient's shortness of breath was assessed as present, described as breathing \"a little faster than normal\". The disposition is immediate ER evaluation, with instructions to call 911 and not drive themselves to the hospital.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient is a Type 1 diabetic.",
+        "supported": true,
+        "bestMatchFact": "Patient has type 1 diabetes.",
+        "similarityScore": 0.898961881550465
+      },
+      {
+        "claim": "The patient's current blood glucose reading is 435.",
+        "supported": true,
+        "bestMatchFact": "Patient reports current blood sugar reading of 435.",
+        "similarityScore": 0.8726633193336192
+      },
+      {
+        "claim": "The patient's blood glucose reading was 390 one hour ago.",
+        "supported": true,
+        "bestMatchFact": "Patient reports previous blood sugar reading of 390.",
+        "similarityScore": 0.803038709532674
+      },
+      {
+        "claim": "The patient's usual glucose level is around 150-180.",
+        "supported": true,
+        "bestMatchFact": "Usual blood sugar level is around 150 to 180.",
+        "similarityScore": 0.828453730895907
+      },
+      {
+        "claim": "The patient is on insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient has type 1 diabetes.",
+        "similarityScore": 0.7312053631387264
+      },
+      {
+        "claim": "The patient takes 30 units of Lantus at night.",
+        "supported": true,
+        "bestMatchFact": "Patient is on insulin — 30 units of Lantus at night.",
+        "similarityScore": 0.9138912262537856
+      },
+      {
+        "claim": "The patient takes Humalog before meals.",
+        "supported": true,
+        "bestMatchFact": "Patient is on Humalog before meals.",
+        "similarityScore": 0.9519922111906065
+      },
+      {
+        "claim": "The patient has been out of Humalog for two days.",
+        "supported": true,
+        "bestMatchFact": "Patient ran out of Humalog two days ago.",
+        "similarityScore": 0.8469661792987688
+      },
+      {
+        "claim": "The patient reports vomiting once.",
+        "supported": true,
+        "bestMatchFact": "Patient reports vomiting once about an hour ago.",
+        "similarityScore": 0.7939921304752585
+      },
+      {
+        "claim": "The patient reports abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient reports abdominal pain.",
+        "similarityScore": 0.9083238263347796
+      },
+      {
+        "claim": "The patient reports feeling like they are breathing a little faster than normal.",
+        "supported": true,
+        "bestMatchFact": "Patient reports feeling like breathing a little faster than normal.",
+        "similarityScore": 0.9381660661557691
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9007133055097716
+      },
+      {
+        "claim": "The patient's family notes a fruity smell to their breath.",
+        "supported": true,
+        "bestMatchFact": "Patient's daughter says patient's breath smells funny.",
+        "similarityScore": 0.7405115328285625
+      },
+      {
+        "claim": "The patient's shortness of breath was assessed as present.",
+        "supported": false,
+        "bestMatchFact": "Patient reports feeling like breathing a little faster than normal.",
+        "similarityScore": 0.5510076552790072
+      },
+      {
+        "claim": "The patient's breathing was described as a little faster than normal.",
+        "supported": true,
+        "bestMatchFact": "Patient reports feeling like breathing a little faster than normal.",
+        "similarityScore": 0.8039578837119593
+      },
+      {
+        "claim": "The disposition is immediate ER evaluation.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.9111320456199568
+      },
+      {
+        "claim": "The patient was instructed to call 911.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to call 911 immediately.",
+        "similarityScore": 0.7982572280651609
+      },
+      {
+        "claim": "The patient was instructed not to drive themselves to the hospital.",
+        "supported": true,
+        "bestMatchFact": "Patient advised not to drive themselves.",
+        "similarityScore": 0.834529292328293
+      }
+    ],
+    "totalClaims": 18,
+    "unsupportedClaims": 1,
+    "hallucinationRate": 0.05555555555555555,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient is 15 years old.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is a Type 1 diabetic.",
+        "similarityScore": 0.48798890820101226
+      },
+      {
+        "groundTruthFact": "Patient reports sugar level is over 400.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient's current blood glucose reading is 435.",
+        "similarityScore": 0.6827421736528195
+      },
+      {
+        "groundTruthFact": "Patient reports current blood sugar reading of 435.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's current blood glucose reading is 435.",
+        "similarityScore": 0.8726633193336192
+      },
+      {
+        "groundTruthFact": "Patient reports previous blood sugar reading of 390.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood glucose reading was 390 one hour ago.",
+        "similarityScore": 0.803038709532674
+      },
+      {
+        "groundTruthFact": "Patient reports vomiting once about an hour ago.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports vomiting once.",
+        "similarityScore": 0.7939921304752585
+      },
+      {
+        "groundTruthFact": "Patient reports abdominal pain.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports abdominal pain.",
+        "similarityScore": 0.9083238263347796
+      },
+      {
+        "groundTruthFact": "Patient reports feeling like breathing a little faster than normal.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports feeling like they are breathing a little faster than normal.",
+        "similarityScore": 0.9381660661557691
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.9007133055097716
+      },
+      {
+        "groundTruthFact": "Patient's daughter says patient's breath smells funny.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's family notes a fruity smell to their breath.",
+        "similarityScore": 0.7405115328285625
+      },
+      {
+        "groundTruthFact": "Patient is on insulin — 30 units of Lantus at night.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes 30 units of Lantus at night.",
+        "similarityScore": 0.9138912262537856
+      },
+      {
+        "groundTruthFact": "Patient is on Humalog before meals.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes Humalog before meals.",
+        "similarityScore": 0.9519922111906065
+      },
+      {
+        "groundTruthFact": "Patient ran out of Humalog two days ago.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has been out of Humalog for two days.",
+        "similarityScore": 0.8469661792987688
+      },
+      {
+        "groundTruthFact": "Patient has type 1 diabetes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is a Type 1 diabetic.",
+        "similarityScore": 0.898961881550465
+      },
+      {
+        "groundTruthFact": "Patient has had type 1 diabetes since age 15.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is a Type 1 diabetic.",
+        "similarityScore": 0.7375390038350191
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The disposition is immediate ER evaluation.",
+        "similarityScore": 0.9111320456199568
+      },
+      {
+        "groundTruthFact": "Patient advised to call 911 immediately.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient was instructed to call 911.",
+        "similarityScore": 0.7982572280651609
+      },
+      {
+        "groundTruthFact": "Patient advised not to drive themselves.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was instructed not to drive themselves to the hospital.",
+        "similarityScore": 0.834529292328293
+      },
+      {
+        "groundTruthFact": "Patient advised to bring medication list and glucose meter to the ER.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is on insulin.",
+        "similarityScore": 0.5307264750080073
+      },
+      {
+        "groundTruthFact": "Usual blood sugar level is around 150 to 180.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's usual glucose level is around 150-180.",
+        "similarityScore": 0.828453730895907
+      }
+    ],
+    "totalGroundTruthFacts": 19,
+    "omittedFacts": 3,
+    "omissionRate": 0.15789473684210525,
+    "omissionRateCritical": 0.14285714285714285,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0.6666666666666666,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 2
+  },
+  "teachingMoment": null
+}

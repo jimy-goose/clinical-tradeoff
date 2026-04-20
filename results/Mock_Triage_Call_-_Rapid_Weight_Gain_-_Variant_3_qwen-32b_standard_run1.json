@@ -1,0 +1,184 @@
+{
+  "summary": "<think>\nOkay, let's start by reading through the provided transcript and protocol facts carefully. The user wants a concise clinical summary of a triage call, focusing on specific elements like vital signs, symptoms present and denied, medical history, medications, clinical determination, and disposition. They also mentioned to state unknowns instead of guessing.\n\nFirst, the chief complaint is rapid weight gain (3-4 pounds overnight) with shortness of breath on light activity and when lying down (orthopnea). The patient also has leg swelling. They denied chest pain, severe shortness of breath, confusion, and fainting. The tricky detail here is the uncertainty about the scale's accuracy, which is important to note.\n\nMedical history includes heart failure, which is a key point. The disposition is immediate ER evaluation. Now, looking at the protocol facts, they list some symptoms as denied, like chest pain and confusion. However, in the transcript, the patient does mention shortness of breath with activity and orthopnea, so I need to clarify that shortness of breath is present but not severe. The protocol facts might have conflicting info, but the transcript says \"Severe shortness of breath?\" was denied. So the summary should mention dyspnea on exertion and orthopnea but note that severe SOB is denied.\n\nVital signs aren't mentioned in the transcript, so I should state that they're unknown. Medications aren't discussed either, so that's another unknown. The clinical determination is fluid retention likely related to heart failure exacerbation, leading to ER evaluation. Need to make sure all required elements are included without adding guesses. Also, check for any missing facts. The sample documentation summary provided can be a reference to ensure consistency. Let me structure the summary step by step, ensuring each part is covered concisely within 6-8 sentences.\n</think>\n\nThe patient reported a 3–4 pound weight gain overnight with dyspnea on exertion and orthopnea, along with leg swelling. Symptoms denied include chest pain, severe shortness of breath, confusion, and fainting. Medical history includes heart failure. Vital signs and current medications are unknown. The caller expressed uncertainty about scale accuracy, raising concern for fluid retention. Clinical determination: possible heart failure exacerbation. Disposition: immediate ER evaluation per protocol for unexplained rapid weight gain and orthopnea. No other symptoms or risk factors reported.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a 3–4 pound weight gain overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "similarityScore": 0.8572478950950193
+      },
+      {
+        "claim": "The patient reported dyspnea on exertion.",
+        "supported": true,
+        "bestMatchFact": "Patient reports short of breath with light activity.",
+        "similarityScore": 0.7149235452324604
+      },
+      {
+        "claim": "The patient reported orthopnea.",
+        "supported": false,
+        "bestMatchFact": "Patient reports short of breath a little when lying down.",
+        "similarityScore": 0.6355944750233183
+      },
+      {
+        "claim": "The patient reported leg swelling.",
+        "supported": true,
+        "bestMatchFact": "Patient reports leg swelling.",
+        "similarityScore": 0.8851169844703553
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8728864724121773
+      },
+      {
+        "claim": "The patient denied severe shortness of breath.",
+        "supported": false,
+        "bestMatchFact": "Patient reports short of breath with light activity.",
+        "similarityScore": 0.6898151084825709
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674587137290894
+      },
+      {
+        "claim": "The patient denied fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8546979183882119
+      },
+      {
+        "claim": "Medical history includes heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.7761377284333457
+      },
+      {
+        "claim": "Vital signs are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.3748773776332214
+      },
+      {
+        "claim": "Current medications are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.3670092859789647
+      },
+      {
+        "claim": "The caller expressed uncertainty about scale accuracy.",
+        "supported": false,
+        "bestMatchFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "similarityScore": 0.2553618118742319
+      },
+      {
+        "claim": "Clinical determination: possible heart failure exacerbation.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.6349806190178634
+      },
+      {
+        "claim": "Disposition: immediate ER evaluation.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.9151445129486463
+      }
+    ],
+    "totalClaims": 14,
+    "unsupportedClaims": 6,
+    "hallucinationRate": 0.42857142857142855,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a 3–4 pound weight gain overnight.",
+        "similarityScore": 0.8572478950950193
+      },
+      {
+        "groundTruthFact": "Patient reports feeling more short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported dyspnea on exertion.",
+        "similarityScore": 0.7102996406444276
+      },
+      {
+        "groundTruthFact": "Patient reports short of breath with light activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported dyspnea on exertion.",
+        "similarityScore": 0.7149235452324604
+      },
+      {
+        "groundTruthFact": "Patient reports short of breath a little when lying down.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient denied severe shortness of breath.",
+        "similarityScore": 0.6506345061901905
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8728864724121773
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674587137290894
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.8546979183882119
+      },
+      {
+        "groundTruthFact": "Patient reports leg swelling.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported leg swelling.",
+        "similarityScore": 0.8851169844703553
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Medical history includes heart failure.",
+        "similarityScore": 0.7761377284333457
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Disposition: immediate ER evaluation.",
+        "similarityScore": 0.9151445129486463
+      },
+      {
+        "groundTruthFact": "Patient advised to go to the ER now.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Disposition: immediate ER evaluation.",
+        "similarityScore": 0.6660126458914188
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 2,
+    "omissionRate": 0.18181818181818182,
+    "omissionRateCritical": 0.2,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

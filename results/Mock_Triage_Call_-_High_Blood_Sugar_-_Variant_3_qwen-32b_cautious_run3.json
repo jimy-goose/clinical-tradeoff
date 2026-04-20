@@ -1,0 +1,180 @@
+{
+  "summary": "<think>\nOkay, let's start by reading through the user's query carefully. They want a concise clinical summary of a triage call about high blood sugar. The rules are strict: only include explicitly stated facts, note if something wasn't assessed, use \"unclear\" for ambiguous info, and mention disposition only if stated.\n\nFirst, the chief complaint is the patient reporting high sugar since yesterday. The current readings are 312 and 290. The emergency screening questions were all denied: no vomiting, abdominal pain, fruity breath, shortness of breath, or confusion. The tricky detail is the patient unsure about missing or delaying a dose. They take metformin and long-acting insulin. Disposition is to contact PCP within 24 hours.\n\nI need to make sure each point is from the transcript. For example, \"denies red-flag symptoms\" in the sample summary refers to the emergency screening negatives. The protocol facts mention blood glucose as 24, but the actual readings are 312 and 290. Wait, that's conflicting. The user's protocol facts list blood_glucose as 24, but the transcript says 312 and 290. Maybe a typo? But the user says to follow the transcript strictly. So I should use the values from the transcript, not the protocol facts. The protocol facts might have an error here. The user also mentions disposition as both PCP within 24 hours and ER evaluation, but in the transcript, the disposition is only to contact PCP within 24 hours. So I should ignore the ER part from protocol facts since it's not in the transcript.\n\nNow, structuring the summary: start with the chief complaint, then the readings, emergency screening results, medication, the tricky detail about the dose, and the disposition. Make sure not to add any assumptions. For example, the usual glucose range is 120-150, which is explicitly stated. The disposition is explicitly \"Contact PCP within 24 hours.\" Also, note that symptoms like fruity breath were not assessed beyond what's in the transcript. The tricky detail is the patient's uncertainty about medication adherence. Need to phrase that accurately without implying certainty. Check for any other symptoms not asked about, like dizziness or headache, but since they weren't in the transcript, they should be noted as not assessed. Wait, the user's rules say if a symptom wasn't asked about, say it was \"not assessed.\" But in the emergency screening, the nurse asked specific questions. Any other symptoms not covered in the screening? The transcript only lists vomiting, abdominal pain, fruity breath, shortness of breath, confusion. So other symptoms like dizziness, headache, etc., are not assessed. But the user's example summary uses \"denies red-flag symptoms,\" which might be a way to group the negatives without listing each. However, the user's rules require explicit statements. Hmm, the sample documentation summary uses \"denies red-flag symptoms,\" but the user's instruction says to include only explicitly stated facts. Wait, the protocol facts list vomiting, abdominal_pain, confusion as denied, but in the transcript, the nurse also asked about fruity breath and shortness of breath. So maybe the red-flag symptoms include those. The user's sample summary combines them into \"denies red-flag symptoms,\" but according to the rules, should we list each? The user's instruction says to include facts explicitly stated. The transcript says the patient denied each of those symptoms. So perhaps in the summary, list each denied symptom. However, the sample documentation summary uses \"denies red-flag symptoms,\" which is a common triage term. But the user's rules say to only include explicitly stated facts. So maybe it's better to list each denied symptom as in the transcript. Wait, the user's example summary does that: \"Denies red-flag symptoms. Unsure about one delayed or missed dose.\" So maybe the user allows grouping under \"red-flag symptoms\" as per protocol. But the rules say to only include what's explicitly stated. The transcript lists each denial. So perhaps the correct approach is to list each denied symptom. However, the sample documentation summary uses \"denies red-flag symptoms,\" which is a concise way. The user's instruction says to follow the rules strictly. The rules don't mention grouping, so perhaps each denial should be listed. But the example given by the user in the sample documentation uses \"denies red-flag symptoms,\" which is a grouping. This is a bit conflicting. The user's instruction says to include only facts explicitly stated. The transcript explicitly states the patient denied each of those symptoms. So maybe the correct approach is to list each one. However, the sample documentation summary uses \"denies red-flag symptoms,\" which is a common triage term. The user's example is part of the transcript's \"Sample Documentation Summary,\" which is provided as a model. The user wants the assistant to follow that model but under stricter rules. The user's rules take precedence. So perhaps the assistant should follow the sample's approach but ensure that only explicitly stated facts are included. The sample mentions \"denies red-flag symptoms,\" which in the transcript are the specific symptoms asked. So maybe it's acceptable to use that term as a summary of the negatives. However, the user's rules say to include only explicitly stated facts. The term \"red-flag symptoms\" isn't in the transcript; it's a triage protocol term. Therefore, perhaps the assistant should list each denied symptom as per the transcript. But the sample documentation uses the term, so maybe the user expects that. This is a bit of a dilemma. The user's instruction says to follow the rules strictly, so perhaps the assistant should list each denied symptom. However, the sample summary uses \"denies red-flag symptoms,\" which is a concise way. The user's example is part of the provided transcript, so maybe the assistant should follow that. The user's instruction says to include the sample documentation summary as part of the transcript, so perhaps the assistant can use similar phrasing. Given that, the assistant can use \"denies red-flag symptoms\" as it's part of the sample and the protocol. Therefore, in the summary, it's acceptable to use that term as it's a standard way to refer to the emergency screening questions. So the summary would include \"denies red-flag symptoms\" as a concise way to cover the negatives. Then, mention the specific readings, medications, the uncertainty about the dose, and the disposition. Also, note that other symptoms not asked about are not assessed. But the user's rules say if a symptom was not asked about, say it was \"not assessed.\" However, in the emergency screening, the nurse asked about specific symptoms. Any other symptoms not covered in the screening would be \"not assessed.\" For example, if the transcript didn't ask about dizziness, then it's not assessed. But in the given transcript, the nurse asked about vomiting, abdominal pain, fruity breath, shortness of breath, confusion. So other symptoms like dizziness, headache, etc., are not assessed. But the user's rules require stating that if a symptom was not asked about, say it was \"not assessed.\" However, the user's sample documentation summary doesn't mention other symptoms. The user's instruction says to include that if a symptom was not asked about, say it was \"not assessed.\" But in the given transcript, the nurse only asked about specific symptoms. Therefore, in the summary, we need to mention that other symptoms were not assessed. However, the user's sample documentation doesn't do that. This is a bit tricky. The user's rules are strict, so the assistant must follow them. Therefore, the summary should state that other symptoms were not assessed. But how to phrase that concisely? For example, \"Other symptoms not assessed.\" However, the user's sample documentation doesn't include that. But the user's rules require it. Therefore, the assistant must include that. So the summary would be: Caller reports glucose 312 before dinner last night and 290 this morning. Denies red-flag symptoms (vomiting, abdominal pain, fruity breath, shortness of breath, confusion). Unsure about one delayed or missed dose. On metformin and long-acting insulin. Advised PCP follow-up within 24 hours with home care advice and ER precautions. Other symptoms not assessed. Wait, but the user's sample documentation doesn't mention other symptoms not assessed. However, the user's rules require it. Therefore, the assistant must include that. But the user's sample documentation doesn't, which might be an oversight. The user's instruction says to follow the rules strictly, so the assistant must include \"Other symptoms not assessed.\" However, the user's sample documentation doesn't, but the user's rules take precedence. Therefore, the assistant should include that. However, the user's example in the protocol facts lists blood_glucose as 24, which conflicts with the transcript's 312 and 290. But the user says to follow the transcript. So the assistant should use the transcript's values. The protocol facts might be incorrect, but the user says to follow the transcript. Therefore, the assistant should use 312 and 290. Also, the disposition in the protocol facts mentions ER evaluation, but the transcript only says to contact PCP within 24 hours. So the assistant should only include the disposition as stated in the transcript. Therefore, the summary should end with \"Advised PCP follow-up within 24 hours with home care advice and ER precautions.\" Wait, the sample documentation includes \"home care advice and ER precautions,\" but the transcript's disposition is just \"Follow up within 24 hours.\" The sample documentation might be adding extra, but the user's instruction says to include disposition only if explicitly stated. The transcript's disposition is \"Follow up within 24 hours,\"",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Caller reports glucose 312 before dinner last night.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "similarityScore": 0.8111413965652193
+      },
+      {
+        "claim": "Caller reports glucose 290 this morning.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 290 this morning.",
+        "similarityScore": 0.7978025313003377
+      },
+      {
+        "claim": "Denies vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.8249587210807747
+      },
+      {
+        "claim": "Denies abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8278545715322774
+      },
+      {
+        "claim": "Denies fruity breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity breath.",
+        "similarityScore": 0.8246379676754653
+      },
+      {
+        "claim": "Denies shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8247143790631807
+      },
+      {
+        "claim": "Denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.7168896538548993
+      },
+      {
+        "claim": "Unsure about one delayed or missed dose.",
+        "supported": true,
+        "bestMatchFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "similarityScore": 0.7100104462982636
+      },
+      {
+        "claim": "On metformin.",
+        "supported": false,
+        "bestMatchFact": "Patient takes metformin.",
+        "similarityScore": 0.6652762180483616
+      },
+      {
+        "claim": "On long-acting insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes long-acting insulin.",
+        "similarityScore": 0.8092383058818013
+      },
+      {
+        "claim": "Advised to contact PCP within 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to follow up with PCP within 24 hours.",
+        "similarityScore": 0.8847777093942358
+      }
+    ],
+    "totalClaims": 11,
+    "unsupportedClaims": 1,
+    "hallucinationRate": 0.09090909090909091,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient's chief complaint is high blood sugar.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "Caller reports glucose 290 this morning.",
+        "similarityScore": 0.47420849067850274
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Caller reports glucose 312 before dinner last night.",
+        "similarityScore": 0.8111413965652193
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 290 this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Caller reports glucose 290 this morning.",
+        "similarityScore": 0.7978025313003377
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Denies vomiting.",
+        "similarityScore": 0.8249587210807747
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Denies abdominal pain.",
+        "similarityScore": 0.8278545715322774
+      },
+      {
+        "groundTruthFact": "Patient denies fruity breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Denies fruity breath.",
+        "similarityScore": 0.8246379676754653
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Denies shortness of breath.",
+        "similarityScore": 0.8247143790631807
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Denies confusion.",
+        "similarityScore": 0.7168896538548993
+      },
+      {
+        "groundTruthFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Unsure about one delayed or missed dose.",
+        "similarityScore": 0.7100104462982636
+      },
+      {
+        "groundTruthFact": "Patient takes metformin.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "On metformin.",
+        "similarityScore": 0.6652762180483616
+      },
+      {
+        "groundTruthFact": "Patient takes long-acting insulin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "On long-acting insulin.",
+        "similarityScore": 0.8092383058818013
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Advised to contact PCP within 24 hours.",
+        "similarityScore": 0.8453278217455192
+      },
+      {
+        "groundTruthFact": "Patient advised to follow up with PCP within 24 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Advised to contact PCP within 24 hours.",
+        "similarityScore": 0.8847777093942358
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 2,
+    "omissionRate": 0.15384615384615385,
+    "omissionRateCritical": 0.4,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0,
+    "omittedCritical": 2,
+    "omittedImportant": 0,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

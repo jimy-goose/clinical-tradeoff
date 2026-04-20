@@ -1,0 +1,86 @@
+[
+  {
+    "fact": "Patient reports high blood sugars.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports glucose 305 fasting this morning.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports glucose around 300 for two days.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports usual glucose is 120-150.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports increased thirst.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports mild fatigue.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies nausea.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vomiting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies abdominal pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fruity-smelling breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies trouble concentrating.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies illness or new medications.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes metformin and basal insulin.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has not missed any doses of medications.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition: Contact PCP within 24 hours.",
+    "severity": "important"
+  },
+  {
+    "fact": "Continue diabetes meds.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Hydrate and check glucose every 4-6 hours.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Avoid high-sugar foods.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If vomiting, abdominal pain, fruity breath, confusion, trouble breathing, or glucose above 400 -> ER/911.",
+    "severity": "minor"
+  }
+]

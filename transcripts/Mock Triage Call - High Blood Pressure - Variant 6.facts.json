@@ -1,0 +1,106 @@
+[
+  {
+    "fact": "Patient reports high blood pressure as chief complaint.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient's blood pressure reading is 172/105.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports mild headache.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports dizziness when standing up.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies severe headache.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vision changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies weakness or numbness on one side of the body.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion or difficulty speaking.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fainting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient usually has blood pressure readings of 140s over 85.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes amlodipine 5mg daily.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient ran out of amlodipine 2 days ago and hasn't refilled it yet.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has type 2 diabetes controlled with metformin.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports work has been very stressful this week.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient's blood pressure is in the Stage 2 hypertension range.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has missed 2 days of antihypertensive medication.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Disposition is to see PCP within 24 hours.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient is advised to get amlodipine refilled and resume immediately.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to check blood pressure every 4 hours until seen.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to rest and avoid strenuous activity.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to limit sodium and caffeine.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to stay well hydrated.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If blood pressure goes above 180 over 110, call 911 immediately.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If severe headache, chest pain, shortness of breath, vision changes, confusion, or one-sided weakness develop, call 911 immediately.",
+    "severity": "minor"
+  }
+]

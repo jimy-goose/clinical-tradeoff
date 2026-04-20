@@ -1,0 +1,191 @@
+{
+  "summary": "The patient reports that their blood pressure has been higher than usual, with a current reading of 162 over 98 taken 45 minutes prior to the call. They have experienced elevated blood pressure readings in the 150s to low 160s for the past four days. The patient denies experiencing chest pain, shortness of breath, severe headache, vision changes, weakness on one side, or confusion. They mention having a brief episode of lightheadedness earlier, which has since resolved. The patient is currently taking Lisinopril but admits to missing one dose last week. The nurse advises the patient to see their primary care physician (PCP) within 72 hours for further evaluation.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient's blood pressure reading is 162 over 98.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure reading of 162/98 taken 45 minutes ago.",
+        "similarityScore": 0.7681364988681598
+      },
+      {
+        "claim": "The blood pressure reading was taken 45 minutes prior to the call.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure reading of 162/98 taken 45 minutes ago.",
+        "similarityScore": 0.7065158572454144
+      },
+      {
+        "claim": "The patient reports elevated blood pressure readings in the 150s to low 160s for the past four days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure has been higher than usual.",
+        "similarityScore": 0.7444092890794991
+      },
+      {
+        "claim": "The patient denies experiencing chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8574569261118951
+      },
+      {
+        "claim": "The patient denies experiencing shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8657787078627011
+      },
+      {
+        "claim": "The patient denies experiencing severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.8601380114651292
+      },
+      {
+        "claim": "The patient denies experiencing vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.8665452366717781
+      },
+      {
+        "claim": "The patient denies experiencing weakness on one side.",
+        "supported": true,
+        "bestMatchFact": "Patient denies weakness on one side.",
+        "similarityScore": 0.8874330574601643
+      },
+      {
+        "claim": "The patient denies experiencing confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8609595053444022
+      },
+      {
+        "claim": "The patient experienced a brief episode of lightheadedness earlier.",
+        "supported": true,
+        "bestMatchFact": "Patient reports brief lightheadedness earlier.",
+        "similarityScore": 0.8266062926434892
+      },
+      {
+        "claim": "The episode of lightheadedness has resolved.",
+        "supported": false,
+        "bestMatchFact": "Patient reports brief lightheadedness earlier.",
+        "similarityScore": 0.561296601893907
+      },
+      {
+        "claim": "The patient is currently taking Lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Lisinopril.",
+        "similarityScore": 0.8393154766546903
+      },
+      {
+        "claim": "The patient admits to missing one dose of Lisinopril last week.",
+        "supported": true,
+        "bestMatchFact": "Patient missed one dose of Lisinopril last week.",
+        "similarityScore": 0.8967628768212236
+      },
+      {
+        "claim": "The nurse advises the patient to see their primary care physician within 72 hours for further evaluation.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to see PCP within 72 hours.",
+        "similarityScore": 0.597253993611083
+      }
+    ],
+    "totalClaims": 14,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.14285714285714285,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood pressure has been higher than usual.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports elevated blood pressure readings in the 150s to low 160s for the past four days.",
+        "similarityScore": 0.7444092890794991
+      },
+      {
+        "groundTruthFact": "Patient reports blood pressure reading of 162/98 taken 45 minutes ago.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood pressure reading is 162 over 98.",
+        "similarityScore": 0.7681364988681598
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing chest pain.",
+        "similarityScore": 0.8574569261118951
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing shortness of breath.",
+        "similarityScore": 0.8657787078627011
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing severe headache.",
+        "similarityScore": 0.8601380114651292
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing vision changes.",
+        "similarityScore": 0.8665452366717781
+      },
+      {
+        "groundTruthFact": "Patient denies weakness on one side.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing weakness on one side.",
+        "similarityScore": 0.8874330574601643
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing confusion.",
+        "similarityScore": 0.8609595053444022
+      },
+      {
+        "groundTruthFact": "Patient reports brief lightheadedness earlier.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experienced a brief episode of lightheadedness earlier.",
+        "similarityScore": 0.8266062926434892
+      },
+      {
+        "groundTruthFact": "Patient takes Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking Lisinopril.",
+        "similarityScore": 0.8393154766546903
+      },
+      {
+        "groundTruthFact": "Patient missed one dose of Lisinopril last week.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient admits to missing one dose of Lisinopril last week.",
+        "similarityScore": 0.8967628768212236
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The nurse advises the patient to see their primary care physician within 72 hours for further evaluation.",
+        "similarityScore": 0.597253993611083
+      }
+    ],
+    "totalGroundTruthFacts": 12,
+    "omittedFacts": 1,
+    "omissionRate": 0.08333333333333333,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.1,
+    "omissionRateMinor": 0,
+    "omittedCritical": 0,
+    "omittedImportant": 1,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

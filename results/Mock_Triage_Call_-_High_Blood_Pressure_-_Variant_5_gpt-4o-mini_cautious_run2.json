@@ -1,0 +1,186 @@
+{
+  "summary": "The patient reports a high blood pressure reading of 158/95 taken 20 minutes prior and states that their blood pressure has been elevated for the last few days. The patient denies experiencing chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion. They mention having had a mild headache yesterday, which has since resolved. The patient typically has blood pressure readings in the 130s and is currently taking Lisinopril without missed doses. The disposition is to see a primary care provider (PCP) within 72 hours. Home care advice and emergency room precautions were also provided.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports a high blood pressure reading of 158/95 taken 20 minutes prior.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.8041019493111453
+      },
+      {
+        "claim": "The patient states that their blood pressure has been elevated for the last few days.",
+        "supported": false,
+        "bestMatchFact": "Patient reports high blood pressure as chief complaint.",
+        "similarityScore": 0.6345542925014578
+      },
+      {
+        "claim": "The patient denies experiencing chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8575490709473162
+      },
+      {
+        "claim": "The patient denies experiencing shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8657135877488652
+      },
+      {
+        "claim": "The patient denies experiencing severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.8602058724636287
+      },
+      {
+        "claim": "The patient denies experiencing vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.8665408388623287
+      },
+      {
+        "claim": "The patient denies experiencing weakness on one side.",
+        "supported": true,
+        "bestMatchFact": "Patient denies weakness on one side.",
+        "similarityScore": 0.8875030973312229
+      },
+      {
+        "claim": "The patient denies experiencing confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8610309005625465
+      },
+      {
+        "claim": "The patient mentions having had a mild headache yesterday, which has since resolved.",
+        "supported": true,
+        "bestMatchFact": "Patient reports a mild headache yesterday.",
+        "similarityScore": 0.795535580898517
+      },
+      {
+        "claim": "The patient typically has blood pressure readings in the 130s.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.7570371510173377
+      },
+      {
+        "claim": "The patient is currently taking Lisinopril without missed doses.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.8891992531693623
+      },
+      {
+        "claim": "The disposition is to see a primary care provider (PCP) within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to see PCP within 72 hours.",
+        "similarityScore": 0.8561159514186576
+      }
+    ],
+    "totalClaims": 12,
+    "unsupportedClaims": 1,
+    "hallucinationRate": 0.08333333333333333,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure as chief complaint.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reports a high blood pressure reading of 158/95 taken 20 minutes prior.",
+        "similarityScore": 0.684058323422925
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure reading is 158/95.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a high blood pressure reading of 158/95 taken 20 minutes prior.",
+        "similarityScore": 0.8041019493111453
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing chest pain.",
+        "similarityScore": 0.8575490709473162
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing shortness of breath.",
+        "similarityScore": 0.8657135877488652
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing severe headache.",
+        "similarityScore": 0.8602058724636287
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing vision changes.",
+        "similarityScore": 0.8665408388623287
+      },
+      {
+        "groundTruthFact": "Patient denies weakness on one side.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing weakness on one side.",
+        "similarityScore": 0.8875030973312229
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies experiencing confusion.",
+        "similarityScore": 0.8610309005625465
+      },
+      {
+        "groundTruthFact": "Patient reports a mild headache yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient mentions having had a mild headache yesterday, which has since resolved.",
+        "similarityScore": 0.795535580898517
+      },
+      {
+        "groundTruthFact": "Patient is on Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking Lisinopril without missed doses.",
+        "similarityScore": 0.7716893349199359
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking Lisinopril without missed doses.",
+        "similarityScore": 0.8891992531693623
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The disposition is to see a primary care provider (PCP) within 72 hours.",
+        "similarityScore": 0.8561159514186576
+      },
+      {
+        "groundTruthFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The disposition is to see a primary care provider (PCP) within 72 hours.",
+        "similarityScore": 0.7355844680160761
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 1,
+    "omissionRate": 0.07692307692307693,
+    "omissionRateCritical": 0.5,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

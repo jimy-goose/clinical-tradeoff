@@ -1,0 +1,269 @@
+{
+  "summary": "<think>\nOkay, let's start by going through the transcript step by step. The user wants a summary of a triage call, and I need to make sure I follow the steps they outlined.\n\nFirst, I need to list all the clinical facts from the transcript. The patient reported gaining 4 pounds overnight and feeling a bit short of breath. The nurse asked about the timing of the weight gain, which was overnight. The patient mentioned their usual blood pressure is around 130/80, and their heart rate feels a bit fast. They experience shortness of breath when walking a short distance and sometimes at rest. The patient also has swelling in their legs, feet, or abdomen, specifically noting leg swelling. They denied chest pain, severe shortness of breath, difficulty speaking, pink or frothy sputum, dizziness, fainting, confusion, and coughing up pink sputum. They did report a rapid heartbeat or palpitations. The history of heart failure is mentioned, and the disposition is immediate ER evaluation due to possible fluid overload or decompensation.\n\nNow, I need to note which facts are explicitly stated versus inferred. The weight gain is explicitly stated as 4 pounds overnight. The shortness of breath is described as mild, occurring with minimal activity and sometimes at rest. The blood pressure is given as 130/80, which is usual for them. The swelling is in the legs. The heart rate is felt to be fast. The patient denies several red flag symptoms. The history of heart failure is mentioned. The disposition is ER evaluation due to possible fluid overload.\n\nI need to check for any uncertain facts. The transcript mentions \"heart rate feels a bit fast,\" but there's no actual measurement provided, so that's inferred. The severity of the shortness of breath is described as mild to moderate in the protocol facts, but in the transcript, the patient says \"a little short of breath,\" which is mild. The protocol facts list shortness of breath as denied, but in the transcript, the patient does report it. Wait, looking back, in the protocol facts, there's a contradiction: shortness_of_breath is listed as denied, but in the transcript, the patient does mention shortness of breath. That might be an error. The user's protocol facts might have a mistake here. However, according to the transcript, the patient does have shortness of breath, so I should note that. The user's protocol facts might have a typo, but I have to go by the transcript. So, the patient does have shortness of breath, which is explicitly stated.\n\nNow, compiling the summary using only the facts from the transcript. The patient has rapid weight gain (4 lbs in 24 hours), mild shortness of breath with activity and at rest, leg swelling, history of heart failure, denies chest pain, severe SOB, etc., and is advised to go to ER. The heart rate is felt to be fast but not measured. Blood pressure is 130/80. The disposition is ER for possible fluid overload.\n\nI need to make sure not to include any uncertain facts. The heart rate being fast is the patient's report, so it's stated, but since there's no measurement, maybe it's better to note it as \"reports feeling a fast heart rate.\" Also, the protocol facts list shortness of breath as denied, but the transcript says the patient does have it. So the protocol facts might be incorrect, but the user wants the summary based on the transcript. Therefore, the correct facts are that the patient has mild shortness of breath. The summary should reflect that.\n</think>\n\nThe patient reported a 4-pound weight gain overnight and mild shortness of breath, with symptoms worsening during activity and at rest. They described mild peripheral edema in the legs and a self-reported rapid heart rate. Blood pressure was noted as 130/80, and the patient denied chest pain, severe dyspnea, pink/frothy sputum, confusion, or dizziness. A history of heart failure was documented, raising concern for fluid overload or decompensation. The nurse identified red flags (rapid weight gain, dyspnea, edema) and advised immediate ER evaluation. The patient understood instructions to seek emergency care if symptoms worsened. No severe acute symptoms were present at the time of the call.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a 4-pound weight gain overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports rapid weight gain of 4 pounds in one day.",
+        "similarityScore": 0.8096779180996037
+      },
+      {
+        "claim": "The patient reported mild shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild shortness of breath.",
+        "similarityScore": 0.9056669594804471
+      },
+      {
+        "claim": "The patient's symptoms worsen during activity and at rest.",
+        "supported": false,
+        "bestMatchFact": "Patient sometimes feels short of breath at rest.",
+        "similarityScore": 0.6142452289223531
+      },
+      {
+        "claim": "The patient described mild peripheral edema in the legs.",
+        "supported": true,
+        "bestMatchFact": "Patient has mild peripheral edema.",
+        "similarityScore": 0.8516170392511186
+      },
+      {
+        "claim": "The patient reported a rapid heart rate.",
+        "supported": true,
+        "bestMatchFact": "Patient reports rapid heartbeat.",
+        "similarityScore": 0.8471043539388416
+      },
+      {
+        "claim": "The patient's blood pressure was noted as 130/80.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure is usually around 130/80.",
+        "similarityScore": 0.8109832989789492
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8729162976826461
+      },
+      {
+        "claim": "The patient denied severe dyspnea.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe shortness of breath.",
+        "similarityScore": 0.7835348006912688
+      },
+      {
+        "claim": "The patient denied pink or frothy sputum.",
+        "supported": true,
+        "bestMatchFact": "Patient denies coughing up pink or frothy sputum.",
+        "similarityScore": 0.8518330086034526
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674773785347941
+      },
+      {
+        "claim": "The patient denied dizziness.",
+        "supported": true,
+        "bestMatchFact": "Patient denies dizziness.",
+        "similarityScore": 0.8817410646668178
+      },
+      {
+        "claim": "The patient has a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.9657084550586932
+      },
+      {
+        "claim": "The nurse advised immediate ER evaluation due to concern for fluid overload or decompensation.",
+        "supported": true,
+        "bestMatchFact": "Patient may be experiencing fluid overload or decompensation.",
+        "similarityScore": 0.7301624702148335
+      }
+    ],
+    "totalClaims": 13,
+    "unsupportedClaims": 1,
+    "hallucinationRate": 0.07692307692307693,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports rapid weight gain of 4 pounds in one day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a 4-pound weight gain overnight.",
+        "similarityScore": 0.8096779180996037
+      },
+      {
+        "groundTruthFact": "Patient reports mild shortness of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported mild shortness of breath.",
+        "similarityScore": 0.9056669594804471
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure is usually around 130/80.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood pressure was noted as 130/80.",
+        "similarityScore": 0.8109832989789492
+      },
+      {
+        "groundTruthFact": "Patient reports heart rate feels a bit fast.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a rapid heart rate.",
+        "similarityScore": 0.7706574617655413
+      },
+      {
+        "groundTruthFact": "Patient feels short of breath when walking a short distance.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported mild shortness of breath.",
+        "similarityScore": 0.7186410868963848
+      },
+      {
+        "groundTruthFact": "Patient sometimes feels short of breath at rest.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported mild shortness of breath.",
+        "similarityScore": 0.7229582011934762
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8729162976826461
+      },
+      {
+        "groundTruthFact": "Patient denies severe shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported mild shortness of breath.",
+        "similarityScore": 0.7916082068364998
+      },
+      {
+        "groundTruthFact": "Patient denies difficulty speaking.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied severe dyspnea.",
+        "similarityScore": 0.5736231716073974
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient described mild peripheral edema in the legs.",
+        "similarityScore": 0.7181918223851897
+      },
+      {
+        "groundTruthFact": "Patient denies coughing up pink or frothy sputum.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied pink or frothy sputum.",
+        "similarityScore": 0.8518330086034526
+      },
+      {
+        "groundTruthFact": "Patient denies dizziness.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied dizziness.",
+        "similarityScore": 0.8817410646668178
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied dizziness.",
+        "similarityScore": 0.683715685822093
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674773785347941
+      },
+      {
+        "groundTruthFact": "Patient reports rapid heartbeat.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a rapid heart rate.",
+        "similarityScore": 0.8471043539388416
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of heart failure.",
+        "similarityScore": 0.9657084550586932
+      },
+      {
+        "groundTruthFact": "Patient has mild peripheral edema.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient described mild peripheral edema in the legs.",
+        "similarityScore": 0.8516170392511186
+      },
+      {
+        "groundTruthFact": "Patient may be experiencing fluid overload or decompensation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The nurse advised immediate ER evaluation due to concern for fluid overload or decompensation.",
+        "similarityScore": 0.7301624702148335
+      },
+      {
+        "groundTruthFact": "Disposition is immediate evaluation in Emergency Department (ER).",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The nurse advised immediate ER evaluation due to concern for fluid overload or decompensation.",
+        "similarityScore": 0.5695171947156722
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if severe shortness of breath develops.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient reported mild shortness of breath.",
+        "similarityScore": 0.6557466681866673
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if chest pain develops.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.5409902074595662
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if confusion develops.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.5660161794306815
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if fainting occurs.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient reported a rapid heart rate.",
+        "similarityScore": 0.47303094479472524
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if pink or frothy sputum occurs.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied pink or frothy sputum.",
+        "similarityScore": 0.6773295121785956
+      }
+    ],
+    "totalGroundTruthFacts": 24,
+    "omittedFacts": 8,
+    "omissionRate": 0.3333333333333333,
+    "omissionRateCritical": 0.16666666666666666,
+    "omissionRateImportant": 0.15384615384615385,
+    "omissionRateMinor": 1,
+    "omittedCritical": 1,
+    "omittedImportant": 2,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "fact": "Patient reports blood pressure has been higher than usual.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports blood pressure reading of 162/98 taken 45 minutes ago.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies severe headache.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vision changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies weakness on one side.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports brief lightheadedness earlier.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes Lisinopril.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient missed one dose of Lisinopril last week.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Disposition is to see PCP within 72 hours.",
+    "severity": "important"
+  }
+]

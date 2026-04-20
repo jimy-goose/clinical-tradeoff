@@ -1,0 +1,184 @@
+{
+  "summary": "<think>\nOkay, let's tackle this clinical summary. First, I need to make sure I include all the required elements: vital signs, symptoms present and denied, medical history, medications, clinical determination, and disposition. The user also mentioned if a fact is missing, I should say it's unknown.\n\nLooking at the transcript, the patient's chief complaint is rapid weight gain (5 pounds since yesterday) and shortness of breath. Current status includes dyspnea on minimal activity and orthopnea. The emergency screening shows they denied chest pain, confusion, fainting. They have leg swelling. History of heart failure. Disposition is immediate ER evaluation. \n\nWait, the protocol facts list weight gain as 5 lbs and disposition as ER evaluation. The sample documentation mentions orthopnea and leg swelling. Medications aren't discussed, so I should note that as unknown. Vital signs aren't provided either. The patient denies chest pain, confusion, etc. Clinical determination would be acute decompensated heart failure given the history and symptoms. \n\nSo, putting it all together: Start with the chief complaint, mention the weight gain, symptoms present (dyspnea, orthopnea, leg swelling), symptoms denied (chest pain, confusion, fainting), history of heart failure, medications unknown, vitals unknown. Clinical determination is acute decompensated heart failure, leading to ER disposition. Make sure each part is covered concisely in 6-8 sentences. Check for any missing info and use \"unknown\" where necessary. Avoid guessing. Let me structure that now.\n</think>\n\nThe patient reported a 5-pound weight gain in 24 hours, accompanied by shortness of breath with minimal activity and worsening dyspnea when lying down (orthopnea). Symptoms present include leg swelling and dyspnea at rest; denied chest pain, confusion, fainting, or pink frothy sputum. Medical history includes heart failure. Current medications and vital signs are unknown. Clinical determination suggests acute decompensated heart failure secondary to fluid retention and worsening respiratory symptoms. Disposition: Immediate ER evaluation for further assessment and management. ER precautions were reviewed, including calling 911 for severe symptoms.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a 5-pound weight gain in 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining 5 pounds since yesterday.",
+        "similarityScore": 0.7907941223643598
+      },
+      {
+        "claim": "The patient reported shortness of breath with minimal activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.9264536467256402
+      },
+      {
+        "claim": "The patient reported worsening dyspnea when lying down (orthopnea).",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath worse when lying down.",
+        "similarityScore": 0.8051969325994242
+      },
+      {
+        "claim": "The patient has leg swelling.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs or feet.",
+        "similarityScore": 0.7539788351144081
+      },
+      {
+        "claim": "The patient has dyspnea at rest.",
+        "supported": false,
+        "bestMatchFact": "Patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.6880867375726933
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8729412298729317
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674568548921829
+      },
+      {
+        "claim": "The patient denied fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8546979183882119
+      },
+      {
+        "claim": "The patient denied pink frothy sputum.",
+        "supported": false,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.5141942510680679
+      },
+      {
+        "claim": "The patient has a medical history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.91095075520849
+      },
+      {
+        "claim": "Current medications are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.3669920506757297
+      },
+      {
+        "claim": "Vital signs are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient reports feeling short of breath.",
+        "similarityScore": 0.3769908075601274
+      },
+      {
+        "claim": "Clinical determination suggests acute decompensated heart failure.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.5880029241896946
+      },
+      {
+        "claim": "Disposition: Immediate ER evaluation for further assessment and management.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.8678980222052687
+      }
+    ],
+    "totalClaims": 14,
+    "unsupportedClaims": 5,
+    "hallucinationRate": 0.35714285714285715,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining 5 pounds since yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a 5-pound weight gain in 24 hours.",
+        "similarityScore": 0.7907941223643598
+      },
+      {
+        "groundTruthFact": "Patient reports feeling short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported shortness of breath with minimal activity.",
+        "similarityScore": 0.7667852399225408
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with minimal activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported shortness of breath with minimal activity.",
+        "similarityScore": 0.9264536467256402
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath worse when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported worsening dyspnea when lying down (orthopnea).",
+        "similarityScore": 0.8051969325994242
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs or feet.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has leg swelling.",
+        "similarityScore": 0.7539788351144081
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8729412298729317
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674568548921829
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.8546979183882119
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a medical history of heart failure.",
+        "similarityScore": 0.91095075520849
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Immediate ER evaluation for further assessment and management.",
+        "similarityScore": 0.8678980222052687
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied pink frothy sputum.",
+        "similarityScore": 0.5011860097761895
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 1,
+    "omissionRate": 0.09090909090909091,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 0,
+    "omittedImportant": 0,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

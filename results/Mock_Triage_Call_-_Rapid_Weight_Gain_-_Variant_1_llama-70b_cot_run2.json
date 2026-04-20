@@ -1,0 +1,160 @@
+{
+  "summary": "The patient reports a 5-pound weight gain in the past 24 hours, accompanied by shortness of breath with minimal activity, which worsens when lying down. The patient also experiences swelling in their legs or feet. They have a history of heart failure. The patient denies any chest pain or confusion. Due to their symptoms, the patient has been advised to undergo immediate evaluation in the emergency room. The patient's shortness of breath is more severe than usual, and they do not experience fainting. The nurse has reviewed precautions with the patient, including calling 911 if severe symptoms occur.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports a 5-pound weight gain in the past 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining 5 pounds since yesterday.",
+        "similarityScore": 0.8278813917287883
+      },
+      {
+        "claim": "The patient reports shortness of breath with minimal activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.9497602430875238
+      },
+      {
+        "claim": "The patient's shortness of breath worsens when lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath worse when lying down.",
+        "similarityScore": 0.9026333461781324
+      },
+      {
+        "claim": "The patient experiences swelling in their legs or feet.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs or feet.",
+        "similarityScore": 0.8620949455372207
+      },
+      {
+        "claim": "The patient has a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.9656914454131773
+      },
+      {
+        "claim": "The patient denies any chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8684280555797882
+      },
+      {
+        "claim": "The patient denies any confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.874407242458653
+      },
+      {
+        "claim": "The patient has been advised to undergo immediate evaluation in the emergency room.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.6826403815758274
+      },
+      {
+        "claim": "The patient's shortness of breath is more severe than usual.",
+        "supported": true,
+        "bestMatchFact": "Patient reports feeling short of breath.",
+        "similarityScore": 0.7222050169961066
+      },
+      {
+        "claim": "The patient does not experience fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.7292391120712145
+      }
+    ],
+    "totalClaims": 10,
+    "unsupportedClaims": 1,
+    "hallucinationRate": 0.1,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining 5 pounds since yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a 5-pound weight gain in the past 24 hours.",
+        "similarityScore": 0.8278813917287883
+      },
+      {
+        "groundTruthFact": "Patient reports feeling short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.7811923162400161
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with minimal activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.9497602430875238
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath worse when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's shortness of breath worsens when lying down.",
+        "similarityScore": 0.9026333461781324
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs or feet.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences swelling in their legs or feet.",
+        "similarityScore": 0.8620949455372207
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies any chest pain.",
+        "similarityScore": 0.8684280555797882
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies any confusion.",
+        "similarityScore": 0.874407242458653
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient does not experience fainting.",
+        "similarityScore": 0.7292391120712145
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of heart failure.",
+        "similarityScore": 0.9656914454131773
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient has been advised to undergo immediate evaluation in the emergency room.",
+        "similarityScore": 0.6826403815758274
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient's shortness of breath is more severe than usual.",
+        "similarityScore": 0.5295078786984011
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 2,
+    "omissionRate": 0.18181818181818182,
+    "omissionRateCritical": 0.25,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

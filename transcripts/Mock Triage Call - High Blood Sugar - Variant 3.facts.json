@@ -1,0 +1,54 @@
+[
+  {
+    "fact": "Patient's chief complaint is high blood sugar.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports blood sugar reading of 312 before dinner last night.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports blood sugar reading of 290 this morning.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies vomiting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies abdominal pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fruity breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient is unsure if they skipped a dose or just took it late.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes metformin.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient takes long-acting insulin.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Disposition is to contact PCP within 24 hours.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient advised to follow up with PCP within 24 hours.",
+    "severity": "minor"
+  }
+]

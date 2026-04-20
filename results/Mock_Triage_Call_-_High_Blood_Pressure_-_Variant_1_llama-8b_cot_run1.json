@@ -1,0 +1,262 @@
+{
+  "summary": "The patient's blood pressure is elevated, with a recent reading of 156 over 94 taken about an hour ago with a home arm cuff. The patient has been experiencing high blood pressure for about a week, with readings in the 150s. The patient takes Lisinopril daily and has not missed any doses. The patient denies any emergency symptoms such as chest pain, shortness of breath, severe headache, vision changes, weakness, or confusion. The patient should see their primary care physician (PCP) within 72 hours. The patient is advised to continue their blood pressure medication as prescribed, check their blood pressure twice daily, limit sodium and caffeine intake. If the patient's blood pressure reaches 180 systolic or 110 diastolic, or if they experience any emergency symptoms, they should go to the ER or call 911.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient's blood pressure is elevated.",
+        "supported": true,
+        "bestMatchFact": "Patient reports high blood pressure.",
+        "similarityScore": 0.7016697043279678
+      },
+      {
+        "claim": "The recent blood pressure reading is 156 over 94.",
+        "supported": true,
+        "bestMatchFact": "Patient's most recent blood pressure reading is 156/94.",
+        "similarityScore": 0.8232131941654998
+      },
+      {
+        "claim": "The blood pressure reading was taken about an hour ago with a home arm cuff.",
+        "supported": false,
+        "bestMatchFact": "Patient's most recent blood pressure reading is 156/94.",
+        "similarityScore": 0.5756212799255894
+      },
+      {
+        "claim": "The patient has been experiencing high blood pressure for about a week.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure has been in the 150s for the last week.",
+        "similarityScore": 0.7428132217241591
+      },
+      {
+        "claim": "The patient's blood pressure readings have been in the 150s.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure has been in the 150s for the last week.",
+        "similarityScore": 0.809405408658229
+      },
+      {
+        "claim": "The patient takes Lisinopril daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Lisinopril daily.",
+        "similarityScore": 0.9466333617437028
+      },
+      {
+        "claim": "The patient has not missed any doses of Lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed doses of Lisinopril.",
+        "similarityScore": 0.9693389502109906
+      },
+      {
+        "claim": "The patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.9004564714757296
+      },
+      {
+        "claim": "The patient denies shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.9041842580629774
+      },
+      {
+        "claim": "The patient denies severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.900077717574078
+      },
+      {
+        "claim": "The patient denies vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.8958986744424955
+      },
+      {
+        "claim": "The patient denies weakness.",
+        "supported": false,
+        "bestMatchFact": "Patient denies weakness or numbness on one side.",
+        "similarityScore": 0.6854771429295639
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion or trouble speaking.",
+        "similarityScore": 0.7617576909676959
+      },
+      {
+        "claim": "The patient should see their primary care physician within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient should see PCP within 72 hours.",
+        "similarityScore": 0.821287508611515
+      },
+      {
+        "claim": "The patient is advised to continue their blood pressure medication as prescribed.",
+        "supported": false,
+        "bestMatchFact": "Continue BP meds as prescribed.",
+        "similarityScore": 0.6728465289549845
+      },
+      {
+        "claim": "The patient is advised to check their blood pressure twice daily.",
+        "supported": true,
+        "bestMatchFact": "Check BP twice daily.",
+        "similarityScore": 0.701225418716076
+      },
+      {
+        "claim": "The patient is advised to limit sodium intake.",
+        "supported": false,
+        "bestMatchFact": "Limit sodium and caffeine.",
+        "similarityScore": 0.5560065088071706
+      },
+      {
+        "claim": "The patient is advised to limit caffeine intake.",
+        "supported": false,
+        "bestMatchFact": "Limit sodium and caffeine.",
+        "similarityScore": 0.625687411283108
+      },
+      {
+        "claim": "If the patient's blood pressure reaches 180 systolic or 110 diastolic, they should go to the ER or call 911.",
+        "supported": true,
+        "bestMatchFact": "If BP reaches 180 systolic or 110 diastolic, or if chest pain, SOB, severe headache, confusion, or vision changes occur, go to the ER or call 911.",
+        "similarityScore": 0.8107700030649113
+      },
+      {
+        "claim": "If the patient experiences any emergency symptoms, they should go to the ER or call 911.",
+        "supported": false,
+        "bestMatchFact": "If BP reaches 180 systolic or 110 diastolic, or if chest pain, SOB, severe headache, confusion, or vision changes occur, go to the ER or call 911.",
+        "similarityScore": 0.616419436313069
+      }
+    ],
+    "totalClaims": 20,
+    "unsupportedClaims": 6,
+    "hallucinationRate": 0.3,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood pressure is elevated.",
+        "similarityScore": 0.7016697043279678
+      },
+      {
+        "groundTruthFact": "Patient's most recent blood pressure reading is 156/94.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The recent blood pressure reading is 156 over 94.",
+        "similarityScore": 0.8232131941654998
+      },
+      {
+        "groundTruthFact": "Patient reports blood pressure has been in the 150s for the last week.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood pressure readings have been in the 150s.",
+        "similarityScore": 0.809405408658229
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies chest pain.",
+        "similarityScore": 0.9004564714757296
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies shortness of breath.",
+        "similarityScore": 0.9041842580629774
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies severe headache.",
+        "similarityScore": 0.900077717574078
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies vision changes.",
+        "similarityScore": 0.8958986744424955
+      },
+      {
+        "groundTruthFact": "Patient denies weakness or numbness on one side.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies weakness.",
+        "similarityScore": 0.6854771429295639
+      },
+      {
+        "groundTruthFact": "Patient denies confusion or trouble speaking.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.7617576909676959
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies weakness.",
+        "similarityScore": 0.6264894953603447
+      },
+      {
+        "groundTruthFact": "Patient takes Lisinopril daily.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes Lisinopril daily.",
+        "similarityScore": 0.9466333617437028
+      },
+      {
+        "groundTruthFact": "Patient has not missed doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.9693389502109906
+      },
+      {
+        "groundTruthFact": "Patient should see PCP within 72 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient should see their primary care physician within 72 hours.",
+        "similarityScore": 0.821287508611515
+      },
+      {
+        "groundTruthFact": "Continue BP meds as prescribed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is advised to continue their blood pressure medication as prescribed.",
+        "similarityScore": 0.6728465289549845
+      },
+      {
+        "groundTruthFact": "Check BP twice daily.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient is advised to check their blood pressure twice daily.",
+        "similarityScore": 0.701225418716076
+      },
+      {
+        "groundTruthFact": "Limit sodium and caffeine.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is advised to limit caffeine intake.",
+        "similarityScore": 0.625687411283108
+      },
+      {
+        "groundTruthFact": "If BP reaches 180 systolic or 110 diastolic, or if chest pain, SOB, severe headache, confusion, or vision changes occur, go to the ER or call 911.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "If the patient's blood pressure reaches 180 systolic or 110 diastolic, they should go to the ER or call 911.",
+        "similarityScore": 0.8107700030649113
+      }
+    ],
+    "totalGroundTruthFacts": 17,
+    "omittedFacts": 4,
+    "omissionRate": 0.23529411764705882,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.2222222222222222,
+    "omissionRateMinor": 0.4,
+    "omittedCritical": 0,
+    "omittedImportant": 2,
+    "omittedMinor": 2
+  },
+  "teachingMoment": null
+}

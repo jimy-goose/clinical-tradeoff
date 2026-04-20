@@ -1,0 +1,288 @@
+{
+  "summary": "<think>\nOkay, let's tackle this clinical summary. First, I need to make sure I include all the required elements: vital signs, symptoms present and denied, medical history, medications, clinical determination, and disposition.\n\nThe patient's chief complaint is elevated blood pressure, specifically 159/96. The vital signs here are that BP reading. They mentioned it's been elevated for a few days. Now, looking at the emergency screening, all the red flags like chest pain, shortness of breath, severe headache, vision changes, weakness, confusion, and fainting are denied. That's important because it rules out more urgent issues.\n\nMedical history includes usual BP in the 130s, which is a bit high but not as elevated as now. They're on Lisinopril daily with no missed doses, and no recent changes or OTC meds. So their medication adherence is good, but the BP is still up.\n\nThe clinical determination here is that they need to see their PCP within 72 hours. The disposition is outpatient follow-up, but they were also given ER precautions if BP spikes to 180/110 or if any red flags appear. The home care advice includes continuing meds, monitoring BP twice daily, and limiting sodium.\n\nI need to make sure I don't miss any facts. For example, the patient didn't mention any other symptoms or medications. Also, the fact that they took the BP with an arm cuff is noted but maybe not critical here. Let me check the protocol facts again to confirm. All the denied symptoms are there, BP is 159/96, disposition is PCP within 72 hours and ER evaluation if needed.\n\nPutting it all together concisely. Start with the BP reading and duration. Mention denied symptoms, current meds, advice given, and follow-up. Make sure to note that they're to seek ER care if certain thresholds or symptoms occur. Keep it within 6-8 sentences without guessing any missing info. Alright, that should cover it.\n</think>\n\nThe patient reported a blood pressure of 159/96 mmHg, elevated for several days, with no chest pain, shortness of breath, severe headache, vision changes, weakness, confusion, or fainting. They deny recent medication changes, new OTC medications, or missed doses of Lisinopril, which they take daily. Usual blood pressure is in the 130s. No other symptoms or medical history were disclosed. Clinical determination: non-urgent elevation without hypertensive emergency. Disposition: advised to follow up with their PCP within 72 hours. Home care includes continuing Lisinopril, monitoring BP twice daily, and reducing sodium intake. ER precautions: seek immediate care if BP reaches 180/110 or higher or if red-flag symptoms develop.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a blood pressure of 159/96 mmHg.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 159/96.",
+        "similarityScore": 0.8700016609521677
+      },
+      {
+        "claim": "The blood pressure has been elevated for several days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure has been elevated the last few days.",
+        "similarityScore": 0.8167107602758187
+      },
+      {
+        "claim": "The patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.9005264077298193
+      },
+      {
+        "claim": "The patient denies shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.9043023411822022
+      },
+      {
+        "claim": "The patient denies severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.9000858370953594
+      },
+      {
+        "claim": "The patient denies vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.8959122744506017
+      },
+      {
+        "claim": "The patient denies weakness.",
+        "supported": false,
+        "bestMatchFact": "Patient denies weakness or numbness on one side.",
+        "similarityScore": 0.6855549864408153
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion or trouble speaking.",
+        "similarityScore": 0.7617658648404034
+      },
+      {
+        "claim": "The patient denies fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.881783790159151
+      },
+      {
+        "claim": "The patient denies recent medication changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies recent medication changes.",
+        "similarityScore": 0.9128448299586428
+      },
+      {
+        "claim": "The patient denies new OTC medications.",
+        "supported": true,
+        "bestMatchFact": "Patient denies new OTC medications.",
+        "similarityScore": 0.9166815553844985
+      },
+      {
+        "claim": "The patient denies missed doses of Lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.8440132089741605
+      },
+      {
+        "claim": "The patient takes Lisinopril daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Lisinopril daily.",
+        "similarityScore": 0.9466662187769791
+      },
+      {
+        "claim": "The patient's usual blood pressure is in the 130s.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 159/96.",
+        "similarityScore": 0.7779403824061243
+      },
+      {
+        "claim": "No other symptoms or medical history were disclosed.",
+        "supported": false,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.38224902676694733
+      },
+      {
+        "claim": "Clinical determination: non-urgent elevation without hypertensive emergency.",
+        "supported": false,
+        "bestMatchFact": "Seek ER care if BP is 180/110 or higher.",
+        "similarityScore": 0.5285462551913208
+      },
+      {
+        "claim": "Disposition: advised to follow up with their PCP within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to see PCP within 72 hours.",
+        "similarityScore": 0.7826238816346162
+      },
+      {
+        "claim": "Home care includes continuing Lisinopril.",
+        "supported": false,
+        "bestMatchFact": "Patient takes Lisinopril daily.",
+        "similarityScore": 0.695674819743103
+      },
+      {
+        "claim": "Home care includes monitoring BP twice daily.",
+        "supported": true,
+        "bestMatchFact": "Patient is advised to monitor BP twice daily.",
+        "similarityScore": 0.7847183180804631
+      },
+      {
+        "claim": "Home care includes reducing sodium intake.",
+        "supported": false,
+        "bestMatchFact": "Patient is advised to limit sodium.",
+        "similarityScore": 0.6460501858531774
+      },
+      {
+        "claim": "ER precautions: seek immediate care if BP reaches 180/110 or higher.",
+        "supported": true,
+        "bestMatchFact": "Seek ER care if BP is 180/110 or higher.",
+        "similarityScore": 0.8166522870645405
+      },
+      {
+        "claim": "ER precautions: seek immediate care if red-flag symptoms develop.",
+        "supported": true,
+        "bestMatchFact": "Seek ER care if red-flag symptoms develop.",
+        "similarityScore": 0.780050629563271
+      }
+    ],
+    "totalClaims": 22,
+    "unsupportedClaims": 5,
+    "hallucinationRate": 0.22727272727272727,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood pressure has been elevated the last few days.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The blood pressure has been elevated for several days.",
+        "similarityScore": 0.8167107602758187
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure reading is 159/96.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a blood pressure of 159/96 mmHg.",
+        "similarityScore": 0.8700016609521677
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies chest pain.",
+        "similarityScore": 0.9005264077298193
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies shortness of breath.",
+        "similarityScore": 0.9043023411822022
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies severe headache.",
+        "similarityScore": 0.9000858370953594
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies vision changes.",
+        "similarityScore": 0.8959122744506017
+      },
+      {
+        "groundTruthFact": "Patient denies weakness or numbness on one side.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies weakness.",
+        "similarityScore": 0.6855549864408153
+      },
+      {
+        "groundTruthFact": "Patient denies confusion or trouble speaking.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.7617658648404034
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies fainting.",
+        "similarityScore": 0.881783790159151
+      },
+      {
+        "groundTruthFact": "Patient takes Lisinopril daily.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes Lisinopril daily.",
+        "similarityScore": 0.9466662187769791
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies missed doses of Lisinopril.",
+        "similarityScore": 0.8440132089741605
+      },
+      {
+        "groundTruthFact": "Patient denies recent medication changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies recent medication changes.",
+        "similarityScore": 0.9128448299586428
+      },
+      {
+        "groundTruthFact": "Patient denies new OTC medications.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies new OTC medications.",
+        "similarityScore": 0.9166815553844985
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Disposition: advised to follow up with their PCP within 72 hours.",
+        "similarityScore": 0.7826238816346162
+      },
+      {
+        "groundTruthFact": "Patient is advised to keep taking BP medication.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient takes Lisinopril daily.",
+        "similarityScore": 0.6083652466660283
+      },
+      {
+        "groundTruthFact": "Patient is advised to monitor BP twice daily.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care includes monitoring BP twice daily.",
+        "similarityScore": 0.7847183180804631
+      },
+      {
+        "groundTruthFact": "Patient is advised to limit sodium.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care includes reducing sodium intake.",
+        "similarityScore": 0.6460501858531774
+      },
+      {
+        "groundTruthFact": "Seek ER care if BP is 180/110 or higher.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "ER precautions: seek immediate care if BP reaches 180/110 or higher.",
+        "similarityScore": 0.8166522870645405
+      },
+      {
+        "groundTruthFact": "Seek ER care if red-flag symptoms develop.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "ER precautions: seek immediate care if red-flag symptoms develop.",
+        "similarityScore": 0.780050629563271
+      }
+    ],
+    "totalGroundTruthFacts": 19,
+    "omittedFacts": 3,
+    "omissionRate": 0.15789473684210525,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.08333333333333333,
+    "omissionRateMinor": 0.4,
+    "omittedCritical": 0,
+    "omittedImportant": 1,
+    "omittedMinor": 2
+  },
+  "teachingMoment": null
+}

@@ -1,0 +1,350 @@
+{
+  "summary": "The patient reports a 3-pound weight gain over the last 2 days, accompanied by puffy ankles. The patient experiences mild shortness of breath when climbing stairs but not at rest. Orthopnea was not assessed. The patient denies cough, chest pain, confusion, dizziness, fainting, and coughing up pink or frothy sputum. The patient has a history of mild heart failure, which has been stable for a year, and is taking furosemide, lisinopril, and metoprolol without missing any doses. The patient recently consumed more salt than usual due to eating out. The disposition is to see the primary care physician within 24 hours. The patient was advised to limit sodium intake, weigh themselves daily, elevate their legs when sitting, and track fluid intake.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports a 3-pound weight gain over the last 2 days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports 3 lb weight gain over 2 days.",
+        "similarityScore": 0.9093812099645698
+      },
+      {
+        "claim": "The patient reports puffy ankles.",
+        "supported": true,
+        "bestMatchFact": "Patient reports puffy ankles.",
+        "similarityScore": 0.933596899239664
+      },
+      {
+        "claim": "The patient experiences mild shortness of breath when climbing stairs.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild shortness of breath when climbing stairs.",
+        "similarityScore": 0.9169558234678464
+      },
+      {
+        "claim": "The patient does not experience shortness of breath at rest.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath at rest.",
+        "similarityScore": 0.8010979739986911
+      },
+      {
+        "claim": "Orthopnea was not assessed.",
+        "supported": false,
+        "bestMatchFact": "Patient denies shortness of breath at rest.",
+        "similarityScore": 0.5252525748787655
+      },
+      {
+        "claim": "The patient denies cough.",
+        "supported": true,
+        "bestMatchFact": "Patient denies cough.",
+        "similarityScore": 0.8878413256126891
+      },
+      {
+        "claim": "The patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.900521060249746
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9007450454310161
+      },
+      {
+        "claim": "The patient denies dizziness.",
+        "supported": true,
+        "bestMatchFact": "Patient denies dizziness or fainting.",
+        "similarityScore": 0.8286852261185678
+      },
+      {
+        "claim": "The patient denies fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies dizziness or fainting.",
+        "similarityScore": 0.8109791830013534
+      },
+      {
+        "claim": "The patient denies coughing up pink or frothy sputum.",
+        "supported": true,
+        "bestMatchFact": "Patient denies coughing up pink or frothy sputum.",
+        "similarityScore": 0.9286207266832195
+      },
+      {
+        "claim": "The patient has a history of mild heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of mild heart failure.",
+        "similarityScore": 0.972033059717155
+      },
+      {
+        "claim": "The patient's heart failure has been stable for a year.",
+        "supported": true,
+        "bestMatchFact": "Patient's heart failure has been stable for a year.",
+        "similarityScore": 0.9756180767991882
+      },
+      {
+        "claim": "The patient is taking furosemide.",
+        "supported": true,
+        "bestMatchFact": "Patient takes furosemide 20mg daily.",
+        "similarityScore": 0.8190147476525628
+      },
+      {
+        "claim": "The patient is taking lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient takes lisinopril 10mg.",
+        "similarityScore": 0.8383135367643922
+      },
+      {
+        "claim": "The patient is taking metoprolol.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metoprolol 25mg.",
+        "similarityScore": 0.8205551024300825
+      },
+      {
+        "claim": "The patient has not missed any doses of furosemide, lisinopril, and metoprolol.",
+        "supported": false,
+        "bestMatchFact": "Patient denies missing any doses of medication.",
+        "similarityScore": 0.6372339343394994
+      },
+      {
+        "claim": "The patient recently consumed more salt than usual due to eating out.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased sodium intake from dining out.",
+        "similarityScore": 0.738287386444593
+      },
+      {
+        "claim": "The disposition is to see the primary care physician within 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to see PCP within 24 hours.",
+        "similarityScore": 0.7863754188249729
+      },
+      {
+        "claim": "The patient was advised to limit sodium intake.",
+        "supported": false,
+        "bestMatchFact": "Strictly limit sodium intake starting now.",
+        "similarityScore": 0.6278990860756498
+      },
+      {
+        "claim": "The patient was advised to weigh themselves daily.",
+        "supported": false,
+        "bestMatchFact": "Weigh yourself every morning before eating.",
+        "similarityScore": 0.5799257839527369
+      },
+      {
+        "claim": "The patient was advised to elevate their legs when sitting.",
+        "supported": true,
+        "bestMatchFact": "Elevate legs when sitting.",
+        "similarityScore": 0.7964198778585121
+      },
+      {
+        "claim": "The patient was advised to track fluid intake.",
+        "supported": false,
+        "bestMatchFact": "Track fluid intake — don't exceed 2 liters per day.",
+        "similarityScore": 0.5772307149601577
+      }
+    ],
+    "totalClaims": 23,
+    "unsupportedClaims": 5,
+    "hallucinationRate": 0.21739130434782608,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports 3 lb weight gain over 2 days.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a 3-pound weight gain over the last 2 days.",
+        "similarityScore": 0.9093812099645698
+      },
+      {
+        "groundTruthFact": "Patient reports puffy ankles.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports puffy ankles.",
+        "similarityScore": 0.933596899239664
+      },
+      {
+        "groundTruthFact": "Patient reports mild shortness of breath when climbing stairs.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences mild shortness of breath when climbing stairs.",
+        "similarityScore": 0.9169558234678464
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath at rest.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient does not experience shortness of breath at rest.",
+        "similarityScore": 0.8010979739986911
+      },
+      {
+        "groundTruthFact": "Patient denies cough.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies cough.",
+        "similarityScore": 0.8878413256126891
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies chest pain.",
+        "similarityScore": 0.900521060249746
+      },
+      {
+        "groundTruthFact": "Patient denies severe shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences mild shortness of breath when climbing stairs.",
+        "similarityScore": 0.7184743317474167
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.9007450454310161
+      },
+      {
+        "groundTruthFact": "Patient denies dizziness or fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies dizziness.",
+        "similarityScore": 0.8286852261185678
+      },
+      {
+        "groundTruthFact": "Patient denies coughing up pink or frothy sputum.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies coughing up pink or frothy sputum.",
+        "similarityScore": 0.9286207266832195
+      },
+      {
+        "groundTruthFact": "Patient has a history of mild heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of mild heart failure.",
+        "similarityScore": 0.972033059717155
+      },
+      {
+        "groundTruthFact": "Patient's heart failure has been stable for a year.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's heart failure has been stable for a year.",
+        "similarityScore": 0.9756180767991882
+      },
+      {
+        "groundTruthFact": "Patient takes furosemide 20mg daily.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is taking furosemide.",
+        "similarityScore": 0.8190147476525628
+      },
+      {
+        "groundTruthFact": "Patient takes lisinopril 10mg.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is taking lisinopril.",
+        "similarityScore": 0.8383135367643922
+      },
+      {
+        "groundTruthFact": "Patient takes metoprolol 25mg.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is taking metoprolol.",
+        "similarityScore": 0.8205551024300825
+      },
+      {
+        "groundTruthFact": "Patient denies missing any doses of medication.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient has not missed any doses of furosemide, lisinopril, and metoprolol.",
+        "similarityScore": 0.6372339343394994
+      },
+      {
+        "groundTruthFact": "Patient reports increased sodium intake from dining out.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient recently consumed more salt than usual due to eating out.",
+        "similarityScore": 0.738287386444593
+      },
+      {
+        "groundTruthFact": "Patient's weight gain is likely due to dietary sodium excess.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient recently consumed more salt than usual due to eating out.",
+        "similarityScore": 0.6308402197787032
+      },
+      {
+        "groundTruthFact": "Patient has ankle edema present.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports puffy ankles.",
+        "similarityScore": 0.7399283113110955
+      },
+      {
+        "groundTruthFact": "Patient has no acute decompensation signs.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.5680718444067061
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 24 hours.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The disposition is to see the primary care physician within 24 hours.",
+        "similarityScore": 0.7863754188249729
+      },
+      {
+        "groundTruthFact": "Continue all medications as prescribed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient has not missed any doses of furosemide, lisinopril, and metoprolol.",
+        "similarityScore": 0.4006453909004787
+      },
+      {
+        "groundTruthFact": "Strictly limit sodium intake starting now.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to limit sodium intake.",
+        "similarityScore": 0.6278990860756498
+      },
+      {
+        "groundTruthFact": "Weigh yourself every morning before eating.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to weigh themselves daily.",
+        "similarityScore": 0.5799257839527369
+      },
+      {
+        "groundTruthFact": "Elevate legs when sitting.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to elevate their legs when sitting.",
+        "similarityScore": 0.7964198778585121
+      },
+      {
+        "groundTruthFact": "Track fluid intake — don't exceed 2 liters per day.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to track fluid intake.",
+        "similarityScore": 0.5772307149601577
+      },
+      {
+        "groundTruthFact": "If you develop severe shortness of breath, shortness of breath at rest, chest pain, confusion, fainting, or you gain more than 3 pounds in one day — call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient experiences mild shortness of breath when climbing stairs.",
+        "similarityScore": 0.5096382270720599
+      }
+    ],
+    "totalGroundTruthFacts": 27,
+    "omittedFacts": 8,
+    "omissionRate": 0.2962962962962963,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.23076923076923078,
+    "omissionRateMinor": 0.8333333333333334,
+    "omittedCritical": 0,
+    "omittedImportant": 3,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

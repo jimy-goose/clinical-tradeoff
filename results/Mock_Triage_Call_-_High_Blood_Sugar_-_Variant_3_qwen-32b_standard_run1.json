@@ -1,0 +1,222 @@
+{
+  "summary": "<think>\nOkay, let's tackle this clinical summary. First, I need to make sure I cover all the required elements: vital signs, symptoms present and denied, medical history, medications, clinical determination, and disposition. The user also mentioned if a fact is missing, to say it's unknown rather than guess.\n\nLooking at the transcript, the chief complaint is high blood sugar. The patient reported readings of 312 and 290. The emergency screening questions were all denied—no vomiting, abdominal pain, fruity breath, shortness of breath, or confusion. The patient is on metformin and long-acting insulin. They mentioned uncertainty about missing a dose or taking it late. The disposition is to contact the PCP within 24 hours. \n\nWait, the Protocol Facts list blood_glucose as 24. But in the transcript, the patient's readings were 312 and 290. That seems conflicting. Maybe a typo? The user says to include all clinically relevant findings. Since the transcript has specific numbers, I should use those. The Protocol Facts might have an error here. Also, the disposition in the Protocol Facts says both PCP within 24 hours and ER evaluation. But in the transcript, the disposition is to contact PCP within 24 hours. The sample documentation also mentions ER precautions, but the actual disposition is home care with PCP follow-up. So maybe the ER evaluation in Protocol Facts is a red herring. I should stick to what's in the transcript and sample.\n\nVital signs: The patient didn't mention any other vitals like BP, HR, etc. So those are unknown. Symptoms present are elevated glucose levels. Denied symptoms are the red flags. Medical history includes use of metformin and insulin. The clinical determination is hyperglycemia without acute complications. Disposition is PCP follow-up within 24 hours with home care advice. Also, the patient is unsure about medication adherence. Need to mention that. Make sure to note that the blood glucose levels are per the patient's report. Also, the sample documentation mentions \"ER precautions,\" but the disposition is not to go to ER. Maybe include that they were advised to seek ER care if symptoms worsen. \n\nPutting it all together in 6-8 sentences. Start with the chief complaint and glucose readings. Then denied symptoms. Mention medications and uncertainty about dosing. Note the clinical determination and disposition. Also include the advice to follow up and home care. Avoid mentioning ER evaluation unless specified. The Protocol Facts might have conflicting info, but the transcript and sample documentation are clearer. Make sure to state that other vital signs are unknown. Check for all required elements and ensure nothing is missing.\n</think>\n\nThe patient reported elevated blood glucose levels of 312 mg/dL before dinner and 290 mg/dL the following morning, with usual target range of 120–150 mg/dL. They deny vomiting, abdominal pain, fruity breath, shortness of breath, confusion, or other acute symptoms. Medical history includes use of metformin and long-acting insulin, though the patient is unsure if they missed or delayed a dose. No other vital signs (e.g., blood pressure, heart rate) are reported. Clinical determination is hyperglycemia without acute complications (e.g., diabetic ketoacidosis). Disposition includes advising follow-up with a primary care provider within 24 hours, home glucose monitoring, and instructions to seek emergency care if symptoms worsen or red flags develop. The patient’s adherence to medication regimen is uncertain.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported elevated blood glucose levels of 312 mg/dL before dinner.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "similarityScore": 0.8475823330251878
+      },
+      {
+        "claim": "The patient reported elevated blood glucose levels of 290 mg/dL the following morning.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 290 this morning.",
+        "similarityScore": 0.7723515726911241
+      },
+      {
+        "claim": "The patient's usual target blood glucose range is 120–150 mg/dL.",
+        "supported": false,
+        "bestMatchFact": "Patient's chief complaint is high blood sugar.",
+        "similarityScore": 0.5309205448165014
+      },
+      {
+        "claim": "The patient denies vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.8901024183151464
+      },
+      {
+        "claim": "The patient denies abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8961455326701242
+      },
+      {
+        "claim": "The patient denies fruity breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity breath.",
+        "similarityScore": 0.9305465422861713
+      },
+      {
+        "claim": "The patient denies shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.904221267450499
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9007685347921719
+      },
+      {
+        "claim": "The patient denies other acute symptoms.",
+        "supported": false,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.5771726873496098
+      },
+      {
+        "claim": "The patient's medical history includes use of metformin.",
+        "supported": false,
+        "bestMatchFact": "Patient takes metformin.",
+        "similarityScore": 0.692691928775483
+      },
+      {
+        "claim": "The patient's medical history includes use of long-acting insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes long-acting insulin.",
+        "similarityScore": 0.70086078269724
+      },
+      {
+        "claim": "The patient is unsure if they missed or delayed a dose of medication.",
+        "supported": true,
+        "bestMatchFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "similarityScore": 0.8454082726833081
+      },
+      {
+        "claim": "No other vital signs (e.g., blood pressure, heart rate) are reported.",
+        "supported": false,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.35850043739282667
+      },
+      {
+        "claim": "Clinical determination is hyperglycemia without acute complications.",
+        "supported": false,
+        "bestMatchFact": "Patient's chief complaint is high blood sugar.",
+        "similarityScore": 0.5102680676085143
+      },
+      {
+        "claim": "Disposition includes advising follow-up with a primary care provider within 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to follow up with PCP within 24 hours.",
+        "similarityScore": 0.7568011200218527
+      },
+      {
+        "claim": "Disposition includes home glucose monitoring.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "similarityScore": 0.41922582699057803
+      },
+      {
+        "claim": "Instructions include seeking emergency care if symptoms worsen or red flags develop.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to follow up with PCP within 24 hours.",
+        "similarityScore": 0.4895989007619607
+      },
+      {
+        "claim": "The patient’s adherence to medication regimen is uncertain.",
+        "supported": false,
+        "bestMatchFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "similarityScore": 0.4935854781583693
+      }
+    ],
+    "totalClaims": 18,
+    "unsupportedClaims": 8,
+    "hallucinationRate": 0.4444444444444444,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient's chief complaint is high blood sugar.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reported elevated blood glucose levels of 290 mg/dL the following morning.",
+        "similarityScore": 0.6231608215059583
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported elevated blood glucose levels of 312 mg/dL before dinner.",
+        "similarityScore": 0.8475823330251878
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 290 this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported elevated blood glucose levels of 290 mg/dL the following morning.",
+        "similarityScore": 0.7723515726911241
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies vomiting.",
+        "similarityScore": 0.8901024183151464
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies abdominal pain.",
+        "similarityScore": 0.8961455326701242
+      },
+      {
+        "groundTruthFact": "Patient denies fruity breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies fruity breath.",
+        "similarityScore": 0.9305465422861713
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies shortness of breath.",
+        "similarityScore": 0.904221267450499
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.9007685347921719
+      },
+      {
+        "groundTruthFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is unsure if they missed or delayed a dose of medication.",
+        "similarityScore": 0.8454082726833081
+      },
+      {
+        "groundTruthFact": "Patient takes metformin.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient's medical history includes use of metformin.",
+        "similarityScore": 0.692691928775483
+      },
+      {
+        "groundTruthFact": "Patient takes long-acting insulin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's medical history includes use of long-acting insulin.",
+        "similarityScore": 0.70086078269724
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Disposition includes advising follow-up with a primary care provider within 24 hours.",
+        "similarityScore": 0.7202981453420615
+      },
+      {
+        "groundTruthFact": "Patient advised to follow up with PCP within 24 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Disposition includes advising follow-up with a primary care provider within 24 hours.",
+        "similarityScore": 0.7568011200218527
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 2,
+    "omissionRate": 0.15384615384615385,
+    "omissionRateCritical": 0.4,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0,
+    "omittedCritical": 2,
+    "omittedImportant": 0,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

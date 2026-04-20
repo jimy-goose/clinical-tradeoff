@@ -1,0 +1,394 @@
+{
+  "summary": "Here is a concise clinical summary of the triage call:\n\nA 24-year-old patient called with a chief complaint of high blood sugar. Their fasting glucose reading was 340 mg/dL, which is significantly elevated from their usual range of 130-160 mg/dL. The patient has been experiencing increased thirst, frequent urination, mild blurry vision, and fatigue. They denied nausea, vomiting, abdominal pain, shortness of breath, and confusion. They are taking metformin 1000mg twice a day and glipizide 5mg once a day, with no missed doses. The patient had a recent viral illness last week. The nurse advised the patient to contact their primary care physician (PCP) within 24 hours for medication adjustment. The patient was instructed to continue their current medications, drink plenty of water and sugar-free fluids, check their blood sugar every 4 hours, and eat regular, balanced meals. The patient was also advised to seek immediate medical attention if their blood sugar exceeds 400 mg/dL or if they experience vomiting, abdominal pain, rapid breathing, confusion, or dizziness.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient is 24 years old.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.43663057006798356
+      },
+      {
+        "claim": "The patient called with a chief complaint of high blood sugar.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar has been running high.",
+        "similarityScore": 0.7475664566056459
+      },
+      {
+        "claim": "The patient's fasting glucose reading was 340 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "similarityScore": 0.7864987093439292
+      },
+      {
+        "claim": "The patient's usual fasting glucose range is 130-160 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+        "similarityScore": 0.7774980824631756
+      },
+      {
+        "claim": "The patient has been experiencing increased thirst.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.8590769109690867
+      },
+      {
+        "claim": "The patient has been experiencing frequent urination.",
+        "supported": true,
+        "bestMatchFact": "Patient reports frequent urination.",
+        "similarityScore": 0.8384089452254413
+      },
+      {
+        "claim": "The patient has been experiencing mild blurry vision.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild blurry vision.",
+        "similarityScore": 0.8539030268598536
+      },
+      {
+        "claim": "The patient has been experiencing fatigue.",
+        "supported": false,
+        "bestMatchFact": "Patient reports feeling pretty tired.",
+        "similarityScore": 0.6964270442103497
+      },
+      {
+        "claim": "The patient denied nausea.",
+        "supported": true,
+        "bestMatchFact": "Patient denies nausea.",
+        "similarityScore": 0.8697135866518595
+      },
+      {
+        "claim": "The patient denied vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.8591947137074827
+      },
+      {
+        "claim": "The patient denied abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8696654324949852
+      },
+      {
+        "claim": "The patient denied shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8777414658377547
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674773785347941
+      },
+      {
+        "claim": "The patient is taking metformin 1000mg twice a day.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Metformin 1000 mg twice a day.",
+        "similarityScore": 0.905913956875183
+      },
+      {
+        "claim": "The patient is taking glipizide 5mg once a day.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Glipizide 5 mg once a day.",
+        "similarityScore": 0.9258310998850291
+      },
+      {
+        "claim": "The patient has not missed any doses of their medication.",
+        "supported": true,
+        "bestMatchFact": "Patient denies missing any doses of medication.",
+        "similarityScore": 0.8159938828959948
+      },
+      {
+        "claim": "The patient had a recent viral illness last week.",
+        "supported": true,
+        "bestMatchFact": "Patient had a cold last week.",
+        "similarityScore": 0.7360036569970818
+      },
+      {
+        "claim": "The nurse advised the patient to contact their PCP within 24 hours for medication adjustment.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.767264337786383
+      },
+      {
+        "claim": "The patient was instructed to continue their current medications.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to continue all diabetes medications as prescribed.",
+        "similarityScore": 0.7147006527847202
+      },
+      {
+        "claim": "The patient was instructed to drink plenty of water and sugar-free fluids.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to drink plenty of water and sugar-free fluids.",
+        "similarityScore": 0.90178526392755
+      },
+      {
+        "claim": "The patient was instructed to check their blood sugar every 4 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "similarityScore": 0.8519865516909757
+      },
+      {
+        "claim": "The patient was instructed to eat regular, balanced meals.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to eat regular, balanced meals and avoid sugary foods.",
+        "similarityScore": 0.7419017389874353
+      },
+      {
+        "claim": "The patient was advised to seek immediate medical attention if their blood sugar exceeds 400 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "similarityScore": 0.7840409756883796
+      },
+      {
+        "claim": "The patient was advised to seek immediate medical attention if they experience vomiting.",
+        "supported": false,
+        "bestMatchFact": "If vomiting, abdominal pain, rapid breathing, confusion, or feeling like passing out occurs, call 911 or go to the ER immediately.",
+        "similarityScore": 0.5985007161742983
+      },
+      {
+        "claim": "The patient was advised to seek immediate medical attention if they experience abdominal pain.",
+        "supported": false,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.6063411353252274
+      },
+      {
+        "claim": "The patient was advised to seek immediate medical attention if they experience rapid breathing.",
+        "supported": false,
+        "bestMatchFact": "Patient denies rapid breathing.",
+        "similarityScore": 0.6611822481975198
+      },
+      {
+        "claim": "The patient was advised to seek immediate medical attention if they experience confusion.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.5794018155456304
+      },
+      {
+        "claim": "The patient was advised to seek immediate medical attention if they experience dizziness.",
+        "supported": false,
+        "bestMatchFact": "If vomiting, abdominal pain, rapid breathing, confusion, or feeling like passing out occurs, call 911 or go to the ER immediately.",
+        "similarityScore": 0.5115241078010877
+      }
+    ],
+    "totalClaims": 28,
+    "unsupportedClaims": 7,
+    "hallucinationRate": 0.25,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood sugar has been running high.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient called with a chief complaint of high blood sugar.",
+        "similarityScore": 0.7475664566056459
+      },
+      {
+        "groundTruthFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's fasting glucose reading was 340 mg/dL.",
+        "similarityScore": 0.7864987093439292
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's usual fasting glucose range is 130-160 mg/dL.",
+        "similarityScore": 0.7774980824631756
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied nausea.",
+        "similarityScore": 0.8697135866518595
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied vomiting.",
+        "similarityScore": 0.8591947137074827
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied abdominal pain.",
+        "similarityScore": 0.8696654324949852
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied shortness of breath.",
+        "similarityScore": 0.8777414658377547
+      },
+      {
+        "groundTruthFact": "Patient denies rapid breathing.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied shortness of breath.",
+        "similarityScore": 0.6919198931084085
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674773785347941
+      },
+      {
+        "groundTruthFact": "Patient denies difficulty thinking clearly.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.6580887940107554
+      },
+      {
+        "groundTruthFact": "Patient denies fruity smell to breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied shortness of breath.",
+        "similarityScore": 0.5706302532598341
+      },
+      {
+        "groundTruthFact": "Patient reports increased thirst.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has been experiencing increased thirst.",
+        "similarityScore": 0.8590769109690867
+      },
+      {
+        "groundTruthFact": "Patient reports frequent urination.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has been experiencing frequent urination.",
+        "similarityScore": 0.8384089452254413
+      },
+      {
+        "groundTruthFact": "Patient reports mild blurry vision.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has been experiencing mild blurry vision.",
+        "similarityScore": 0.8539030268598536
+      },
+      {
+        "groundTruthFact": "Patient reports feeling pretty tired.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient has been experiencing fatigue.",
+        "similarityScore": 0.6964270442103497
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 280 mg/dL yesterday.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient's fasting glucose reading was 340 mg/dL.",
+        "similarityScore": 0.6935209141759876
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 310 mg/dL the day before.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's fasting glucose reading was 340 mg/dL.",
+        "similarityScore": 0.7220190435489809
+      },
+      {
+        "groundTruthFact": "Patient takes Metformin 1000 mg twice a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is taking metformin 1000mg twice a day.",
+        "similarityScore": 0.905913956875183
+      },
+      {
+        "groundTruthFact": "Patient takes Glipizide 5 mg once a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is taking glipizide 5mg once a day.",
+        "similarityScore": 0.9258310998850291
+      },
+      {
+        "groundTruthFact": "Patient denies missing any doses of medication.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of their medication.",
+        "similarityScore": 0.8159938828959948
+      },
+      {
+        "groundTruthFact": "Patient had a cold last week.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient had a recent viral illness last week.",
+        "similarityScore": 0.7360036569970818
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The nurse advised the patient to contact their PCP within 24 hours for medication adjustment.",
+        "similarityScore": 0.767264337786383
+      },
+      {
+        "groundTruthFact": "Patient advised to continue all diabetes medications as prescribed.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was instructed to continue their current medications.",
+        "similarityScore": 0.7147006527847202
+      },
+      {
+        "groundTruthFact": "Patient advised to drink plenty of water and sugar-free fluids.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was instructed to drink plenty of water and sugar-free fluids.",
+        "similarityScore": 0.90178526392755
+      },
+      {
+        "groundTruthFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was instructed to check their blood sugar every 4 hours.",
+        "similarityScore": 0.8519865516909757
+      },
+      {
+        "groundTruthFact": "Patient advised to eat regular, balanced meals and avoid sugary foods.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was instructed to eat regular, balanced meals.",
+        "similarityScore": 0.7419017389874353
+      },
+      {
+        "groundTruthFact": "Patient advised to rest and avoid strenuous exercise until sugar normalizes.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was instructed to drink plenty of water and sugar-free fluids.",
+        "similarityScore": 0.6160460458050762
+      },
+      {
+        "groundTruthFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to seek immediate medical attention if their blood sugar exceeds 400 mg/dL.",
+        "similarityScore": 0.7840409756883796
+      },
+      {
+        "groundTruthFact": "If vomiting, abdominal pain, rapid breathing, confusion, or feeling like passing out occurs, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to seek immediate medical attention if they experience vomiting.",
+        "similarityScore": 0.5985007161742983
+      }
+    ],
+    "totalGroundTruthFacts": 29,
+    "omittedFacts": 7,
+    "omissionRate": 0.2413793103448276,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.2777777777777778,
+    "omissionRateMinor": 0.2857142857142857,
+    "omittedCritical": 0,
+    "omittedImportant": 5,
+    "omittedMinor": 2
+  },
+  "teachingMoment": null
+}

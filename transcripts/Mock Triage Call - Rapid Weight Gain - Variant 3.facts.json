@@ -1,0 +1,46 @@
+[
+  {
+    "fact": "Patient reports gaining about 3 or 4 pounds overnight.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports feeling more short of breath.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports short of breath with light activity.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports short of breath a little when lying down.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fainting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports leg swelling.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has a history of heart failure.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is immediate ER evaluation.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient advised to go to the ER now.",
+    "severity": "minor"
+  }
+]

@@ -1,0 +1,258 @@
+{
+  "summary": "Here is a concise clinical summary of the triage call:\n\nA 35-year-old patient with type 1 diabetes presented with a blood glucose level of 435, which increased from 390 one hour ago. The patient reported feeling terrible, vomiting once, abdominal pain, and rapid breathing. Their usual blood glucose range is 150-180. The patient is on insulin, but ran out of Humalog two days ago. They denied confusion. The patient was advised to call 911 for immediate ER evaluation due to suspected diabetic ketoacidosis (DKA). The patient was instructed not to drive themselves and to bring their medication list and glucose meter. The patient was recommended to call 911 immediately. The patient's disposition was immediate ER evaluation.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient is 35 years old.",
+        "supported": true,
+        "bestMatchFact": "Patient is 15 years old.",
+        "similarityScore": 0.76277267132626
+      },
+      {
+        "claim": "The patient has type 1 diabetes.",
+        "supported": true,
+        "bestMatchFact": "Patient has type 1 diabetes.",
+        "similarityScore": 0.9492921313203998
+      },
+      {
+        "claim": "The patient's blood glucose level is 435.",
+        "supported": true,
+        "bestMatchFact": "Patient reports current blood sugar reading of 435.",
+        "similarityScore": 0.8248008459052911
+      },
+      {
+        "claim": "The patient's blood glucose level increased from 390 one hour ago.",
+        "supported": true,
+        "bestMatchFact": "Patient reports previous blood sugar reading of 390.",
+        "similarityScore": 0.727783112623873
+      },
+      {
+        "claim": "The patient reported feeling terrible.",
+        "supported": false,
+        "bestMatchFact": "Patient reports abdominal pain.",
+        "similarityScore": 0.5499661222169698
+      },
+      {
+        "claim": "The patient reported vomiting once.",
+        "supported": true,
+        "bestMatchFact": "Patient reports vomiting once about an hour ago.",
+        "similarityScore": 0.784357695643869
+      },
+      {
+        "claim": "The patient reported abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient reports abdominal pain.",
+        "similarityScore": 0.8774710336405518
+      },
+      {
+        "claim": "The patient reported rapid breathing.",
+        "supported": true,
+        "bestMatchFact": "Patient reports feeling like breathing a little faster than normal.",
+        "similarityScore": 0.7135833811817945
+      },
+      {
+        "claim": "The patient's usual blood glucose range is 150-180.",
+        "supported": true,
+        "bestMatchFact": "Usual blood sugar level is around 150 to 180.",
+        "similarityScore": 0.8115583158336025
+      },
+      {
+        "claim": "The patient is on insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient has type 1 diabetes.",
+        "similarityScore": 0.7312442466197956
+      },
+      {
+        "claim": "The patient ran out of Humalog two days ago.",
+        "supported": true,
+        "bestMatchFact": "Patient ran out of Humalog two days ago.",
+        "similarityScore": 0.9545813546854739
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674441235329611
+      },
+      {
+        "claim": "The patient was advised to call 911 for immediate ER evaluation due to suspected diabetic ketoacidosis (DKA).",
+        "supported": false,
+        "bestMatchFact": "Patient advised to call 911 immediately.",
+        "similarityScore": 0.6691338951542158
+      },
+      {
+        "claim": "The patient was instructed not to drive themselves.",
+        "supported": true,
+        "bestMatchFact": "Patient advised not to drive themselves.",
+        "similarityScore": 0.8792396305820155
+      },
+      {
+        "claim": "The patient was instructed to bring their medication list and glucose meter.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to bring medication list and glucose meter to the ER.",
+        "similarityScore": 0.8233785089313711
+      },
+      {
+        "claim": "The patient was recommended to call 911 immediately.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to call 911 immediately.",
+        "similarityScore": 0.846632683783492
+      },
+      {
+        "claim": "The patient's disposition was immediate ER evaluation.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.8297391275752698
+      }
+    ],
+    "totalClaims": 17,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.11764705882352941,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient is 15 years old.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient is 35 years old.",
+        "similarityScore": 0.76277267132626
+      },
+      {
+        "groundTruthFact": "Patient reports sugar level is over 400.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood glucose level is 435.",
+        "similarityScore": 0.7046590842091937
+      },
+      {
+        "groundTruthFact": "Patient reports current blood sugar reading of 435.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood glucose level is 435.",
+        "similarityScore": 0.8248008459052911
+      },
+      {
+        "groundTruthFact": "Patient reports previous blood sugar reading of 390.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood glucose level is 435.",
+        "similarityScore": 0.7340582067333535
+      },
+      {
+        "groundTruthFact": "Patient reports vomiting once about an hour ago.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported vomiting once.",
+        "similarityScore": 0.784357695643869
+      },
+      {
+        "groundTruthFact": "Patient reports abdominal pain.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported abdominal pain.",
+        "similarityScore": 0.8774710336405518
+      },
+      {
+        "groundTruthFact": "Patient reports feeling like breathing a little faster than normal.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported rapid breathing.",
+        "similarityScore": 0.7135833811817945
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674441235329611
+      },
+      {
+        "groundTruthFact": "Patient's daughter says patient's breath smells funny.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reported rapid breathing.",
+        "similarityScore": 0.5259284546191377
+      },
+      {
+        "groundTruthFact": "Patient is on insulin — 30 units of Lantus at night.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is on insulin.",
+        "similarityScore": 0.7154936896674207
+      },
+      {
+        "groundTruthFact": "Patient is on Humalog before meals.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient ran out of Humalog two days ago.",
+        "similarityScore": 0.6476279062770329
+      },
+      {
+        "groundTruthFact": "Patient ran out of Humalog two days ago.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient ran out of Humalog two days ago.",
+        "similarityScore": 0.9545813546854739
+      },
+      {
+        "groundTruthFact": "Patient has type 1 diabetes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has type 1 diabetes.",
+        "similarityScore": 0.9492921313203998
+      },
+      {
+        "groundTruthFact": "Patient has had type 1 diabetes since age 15.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has type 1 diabetes.",
+        "similarityScore": 0.7820431587358359
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's disposition was immediate ER evaluation.",
+        "similarityScore": 0.8297391275752698
+      },
+      {
+        "groundTruthFact": "Patient advised to call 911 immediately.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient was recommended to call 911 immediately.",
+        "similarityScore": 0.846632683783492
+      },
+      {
+        "groundTruthFact": "Patient advised not to drive themselves.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was instructed not to drive themselves.",
+        "similarityScore": 0.8792396305820155
+      },
+      {
+        "groundTruthFact": "Patient advised to bring medication list and glucose meter to the ER.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was instructed to bring their medication list and glucose meter.",
+        "similarityScore": 0.8233785089313711
+      },
+      {
+        "groundTruthFact": "Usual blood sugar level is around 150 to 180.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's usual blood glucose range is 150-180.",
+        "similarityScore": 0.8115583158336025
+      }
+    ],
+    "totalGroundTruthFacts": 19,
+    "omittedFacts": 2,
+    "omissionRate": 0.10526315789473684,
+    "omissionRateCritical": 0.14285714285714285,
+    "omissionRateImportant": 0.1111111111111111,
+    "omissionRateMinor": 0,
+    "omittedCritical": 1,
+    "omittedImportant": 1,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

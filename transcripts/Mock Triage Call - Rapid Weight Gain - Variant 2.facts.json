@@ -1,0 +1,66 @@
+[
+  {
+    "fact": "Patient reports 4 pounds weight gain overnight.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports increased shortness of breath.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports shortness of breath with walking across the room.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports shortness of breath at rest.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports shortness of breath when lying down.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports swelling in legs.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fainting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has a history of CHF.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is immediate ER evaluation.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Call 911 if chest pain is present.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Call 911 if severe shortness of breath is present.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Call 911 if confusion is present.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Call 911 if fainting is present.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Call 911 if pink or frothy sputum is present.",
+    "severity": "minor"
+  }
+]

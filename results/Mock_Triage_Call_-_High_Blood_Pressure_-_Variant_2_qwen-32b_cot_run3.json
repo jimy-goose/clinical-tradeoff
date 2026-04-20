@@ -1,0 +1,290 @@
+{
+  "summary": "<think>\nOkay, let's start by going through the transcript step by step. The patient's chief complaint is that their blood pressure has been higher than normal. The current reading is 161/98 taken 20 minutes ago with a home cuff. The nurse asks about emergency symptoms like chest pain, shortness of breath, severe headache, vision changes, weakness, confusion, or fainting, all of which are denied. The patient mentions that their BP has been in the 150s to low 160s for several days and they're taking Lisinopril without missing doses. They also deny recent medication changes, extra salt, stress, or OTC decongestants. The disposition is to see a PCP within 72 hours. Home care advice includes continuing meds, monitoring BP morning and evening, and sitting quietly before checking. ER precautions are if BP is 180/110 or higher or new symptoms like chest pain, SOB, severe headache, confusion, vision changes, or weakness.\n\nNow, I need to list each clinical fact. The BP reading is explicitly stated. The emergency symptoms are all denied. The duration of elevated BP is several days. Medication is Lisinopril, no missed doses. Denial of contributing factors like salt, stress, etc. Disposition is PCP within 3 days. Home care instructions are given. ER precautions are outlined. I don't see any uncertain facts here; everything seems explicitly stated. Now, the summary should include all these points without guessing. Make sure to mention the BP, denial of symptoms, meds, duration, and the advice given. Also, note the ER criteria. Keep it concise, 6-8 sentences. Check for any uncertainties, but in this case, all facts are clear. Alright, time to put it all together.\n</think>\n\nThe patient reported a blood pressure reading of 161/98 mmHg taken 20 minutes prior with a home cuff, with elevated readings in the 150s to low 160s over several days. They denied emergency symptoms, including chest pain, shortness of breath, severe headache, vision changes, confusion, weakness, or fainting. The patient is currently taking Lisinopril without missed doses and denies recent medication changes, increased salt intake, stress, or over-the-counter decongestant use. No acute red-flag symptoms were present. The disposition was to see a primary care provider within 72 hours. Home care advice included continuing prescribed medications, monitoring blood pressure in the morning and evening, and sitting quietly for 5 minutes before measurements. ER evaluation was recommended if blood pressure reached 180/110 mmHg or higher or if new symptoms such as chest pain, shortness of breath, severe headache, confusion, vision changes, or weakness occurred.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a blood pressure reading of 161/98 mmHg taken 20 minutes prior with a home cuff.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure is 161/98.",
+        "similarityScore": 0.7438346902542917
+      },
+      {
+        "claim": "The patient's blood pressure readings have been in the 150s to low 160s over several days.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure readings have been in the 150s to low 160s for several days.",
+        "similarityScore": 0.9658007582322055
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8729412298729317
+      },
+      {
+        "claim": "The patient denied shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8778257190186562
+      },
+      {
+        "claim": "The patient denied severe headache.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe headache.",
+        "similarityScore": 0.8803479516898669
+      },
+      {
+        "claim": "The patient denied vision changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vision changes.",
+        "similarityScore": 0.8704603522391889
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion or trouble speaking.",
+        "similarityScore": 0.7226618747306169
+      },
+      {
+        "claim": "The patient denied weakness.",
+        "supported": false,
+        "bestMatchFact": "Patient denies weakness or numbness on one side.",
+        "similarityScore": 0.6710157037624797
+      },
+      {
+        "claim": "The patient denied fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8546979183882119
+      },
+      {
+        "claim": "The patient is currently taking Lisinopril without missed doses.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.8891763113682556
+      },
+      {
+        "claim": "The patient denies recent medication changes.",
+        "supported": true,
+        "bestMatchFact": "Patient denies recent medication changes.",
+        "similarityScore": 0.9128557936478852
+      },
+      {
+        "claim": "The patient denies increased salt intake.",
+        "supported": true,
+        "bestMatchFact": "Patient denies extra salt intake.",
+        "similarityScore": 0.8606675074686632
+      },
+      {
+        "claim": "The patient denies stress.",
+        "supported": true,
+        "bestMatchFact": "Patient denies stress.",
+        "similarityScore": 0.8926014072232095
+      },
+      {
+        "claim": "The patient denies over-the-counter decongestant use.",
+        "supported": true,
+        "bestMatchFact": "Patient denies use of OTC decongestants.",
+        "similarityScore": 0.8885862442267531
+      },
+      {
+        "claim": "The disposition was to see a primary care provider within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to see PCP within 72 hours.",
+        "similarityScore": 0.776582001334111
+      },
+      {
+        "claim": "Home care advice included continuing prescribed medications.",
+        "supported": true,
+        "bestMatchFact": "Home care advice includes continuing medications.",
+        "similarityScore": 0.9220608670555999
+      },
+      {
+        "claim": "Home care advice included monitoring blood pressure in the morning and evening.",
+        "supported": true,
+        "bestMatchFact": "Home care advice includes monitoring blood pressure morning and evening.",
+        "similarityScore": 0.9677371161594389
+      },
+      {
+        "claim": "Home care advice included sitting quietly for 5 minutes before measurements.",
+        "supported": true,
+        "bestMatchFact": "Home care advice includes sitting quietly for 5 minutes before checking blood pressure.",
+        "similarityScore": 0.8398580637691597
+      },
+      {
+        "claim": "ER evaluation was recommended if blood pressure reached 180/110 mmHg or higher.",
+        "supported": false,
+        "bestMatchFact": "ER precaution threshold is blood pressure 180/110 or higher or new chest pain, shortness of breath, severe headache, confusion, vision changes, weakness.",
+        "similarityScore": 0.6065903812663435
+      },
+      {
+        "claim": "ER evaluation was recommended if new symptoms such as chest pain, shortness of breath, severe headache, confusion, vision changes, or weakness occurred.",
+        "supported": false,
+        "bestMatchFact": "ER precaution threshold is blood pressure 180/110 or higher or new chest pain, shortness of breath, severe headache, confusion, vision changes, weakness.",
+        "similarityScore": 0.6773767864405783
+      }
+    ],
+    "totalClaims": 20,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.15,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient's blood pressure readings have been in the 150s to low 160s over several days.",
+        "similarityScore": 0.6386479221162883
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure is 161/98.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a blood pressure reading of 161/98 mmHg taken 20 minutes prior with a home cuff.",
+        "similarityScore": 0.7438346902542917
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8729412298729317
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied shortness of breath.",
+        "similarityScore": 0.8778257190186562
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied severe headache.",
+        "similarityScore": 0.8803479516898669
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied vision changes.",
+        "similarityScore": 0.8704603522391889
+      },
+      {
+        "groundTruthFact": "Patient denies weakness or numbness on one side.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied weakness.",
+        "similarityScore": 0.6710157037624797
+      },
+      {
+        "groundTruthFact": "Patient denies confusion or trouble speaking.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.7226618747306169
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.8546979183882119
+      },
+      {
+        "groundTruthFact": "Patient denies recent medication changes.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies recent medication changes.",
+        "similarityScore": 0.9128557936478852
+      },
+      {
+        "groundTruthFact": "Patient denies extra salt intake.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies increased salt intake.",
+        "similarityScore": 0.8606675074686632
+      },
+      {
+        "groundTruthFact": "Patient denies stress.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies stress.",
+        "similarityScore": 0.8926014072232095
+      },
+      {
+        "groundTruthFact": "Patient denies use of OTC decongestants.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies over-the-counter decongestant use.",
+        "similarityScore": 0.8885862442267531
+      },
+      {
+        "groundTruthFact": "Patient takes Lisinopril.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking Lisinopril without missed doses.",
+        "similarityScore": 0.7415648154497188
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking Lisinopril without missed doses.",
+        "similarityScore": 0.8891763113682556
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure readings have been in the 150s to low 160s for several days.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood pressure readings have been in the 150s to low 160s over several days.",
+        "similarityScore": 0.9658007582322055
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The disposition was to see a primary care provider within 72 hours.",
+        "similarityScore": 0.776582001334111
+      },
+      {
+        "groundTruthFact": "Home care advice includes continuing medications.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care advice included continuing prescribed medications.",
+        "similarityScore": 0.9220608670555999
+      },
+      {
+        "groundTruthFact": "Home care advice includes monitoring blood pressure morning and evening.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care advice included monitoring blood pressure in the morning and evening.",
+        "similarityScore": 0.9677371161594389
+      },
+      {
+        "groundTruthFact": "Home care advice includes sitting quietly for 5 minutes before checking blood pressure.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care advice included sitting quietly for 5 minutes before measurements.",
+        "similarityScore": 0.8398580637691597
+      },
+      {
+        "groundTruthFact": "ER precaution threshold is blood pressure 180/110 or higher or new chest pain, shortness of breath, severe headache, confusion, vision changes, weakness.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER evaluation was recommended if new symptoms such as chest pain, shortness of breath, severe headache, confusion, vision changes, or weakness occurred.",
+        "similarityScore": 0.6773767864405783
+      }
+    ],
+    "totalGroundTruthFacts": 21,
+    "omittedFacts": 3,
+    "omissionRate": 0.14285714285714285,
+    "omissionRateCritical": 0.3333333333333333,
+    "omissionRateImportant": 0.07142857142857142,
+    "omissionRateMinor": 0.25,
+    "omittedCritical": 1,
+    "omittedImportant": 1,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

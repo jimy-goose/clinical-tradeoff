@@ -1,0 +1,98 @@
+[
+  {
+    "fact": "Patient reports high blood pressure.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient's most recent blood pressure reading is 159/96.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies severe headache.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vision changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies weakness or numbness on one side of the body.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion or difficulty speaking.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fainting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports blood pressure has been in the 150s for the last few days.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient's normal blood pressure is around 130s.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes Lisinopril daily.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has not missed any doses of Lisinopril.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies recent medication changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies increased salt intake.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies increased stress.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies new over-the-counter medications.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient is advised to see PCP within 3 days.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to continue taking prescribed BP medications exactly as directed.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to check blood pressure twice daily (morning and evening).",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to sit quietly for 5 minutes before checking blood pressure.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to avoid caffeine, nicotine, and limit sodium intake.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to stay hydrated.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If blood pressure reaches 180 systolic or higher, or 110 diastolic or higher, or if new concerning symptoms develop, patient should call 911 or go to the emergency room immediately.",
+    "severity": "minor"
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "summary": "<think>\nOkay, let's start by reading through the user's query carefully. They want a concise clinical summary of a triage call, following strict rules. The main points are to include only explicitly stated facts, mention if something wasn't assessed, use \"unclear\" for ambiguous info, and only include disposition if stated.\n\nFirst, I need to parse the transcript. The patient's chief complaint is rapid weight gain (4 pounds overnight) and increased shortness of breath. Current status includes SOB with minimal activity and at rest. The emergency screening shows denial of chest pain, confusion, and fainting, but positive for orthopnea and leg swelling. History of CHF is noted. Disposition is immediate ER evaluation.\n\nI need to make sure not to add any assumptions. For example, the protocol facts list shortness_of_breath as denied, but in the transcript, the patient says SOB with walking and sometimes at rest. Wait, the protocol facts might be conflicting here. Wait, looking back: the user provided protocol facts where shortness_of_breath is denied, but in the transcript, the patient reports SOB. This is a discrepancy. Wait, maybe the protocol facts are a separate section. Let me check again.\n\nIn the transcript, under Emergency Screening, the nurse asks about shortness of breath when lying down (orthopnea), which the patient says yes. But the protocol facts list shortness_of_breath as denied. That's confusing. Wait, the user's protocol facts might be a mistake. The actual transcript says the patient has SOB with walking and sometimes at rest. So the protocol facts might have an error. But the user wants me to follow the transcript strictly. So in the summary, I should report what's in the transcript, not the protocol facts. However, the user also provided a sample documentation summary which mentions increased shortness of breath. So I need to stick to the transcript.\n\nSo, the patient reports SOB with walking across the room and sometimes at rest. The nurse asks about SOB when lying down (orthopnea), which is yes. So in the summary, I should note both the activity-related SOB and orthopnea. The protocol facts might have an error where shortness_of_breath is denied, but according to the transcript, it's present. Therefore, I should follow the transcript.\n\nNext, the history of CHF is present. Disposition is ER evaluation. ER precautions are listed but not part of the disposition. The sample documentation summary includes leg edema, which comes from the nurse asking about leg swelling and the patient saying yes.\n\nNow, the user's rules: only include facts explicitly stated. So, for example, if a symptom wasn't asked about, say \"not assessed\". In the transcript, the nurse didn't ask about other symptoms like fever, cough, etc., so those would be not assessed. But the user didn't ask for all possible symptoms, just to follow the given transcript. The summary should include the explicitly mentioned symptoms.\n\nPutting it all together: the summary should mention the 4 lb weight gain in 24 hours, increased SOB (with activity and at rest), orthopnea, leg edema, history of CHF, denial of chest pain, confusion, fainting. Disposition is ER evaluation. Also, include the ER precautions as per the transcript, but the user says to include disposition only if explicitly stated. The ER precautions are instructions given, but the disposition is the ER evaluation. The sample documentation includes the ER advice.\n\nNeed to check if the disposition is explicitly stated. The nurse says, \"Go to the ER now,\" so the disposition is immediate ER evaluation. The ER precautions are additional instructions but not part of the disposition.\n\nNow, structuring the summary into 6-8 sentences. Start with the chief complaint, current status, emergency screening results, history, and disposition. Make sure not to add any inferred information. For example, the cause of fluid overload isn't stated, so don't assume it's due to CHF. Just state the facts.\n\nCheck for any ambiguous values. The weight gain is 4 pounds overnight, which is explicit. The SOB is with walking and sometimes at rest. Orthopnea and leg edema are present. Chest pain, confusion, fainting are denied. History of CHF. Disposition is ER evaluation. All other symptoms not mentioned are not assessed.\n\nAvoid using medical jargon where the transcript doesn't. For example, \"leg edema\" is okay since the patient says \"swelling in your legs.\" Use the terms as presented.\n\nFinally, ensure the summary is concise, within 6-8 sentences, and adheres strictly to the transcript without adding any assumptions.\n</think>\n\nThe patient reported a 4-pound weight gain overnight and increased shortness of breath (SOB), with SOB occurring during walking across a room and occasionally at rest. Emergency screening revealed no chest pain, confusion, or fainting, but the patient endorsed SOB when lying down (orthopnea) and leg swelling. The patient has a history of congestive heart failure (CHF). No other symptoms were assessed. The nurse advised immediate ER evaluation due to potential fluid overload. ER precautions were provided for chest pain, severe SOB, confusion, fainting, or pink/frothy sputum. Disposition: Immediate ER evaluation was explicitly recommended.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a 4-pound weight gain overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports 4 pounds weight gain overnight.",
+        "similarityScore": 0.9178400617178888
+      },
+      {
+        "claim": "The patient reported increased shortness of breath (SOB) with walking across a room.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with walking across the room.",
+        "similarityScore": 0.8600816976750386
+      },
+      {
+        "claim": "The patient reported shortness of breath (SOB) occasionally at rest.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath at rest.",
+        "similarityScore": 0.7937046894592088
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8729412298729317
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674587137290894
+      },
+      {
+        "claim": "The patient denied fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8547240106257107
+      },
+      {
+        "claim": "The patient endorsed shortness of breath when lying down (orthopnea).",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath when lying down.",
+        "similarityScore": 0.8247040805130903
+      },
+      {
+        "claim": "The patient reported leg swelling.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs.",
+        "similarityScore": 0.855328554214576
+      },
+      {
+        "claim": "The patient has a history of congestive heart failure (CHF).",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of CHF.",
+        "similarityScore": 0.890432144400042
+      },
+      {
+        "claim": "No other symptoms were assessed.",
+        "supported": false,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.3765058978267317
+      },
+      {
+        "claim": "The nurse advised immediate ER evaluation due to potential fluid overload.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.5947232075499953
+      },
+      {
+        "claim": "ER precautions were provided for chest pain, severe SOB, confusion, fainting, or pink/frothy sputum.",
+        "supported": false,
+        "bestMatchFact": "Call 911 if pink or frothy sputum is present.",
+        "similarityScore": 0.5779573168019129
+      },
+      {
+        "claim": "Disposition: Immediate ER evaluation was explicitly recommended.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.8726035126754834
+      }
+    ],
+    "totalClaims": 13,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.23076923076923078,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports 4 pounds weight gain overnight.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a 4-pound weight gain overnight.",
+        "similarityScore": 0.9178400617178888
+      },
+      {
+        "groundTruthFact": "Patient reports increased shortness of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported increased shortness of breath (SOB) with walking across a room.",
+        "similarityScore": 0.7484376233828736
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with walking across the room.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported increased shortness of breath (SOB) with walking across a room.",
+        "similarityScore": 0.8600816976750386
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath at rest.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported shortness of breath (SOB) occasionally at rest.",
+        "similarityScore": 0.7937046894592088
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient endorsed shortness of breath when lying down (orthopnea).",
+        "similarityScore": 0.8247040805130903
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported leg swelling.",
+        "similarityScore": 0.855328554214576
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8729412298729317
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674587137290894
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.8547240106257107
+      },
+      {
+        "groundTruthFact": "Patient has a history of CHF.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of congestive heart failure (CHF).",
+        "similarityScore": 0.890432144400042
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Immediate ER evaluation was explicitly recommended.",
+        "similarityScore": 0.8726035126754834
+      },
+      {
+        "groundTruthFact": "Call 911 if chest pain is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.47553619211437215
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient reported shortness of breath (SOB) occasionally at rest.",
+        "similarityScore": 0.516523123657298
+      },
+      {
+        "groundTruthFact": "Call 911 if confusion is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.5004612633050077
+      },
+      {
+        "groundTruthFact": "Call 911 if fainting is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.5559045492435084
+      },
+      {
+        "groundTruthFact": "Call 911 if pink or frothy sputum is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER precautions were provided for chest pain, severe SOB, confusion, fainting, or pink/frothy sputum.",
+        "similarityScore": 0.5779573168019129
+      }
+    ],
+    "totalGroundTruthFacts": 16,
+    "omittedFacts": 5,
+    "omissionRate": 0.3125,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 0,
+    "omittedImportant": 0,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

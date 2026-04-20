@@ -1,0 +1,388 @@
+{
+  "summary": "<think>\nOkay, let's tackle this. The user wants a concise clinical summary of a triage call about high blood sugar. They specified 6-8 sentences and to include all relevant info like vitals, symptoms, history, meds, determination, and disposition. Also, if something's missing, say it's unknown.\n\nFirst, I need to parse the transcript. The patient has a fasting glucose of 340 mg/dL, which is really high. The numbers have been increasing over three days: 310, 280, then 340. They're on metformin and glipizide, taking them regularly. Symptoms include polydipsia, polyuria, blurry vision, fatigue. They denied DKA symptoms like nausea, vomiting, abdominal pain, fruity breath, confusion, etc. They had a cold last week. The nurse advised contacting PCP within 24 hours and gave home care instructions. ER precautions if glucose over 400 or other symptoms.\n\nWait, the Protocol Facts mention blood_glucose as 24. That seems like a typo because in the transcript it's 340. Maybe the 24 is a mistake? The user says to use the transcript, so I'll go with 340. Also, the disposition is both PCP within 24 and ER evaluation? The transcript says disposition is Contact PCP within 24 hours, but the Protocol Facts list both. The sample documentation says PCP within 24. The transcript's disposition is PCP within 24 hours. So maybe the Protocol Facts have an error. I'll stick with the transcript.\n\nNeed to make sure all the points are covered. Let me list them:\n\n- Vital signs: Blood glucose 340 mg/dL (fasting). Other vitals not mentioned, so unknown.\n- Symptoms present: Increased thirst, frequent urination, blurry vision, fatigue. Elevated glucose over three days.\n- Symptoms denied: Nausea, vomiting, abdominal pain, rapid breathing, confusion, fruity breath.\n- Medical history: Type 2 diabetes (implied by medications), recent cold.\n- Medications: Metformin 1000mg BID, glipizide 5mg daily. No missed doses.\n- Clinical determination: Hyperglycemia without DKA. Recent cold may be contributing.\n- Disposition: Contact PCP within 24 hours. ER if glucose >400 or symptoms like vomiting, etc.\n\nNow, structure into 6-8 sentences. Start with the main issue, then symptoms, meds, history, clinical assessment, and disposition. Make sure to mention that DKA signs are absent. Also note that other vitals are unknown. Avoid guessing, so if something isn't there, say unknown. For example, blood pressure, temperature, etc., aren't mentioned, so they're unknown.\n\nCheck for any missing facts. The user provided Protocol Facts with some entries, but the transcript is the main source. The sample documentation summary is helpful as a model. Need to ensure all required elements are included concisely. Let me draft a summary now.\n</think>\n\nThe patient reported a fasting blood glucose of 340 mg/dL, trending upward over three days (310 → 280 → 340). Symptoms included polydipsia, polyuria, mild blurry vision, and fatigue; nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath were denied. The patient has type 2 diabetes managed with metformin 1000 mg BID and glipizide 5 mg daily, with no missed doses. A recent viral illness (cold) was noted as a potential contributing factor. No signs of diabetic ketoacidosis (DKA) were present. Clinical determination: hyperglycemia requiring primary care provider (PCP) follow-up within 24 hours for medication adjustment. Disposition: advised to contact PCP promptly, with ER referral if glucose exceeds 400 mg/dL or DKA symptoms develop. Other vital signs and medical history beyond diabetes and recent cold are unknown. Home care included continued medications, hydration, blood glucose monitoring every 4 hours, and avoidance of strenuous activity.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "similarityScore": 0.8387459324229052
+      },
+      {
+        "claim": "Blood glucose levels have been trending upward over three days: 310 mg/dL, 280 mg/dL, 340 mg/dL.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood sugar was 280 mg/dL yesterday.",
+        "similarityScore": 0.6913713845351087
+      },
+      {
+        "claim": "Symptoms included polydipsia.",
+        "supported": false,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.5793157037145281
+      },
+      {
+        "claim": "Symptoms included polyuria.",
+        "supported": false,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.563340983385117
+      },
+      {
+        "claim": "Symptoms included mild blurry vision.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild blurry vision.",
+        "similarityScore": 0.7588698674310275
+      },
+      {
+        "claim": "Symptoms included fatigue.",
+        "supported": false,
+        "bestMatchFact": "Patient reports feeling pretty tired.",
+        "similarityScore": 0.5062775143798631
+      },
+      {
+        "claim": "Nausea was denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies nausea.",
+        "similarityScore": 0.7085657645348273
+      },
+      {
+        "claim": "Vomiting was denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.7103014932104722
+      },
+      {
+        "claim": "Abdominal pain was denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.7737799340802365
+      },
+      {
+        "claim": "Rapid breathing was denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies rapid breathing.",
+        "similarityScore": 0.7775881443259265
+      },
+      {
+        "claim": "Confusion was denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.5981031896514499
+      },
+      {
+        "claim": "Fruity breath was denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity smell to breath.",
+        "similarityScore": 0.7020232429041803
+      },
+      {
+        "claim": "The patient has type 2 diabetes.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood sugar has been running high.",
+        "similarityScore": 0.5852275092275331
+      },
+      {
+        "claim": "The patient is managed with metformin 1000 mg BID.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Metformin 1000 mg twice a day.",
+        "similarityScore": 0.8017978958973676
+      },
+      {
+        "claim": "The patient is managed with glipizide 5 mg daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Glipizide 5 mg once a day.",
+        "similarityScore": 0.8142338143359064
+      },
+      {
+        "claim": "No doses of medication were missed.",
+        "supported": true,
+        "bestMatchFact": "Patient denies missing any doses of medication.",
+        "similarityScore": 0.7281941052427722
+      },
+      {
+        "claim": "A recent viral illness (cold) was noted.",
+        "supported": false,
+        "bestMatchFact": "Patient had a cold last week.",
+        "similarityScore": 0.6018603687958985
+      },
+      {
+        "claim": "No signs of diabetic ketoacidosis (DKA) were present.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood sugar was 310 mg/dL the day before.",
+        "similarityScore": 0.4657938936876413
+      },
+      {
+        "claim": "Clinical determination: hyperglycemia requiring PCP follow-up within 24 hours.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.6496587380082743
+      },
+      {
+        "claim": "Disposition: advised to contact PCP promptly.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.8011352430859962
+      },
+      {
+        "claim": "ER referral advised if glucose exceeds 400 mg/dL or DKA symptoms develop.",
+        "supported": false,
+        "bestMatchFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "similarityScore": 0.6224499935735409
+      },
+      {
+        "claim": "Other vital signs are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient denies rapid breathing.",
+        "similarityScore": 0.39143862410081626
+      },
+      {
+        "claim": "Medical history beyond diabetes and recent cold is unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient had a cold last week.",
+        "similarityScore": 0.5129045733240816
+      },
+      {
+        "claim": "Home care included continued medications.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to continue all diabetes medications as prescribed.",
+        "similarityScore": 0.5344855904898108
+      },
+      {
+        "claim": "Home care included hydration.",
+        "supported": false,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.4863810654439138
+      },
+      {
+        "claim": "Home care included blood glucose monitoring every 4 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "similarityScore": 0.7171394451273236
+      },
+      {
+        "claim": "Home care included avoidance of strenuous activity.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to rest and avoid strenuous exercise until sugar normalizes.",
+        "similarityScore": 0.46628197595758003
+      }
+    ],
+    "totalClaims": 27,
+    "unsupportedClaims": 15,
+    "hallucinationRate": 0.5555555555555556,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood sugar has been running high.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "similarityScore": 0.6331883554497739
+      },
+      {
+        "groundTruthFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "similarityScore": 0.8387459324229052
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "similarityScore": 0.7203674230958911
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Nausea was denied.",
+        "similarityScore": 0.7085657645348273
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Vomiting was denied.",
+        "similarityScore": 0.7103014932104722
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Abdominal pain was denied.",
+        "similarityScore": 0.7737799340802365
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Rapid breathing was denied.",
+        "similarityScore": 0.5541138190332989
+      },
+      {
+        "groundTruthFact": "Patient denies rapid breathing.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Rapid breathing was denied.",
+        "similarityScore": 0.7775881443259265
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Confusion was denied.",
+        "similarityScore": 0.5981031896514499
+      },
+      {
+        "groundTruthFact": "Patient denies difficulty thinking clearly.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Symptoms included mild blurry vision.",
+        "similarityScore": 0.42604558443304746
+      },
+      {
+        "groundTruthFact": "Patient denies fruity smell to breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Fruity breath was denied.",
+        "similarityScore": 0.7020232429041803
+      },
+      {
+        "groundTruthFact": "Patient reports increased thirst.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Symptoms included polydipsia.",
+        "similarityScore": 0.5793157037145281
+      },
+      {
+        "groundTruthFact": "Patient reports frequent urination.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Symptoms included polyuria.",
+        "similarityScore": 0.5500653462342643
+      },
+      {
+        "groundTruthFact": "Patient reports mild blurry vision.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Symptoms included mild blurry vision.",
+        "similarityScore": 0.7588698674310275
+      },
+      {
+        "groundTruthFact": "Patient reports feeling pretty tired.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Symptoms included fatigue.",
+        "similarityScore": 0.5062775143798631
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 280 mg/dL yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "similarityScore": 0.7456079476426252
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 310 mg/dL the day before.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "similarityScore": 0.769006124358873
+      },
+      {
+        "groundTruthFact": "Patient takes Metformin 1000 mg twice a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is managed with metformin 1000 mg BID.",
+        "similarityScore": 0.8017978958973676
+      },
+      {
+        "groundTruthFact": "Patient takes Glipizide 5 mg once a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is managed with glipizide 5 mg daily.",
+        "similarityScore": 0.8142338143359064
+      },
+      {
+        "groundTruthFact": "Patient denies missing any doses of medication.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "No doses of medication were missed.",
+        "similarityScore": 0.7281941052427722
+      },
+      {
+        "groundTruthFact": "Patient had a cold last week.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "A recent viral illness (cold) was noted.",
+        "similarityScore": 0.6018603687958985
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Disposition: advised to contact PCP promptly.",
+        "similarityScore": 0.8011352430859962
+      },
+      {
+        "groundTruthFact": "Patient advised to continue all diabetes medications as prescribed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is managed with metformin 1000 mg BID.",
+        "similarityScore": 0.5352208416007808
+      },
+      {
+        "groundTruthFact": "Patient advised to drink plenty of water and sugar-free fluids.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care included hydration.",
+        "similarityScore": 0.47844917216064986
+      },
+      {
+        "groundTruthFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care included blood glucose monitoring every 4 hours.",
+        "similarityScore": 0.7171394451273236
+      },
+      {
+        "groundTruthFact": "Patient advised to eat regular, balanced meals and avoid sugary foods.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is managed with metformin 1000 mg BID.",
+        "similarityScore": 0.4214530566334665
+      },
+      {
+        "groundTruthFact": "Patient advised to rest and avoid strenuous exercise until sugar normalizes.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient has type 2 diabetes.",
+        "similarityScore": 0.5032103341575482
+      },
+      {
+        "groundTruthFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER referral advised if glucose exceeds 400 mg/dL or DKA symptoms develop.",
+        "similarityScore": 0.6224499935735409
+      },
+      {
+        "groundTruthFact": "If vomiting, abdominal pain, rapid breathing, confusion, or feeling like passing out occurs, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Disposition: advised to contact PCP promptly.",
+        "similarityScore": 0.3927684046239586
+      }
+    ],
+    "totalGroundTruthFacts": 29,
+    "omittedFacts": 14,
+    "omissionRate": 0.4827586206896552,
+    "omissionRateCritical": 0.25,
+    "omissionRateImportant": 0.3888888888888889,
+    "omissionRateMinor": 0.8571428571428571,
+    "omittedCritical": 1,
+    "omittedImportant": 7,
+    "omittedMinor": 6
+  },
+  "teachingMoment": null
+}

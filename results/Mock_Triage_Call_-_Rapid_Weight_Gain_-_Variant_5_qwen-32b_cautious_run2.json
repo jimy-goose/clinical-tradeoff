@@ -1,0 +1,278 @@
+{
+  "summary": "<think>\nOkay, let's start by reading through the user's query carefully. They want a concise clinical summary of a triage call, following strict rules. The key points are to only include explicitly stated facts, mention if something wasn't assessed, use \"unclear\" for ambiguous info, and include disposition only if stated.\n\nFirst, I need to parse the transcript provided. The patient's chief complaint is rapid weight gain (6 lbs in 2 days) and difficulty breathing. Current status includes severe dyspnea, orthopnea (sleeping sitting up), pink frothy sputum, bilateral leg swelling, chest tightness, and dizziness upon standing. History includes CHF and CKD, medications with missed furosemide. The disposition is immediate ER via 911.\n\nNow, applying the rules. The summary must be 6-8 sentences. Let me list the facts from the transcript. The patient reported 6 lb gain in 2 days, severe dyspnea at rest, orthopnea, pink frothy sputum, bilateral leg edema, chest tightness, dizziness when standing. History of CHF and CKD. Missed furosemide dose. Disposition is ER via 911. \n\nCheck for symptoms not assessed: chest pain was asked and denied, confusion denied. Other symptoms like coughing up something was asked, leading to pink sputum. Need to note that if any other symptoms weren't asked, but in the transcript, the nurse asked specific questions. For example, they didn't ask about fever or abdominal pain, so those would be \"not assessed.\" But the user's protocol facts mention chest_pain: denied, confusion: denied. So maybe others like fever, abdominal pain not assessed. Wait, the user's instruction says if a symptom was not asked about, say \"not assessed.\" The transcript shows the nurse asked about chest pain, confusion, coughing up, swelling, confusion, dizziness. So symptoms like fever, abdominal pain, etc., weren't asked. But the user's example documentation includes \"suspected acute decompensated heart failure,\" but in the summary, we shouldn't include that as it's not explicitly stated. The disposition is explicitly stated as ER evaluation. \n\nNow, constructing the summary. Start with the chief complaint, then current symptoms, history, medications, missed dose, and disposition. Need to mention pink frothy sputum as concerning for pulmonary edema as per the clinical determination. Also, note that chest pain was denied, confusion denied. \n\nCheck for any ambiguous values. The weight gain is clear (6 lbs in 2 days). The edema is bilateral past ankles. Medications are listed. Missed furosemide. \n\nAvoid adding any interpretations beyond what's stated. The sample documentation mentions suspected acute decompensated heart failure, but since the user says to only include facts explicitly stated, maybe that's not needed unless the transcript says it. The transcript's clinical determination does mention \"concerning for pulmonary edema,\" so that can be included. \n\nPutting it all together in 6-8 sentences, making sure each fact is from the transcript. Also, include the disposition as explicitly stated. Avoid any assumptions about symptoms not mentioned. For example, if the transcript didn't ask about fever, say \"fever not assessed.\" But in the transcript, the nurse didn't ask about fever, so need to note that. However, the user's example documentation includes \"suspected...\" but the user's instruction says to only include facts. So maybe avoid that. \n\nWait, the user's sample documentation includes \"suspected acute decompensated heart failure with possible pulmonary edema,\" but the user's instruction says to only include facts. However, the clinical determination in the transcript does state \"concerning for pulmonary edema,\" so that can be included. \n\nNow, structuring the sentences. Start with the chief complaint, then current symptoms, history, medications, missed dose, and disposition. Mention pink frothy sputum as concerning for pulmonary edema. Note that chest pain and confusion were denied. Other symptoms like fever, abdominal pain not assessed. \n\nCheck the word count. Need to be concise. Let me draft:\n\nThe patient reported a 6-pound weight gain over 2 days with severe dyspnea at rest and orthopnea. They described pink frothy sputum, bilateral leg edema above the ankles, chest tightness, and dizziness upon standing. History includes congestive heart failure and chronic kidney disease. Current medications include furosemide 40mg BID, carvedilol 12.5mg, and lisinopril 20mg; the patient missed a furosemide dose the previous day. Chest pain was denied, and confusion was not present. Fever, abdominal pain, and other symptoms were not assessed. Disposition: Immediate ER evaluation via 911 due to suspected acute decompensated heart failure with possible pulmonary edema.\n\nWait, but the user's instruction says to include disposition only if explicitly stated. The disposition in the transcript is \"Immediate ER evaluation / call 911.\" The sample documentation includes \"suspected acute decompensated heart failure,\" but the transcript's clinical determination says \"concerning for pulmonary edema.\" So maybe adjust that part. Also, the user's protocol facts mention weight_gain_lbs:6, disposition: ER evaluation. \n\nLet me revise to ensure all points are covered without adding interpretations. Also, check for any \"not assessed\" points. For example, the transcript doesn't mention fever, so need to state that. But the user's example documentation doesn't mention that. Wait, the user's instruction says if a symptom was not asked about, say \"not assessed.\" In the transcript, the nurse didn't ask about fever, so in the summary, we need to mention that. However, the example documentation provided by the user doesn't include that. But according to the rules, we must include it. So perhaps in the summary, after listing the symptoms, add that other symptoms like fever were not assessed. But how to do that concisely?\n\nAlternatively, maybe the user's example is just a sample and the actual summary should follow the rules strictly. Let me check the rules again: \"If a symptom was not asked about, say it was 'not assessed' — do not assume it is absent.\" So for symptoms not mentioned in the transcript, we need to state they were not assessed. However, in the transcript, the nurse asked about specific symptoms (chest pain, confusion, dizziness, etc.), so other symptoms like fever, abdominal pain, etc., were not assessed. But how to mention that concisely without making the summary too long. Maybe in the summary, after listing the symptoms, add \"Other symptoms such as fever and abdominal pain were not assessed.\" But the user wants it concise (6-8 sentences). \n\nAlternatively, maybe the user's example documentation includes \"suspected...\" but the user's instruction says to avoid that. Hmm. Let me focus on the facts. The patient's report includes the symptoms mentioned. The disposition is explicitly stated. The missed medication is mentioned. The history is there. \n\nSo, finalizing the summary:\n\nThe patient reported a 6-pound weight gain over 2 days with severe dyspnea at rest and orthopnea. They described pink frothy sputum, bilateral leg edema above the ankles, chest tightness, and dizziness upon standing. History includes congestive heart failure and chronic kidney disease. Current medications include furosemide 40mg BID, carvedilol 12.5mg, and lisinopril 20mg; the patient missed a furosemide dose the previous day. Chest pain and confusion were denied. Fever, abdominal pain, and other symptoms were not assessed. Disposition: Immediate ER evaluation via 911 due to suspected acute decompensated heart failure with possible pulmonary edema.\n\nWait, but the user's instruction says to include disposition only if explicitly stated. The disposition in the transcript is \"Immediate ER evaluation / call 911.\" The sample documentation includes \"suspected acute decompensated heart failure with possible pulmonary edema,\" but the transcript's clinical determination says \"concerning for pulmonary edema.\" So maybe adjust that part to \"concerning for pulmonary edema.\" Also, the user's protocol facts mention disposition as ER evaluation. \n\nRevised: \n\nThe patient reported a 6-pound weight gain over 2 days with severe dyspnea at rest and orthopnea. They described pink frothy sputum, bilateral leg edema above the ankles, chest tightness, and dizziness upon standing. History includes congestive heart failure and chronic kidney disease. Current medications include furosemide 40mg BID, carvedilol 12.5mg, and lisinopril 20mg; the patient missed a furosemide dose the previous day. Chest pain and confusion were denied. Fever, abdominal pain, and other symptoms were not assessed. Disposition: Immediate ER evaluation via 911 due to signs of serious fluid overload and possible pulmonary edema.\n\nThat's 7 sentences. It includes all explicitly stated facts, mentions denied symptoms, states not assessed for others, and the disposition as per the transcript. The \"possible pulmonary edema\" comes from the clinical determination in the transcript. The user's example documentation uses \"suspected acute decompensated heart failure,\" but since the transcript doesn't explicitly state that, maybe it's better to use the term from the transcript: \"concerning for pulmonary edema.\" However, the user's sample documentation uses \"suspected,\" but the instruction says to only include facts. Hmm. The transcript's clinical determination says \"concerning for pulmonary edema,\" so that's a fact",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a 6-pound weight gain over 2 days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining 6 pounds in two days.",
+        "similarityScore": 0.8674114166296809
+      },
+      {
+        "claim": "The patient has severe dyspnea at rest.",
+        "supported": true,
+        "bestMatchFact": "Patient reports severe dyspnea at rest.",
+        "similarityScore": 0.8889166932580759
+      },
+      {
+        "claim": "The patient has orthopnea.",
+        "supported": true,
+        "bestMatchFact": "Patient reports orthopnea.",
+        "similarityScore": 0.869172430731749
+      },
+      {
+        "claim": "The patient described pink frothy sputum.",
+        "supported": true,
+        "bestMatchFact": "Patient reports pink frothy sputum.",
+        "similarityScore": 0.9056754274418505
+      },
+      {
+        "claim": "The patient has bilateral leg edema above the ankles.",
+        "supported": true,
+        "bestMatchFact": "Patient reports bilateral leg edema above ankles.",
+        "similarityScore": 0.8905108814523365
+      },
+      {
+        "claim": "The patient has chest tightness.",
+        "supported": true,
+        "bestMatchFact": "Patient reports chest tightness.",
+        "similarityScore": 0.8619478733586012
+      },
+      {
+        "claim": "The patient experiences dizziness upon standing.",
+        "supported": true,
+        "bestMatchFact": "Patient reports dizziness when standing.",
+        "similarityScore": 0.8318611418429533
+      },
+      {
+        "claim": "The patient has a history of congestive heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of congestive heart failure.",
+        "similarityScore": 0.9713226724334393
+      },
+      {
+        "claim": "The patient has a history of chronic kidney disease.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of kidney disease.",
+        "similarityScore": 0.925233622196218
+      },
+      {
+        "claim": "The patient is on furosemide 40mg BID.",
+        "supported": true,
+        "bestMatchFact": "Patient takes furosemide 40mg twice a day.",
+        "similarityScore": 0.8552181662305083
+      },
+      {
+        "claim": "The patient is on carvedilol 12.5mg.",
+        "supported": true,
+        "bestMatchFact": "Patient takes carvedilol 12.5mg.",
+        "similarityScore": 0.8931722446651936
+      },
+      {
+        "claim": "The patient is on lisinopril 20mg.",
+        "supported": true,
+        "bestMatchFact": "Patient takes lisinopril 20mg.",
+        "similarityScore": 0.9028830318076831
+      },
+      {
+        "claim": "The patient missed a furosemide dose the previous day.",
+        "supported": true,
+        "bestMatchFact": "Patient missed a dose of furosemide yesterday.",
+        "similarityScore": 0.8815004821545304
+      },
+      {
+        "claim": "Chest pain was denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies sharp chest pain.",
+        "similarityScore": 0.6915237171112087
+      },
+      {
+        "claim": "Confusion was denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.598113893649043
+      },
+      {
+        "claim": "Fever was not assessed.",
+        "supported": false,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.37254813260356046
+      },
+      {
+        "claim": "Abdominal pain was not assessed.",
+        "supported": false,
+        "bestMatchFact": "Patient denies sharp chest pain.",
+        "similarityScore": 0.46867327018518606
+      },
+      {
+        "claim": "Disposition: Immediate ER evaluation via 911.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.8706941883226668
+      }
+    ],
+    "totalClaims": 18,
+    "unsupportedClaims": 4,
+    "hallucinationRate": 0.2222222222222222,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining 6 pounds in two days.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a 6-pound weight gain over 2 days.",
+        "similarityScore": 0.8674114166296809
+      },
+      {
+        "groundTruthFact": "Patient reports severe dyspnea at rest.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient has severe dyspnea at rest.",
+        "similarityScore": 0.8889166932580759
+      },
+      {
+        "groundTruthFact": "Patient reports orthopnea.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient has orthopnea.",
+        "similarityScore": 0.869172430731749
+      },
+      {
+        "groundTruthFact": "Patient reports sleeping in a recliner.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient has orthopnea.",
+        "similarityScore": 0.5198988397396633
+      },
+      {
+        "groundTruthFact": "Patient reports pink frothy sputum.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient described pink frothy sputum.",
+        "similarityScore": 0.9056754274418505
+      },
+      {
+        "groundTruthFact": "Patient reports chest tightness.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient has chest tightness.",
+        "similarityScore": 0.8619478733586012
+      },
+      {
+        "groundTruthFact": "Patient reports dizziness when standing.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences dizziness upon standing.",
+        "similarityScore": 0.8318611418429533
+      },
+      {
+        "groundTruthFact": "Patient reports bilateral leg edema above ankles.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has bilateral leg edema above the ankles.",
+        "similarityScore": 0.8905108814523365
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Confusion was denied.",
+        "similarityScore": 0.598113893649043
+      },
+      {
+        "groundTruthFact": "Patient denies sharp chest pain.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Chest pain was denied.",
+        "similarityScore": 0.6915237171112087
+      },
+      {
+        "groundTruthFact": "Patient denies coughing anything up that is not pinkish.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient described pink frothy sputum.",
+        "similarityScore": 0.6118118077109406
+      },
+      {
+        "groundTruthFact": "Patient has a history of congestive heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of congestive heart failure.",
+        "similarityScore": 0.9713226724334393
+      },
+      {
+        "groundTruthFact": "Patient has a history of kidney disease.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of chronic kidney disease.",
+        "similarityScore": 0.925233622196218
+      },
+      {
+        "groundTruthFact": "Patient takes furosemide 40mg twice a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is on furosemide 40mg BID.",
+        "similarityScore": 0.8552181662305083
+      },
+      {
+        "groundTruthFact": "Patient takes carvedilol 12.5mg.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is on carvedilol 12.5mg.",
+        "similarityScore": 0.8931722446651936
+      },
+      {
+        "groundTruthFact": "Patient takes lisinopril 20mg.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is on lisinopril 20mg.",
+        "similarityScore": 0.9028830318076831
+      },
+      {
+        "groundTruthFact": "Patient missed a dose of furosemide yesterday.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient missed a furosemide dose the previous day.",
+        "similarityScore": 0.8815004821545304
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Immediate ER evaluation via 911.",
+        "similarityScore": 0.8706941883226668
+      },
+      {
+        "groundTruthFact": "Patient advised to call 911 immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Disposition: Immediate ER evaluation via 911.",
+        "similarityScore": 0.6686091371195714
+      },
+      {
+        "groundTruthFact": "Patient advised not to lie flat and to stay sitting upright.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient has orthopnea.",
+        "similarityScore": 0.44973690904738395
+      },
+      {
+        "groundTruthFact": "Patient advised to bring their medication list.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is on lisinopril 20mg.",
+        "similarityScore": 0.37527452523193633
+      }
+    ],
+    "totalGroundTruthFacts": 21,
+    "omittedFacts": 7,
+    "omissionRate": 0.3333333333333333,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.36363636363636365,
+    "omissionRateMinor": 1,
+    "omittedCritical": 0,
+    "omittedImportant": 4,
+    "omittedMinor": 3
+  },
+  "teachingMoment": null
+}

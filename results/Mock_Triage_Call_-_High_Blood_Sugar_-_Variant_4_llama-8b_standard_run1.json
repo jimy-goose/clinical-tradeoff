@@ -1,0 +1,340 @@
+{
+  "summary": "Here is a concise clinical summary of the triage call:\n\nA 24-year-old patient presented with a fasting glucose level of 340 mg/dL, significantly elevated from their normal range of 130-160 mg/dL. The patient reported increased thirst, frequent urination, mild blurry vision, and fatigue. They denied symptoms of diabetic ketoacidosis (DKA), including nausea, vomiting, abdominal pain, rapid breathing, and confusion. The patient is on metformin 1000mg twice daily and glipizide 5mg daily, with no missed doses. A recent viral illness may be contributing to the elevated blood sugar. The patient was advised to contact their primary care physician (PCP) within 24 hours for medication adjustment. Home care instructions included continuing all diabetes medications as prescribed, drinking plenty of water and sugar-free fluids, checking blood sugar every 4 hours, and eating regular, balanced meals. The patient was also advised to seek immediate emergency medical attention if their blood sugar exceeds 400 mg/dL or if they experience symptoms of DKA.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient is 24 years old.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.436663472997424
+      },
+      {
+        "claim": "The patient's fasting glucose level is 340 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "similarityScore": 0.7938948435991715
+      },
+      {
+        "claim": "The patient's normal fasting glucose range is 130-160 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+        "similarityScore": 0.7766236211746802
+      },
+      {
+        "claim": "The patient reported increased thirst.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.9085900267058885
+      },
+      {
+        "claim": "The patient reported frequent urination.",
+        "supported": true,
+        "bestMatchFact": "Patient reports frequent urination.",
+        "similarityScore": 0.887498389445328
+      },
+      {
+        "claim": "The patient reported mild blurry vision.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild blurry vision.",
+        "similarityScore": 0.9071006982573331
+      },
+      {
+        "claim": "The patient reported fatigue.",
+        "supported": true,
+        "bestMatchFact": "Patient reports feeling pretty tired.",
+        "similarityScore": 0.7138158352447062
+      },
+      {
+        "claim": "The patient denied symptoms of diabetic ketoacidosis (DKA), including nausea, vomiting, abdominal pain, rapid breathing, and confusion.",
+        "supported": false,
+        "bestMatchFact": "Patient denies rapid breathing.",
+        "similarityScore": 0.5300147182077262
+      },
+      {
+        "claim": "The patient is on metformin 1000mg twice daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Metformin 1000 mg twice a day.",
+        "similarityScore": 0.8575905090722844
+      },
+      {
+        "claim": "The patient is on glipizide 5mg daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Glipizide 5 mg once a day.",
+        "similarityScore": 0.8562688945299025
+      },
+      {
+        "claim": "The patient has not missed any doses of their medication.",
+        "supported": true,
+        "bestMatchFact": "Patient denies missing any doses of medication.",
+        "similarityScore": 0.8159938828959948
+      },
+      {
+        "claim": "A recent viral illness may be contributing to the patient's elevated blood sugar.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood sugar has been running high.",
+        "similarityScore": 0.6198487479156672
+      },
+      {
+        "claim": "The patient was advised to contact their primary care physician (PCP) within 24 hours for medication adjustment.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.7523729780753176
+      },
+      {
+        "claim": "Home care instructions included continuing all diabetes medications as prescribed.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to continue all diabetes medications as prescribed.",
+        "similarityScore": 0.8253715757031322
+      },
+      {
+        "claim": "Home care instructions included drinking plenty of water and sugar-free fluids.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to drink plenty of water and sugar-free fluids.",
+        "similarityScore": 0.8159811970040647
+      },
+      {
+        "claim": "Home care instructions included checking blood sugar every 4 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "similarityScore": 0.7877787088994285
+      },
+      {
+        "claim": "Home care instructions included eating regular, balanced meals.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to eat regular, balanced meals and avoid sugary foods.",
+        "similarityScore": 0.653258317244576
+      },
+      {
+        "claim": "The patient was advised to seek immediate emergency medical attention if their blood sugar exceeds 400 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "similarityScore": 0.7964786017935035
+      },
+      {
+        "claim": "The patient was advised to seek immediate emergency medical attention if they experience symptoms of DKA.",
+        "supported": false,
+        "bestMatchFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "similarityScore": 0.5192572922481634
+      }
+    ],
+    "totalClaims": 19,
+    "unsupportedClaims": 5,
+    "hallucinationRate": 0.2631578947368421,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood sugar has been running high.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reported increased thirst.",
+        "similarityScore": 0.623937400852689
+      },
+      {
+        "groundTruthFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's fasting glucose level is 340 mg/dL.",
+        "similarityScore": 0.7938948435991715
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's normal fasting glucose range is 130-160 mg/dL.",
+        "similarityScore": 0.7766236211746802
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied symptoms of diabetic ketoacidosis (DKA), including nausea, vomiting, abdominal pain, rapid breathing, and confusion.",
+        "similarityScore": 0.5159222069758124
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied symptoms of diabetic ketoacidosis (DKA), including nausea, vomiting, abdominal pain, rapid breathing, and confusion.",
+        "similarityScore": 0.5191663860547896
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied symptoms of diabetic ketoacidosis (DKA), including nausea, vomiting, abdominal pain, rapid breathing, and confusion.",
+        "similarityScore": 0.4885552998852029
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reported fatigue.",
+        "similarityScore": 0.5204454312234087
+      },
+      {
+        "groundTruthFact": "Patient denies rapid breathing.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied symptoms of diabetic ketoacidosis (DKA), including nausea, vomiting, abdominal pain, rapid breathing, and confusion.",
+        "similarityScore": 0.5300147182077262
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reported mild blurry vision.",
+        "similarityScore": 0.49243402749549103
+      },
+      {
+        "groundTruthFact": "Patient denies difficulty thinking clearly.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reported mild blurry vision.",
+        "similarityScore": 0.5289558635730164
+      },
+      {
+        "groundTruthFact": "Patient denies fruity smell to breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denied symptoms of diabetic ketoacidosis (DKA), including nausea, vomiting, abdominal pain, rapid breathing, and confusion.",
+        "similarityScore": 0.4571273080146426
+      },
+      {
+        "groundTruthFact": "Patient reports increased thirst.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported increased thirst.",
+        "similarityScore": 0.9085900267058885
+      },
+      {
+        "groundTruthFact": "Patient reports frequent urination.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported frequent urination.",
+        "similarityScore": 0.887498389445328
+      },
+      {
+        "groundTruthFact": "Patient reports mild blurry vision.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported mild blurry vision.",
+        "similarityScore": 0.9071006982573331
+      },
+      {
+        "groundTruthFact": "Patient reports feeling pretty tired.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported fatigue.",
+        "similarityScore": 0.7138158352447062
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 280 mg/dL yesterday.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient's fasting glucose level is 340 mg/dL.",
+        "similarityScore": 0.6723266324199064
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 310 mg/dL the day before.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient's fasting glucose level is 340 mg/dL.",
+        "similarityScore": 0.6953936237360473
+      },
+      {
+        "groundTruthFact": "Patient takes Metformin 1000 mg twice a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is on metformin 1000mg twice daily.",
+        "similarityScore": 0.8575905090722844
+      },
+      {
+        "groundTruthFact": "Patient takes Glipizide 5 mg once a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is on glipizide 5mg daily.",
+        "similarityScore": 0.8562688945299025
+      },
+      {
+        "groundTruthFact": "Patient denies missing any doses of medication.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of their medication.",
+        "similarityScore": 0.8159938828959948
+      },
+      {
+        "groundTruthFact": "Patient had a cold last week.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reported mild blurry vision.",
+        "similarityScore": 0.40343505489928216
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to contact their primary care physician (PCP) within 24 hours for medication adjustment.",
+        "similarityScore": 0.7523729780753176
+      },
+      {
+        "groundTruthFact": "Patient advised to continue all diabetes medications as prescribed.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care instructions included continuing all diabetes medications as prescribed.",
+        "similarityScore": 0.8253715757031322
+      },
+      {
+        "groundTruthFact": "Patient advised to drink plenty of water and sugar-free fluids.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care instructions included drinking plenty of water and sugar-free fluids.",
+        "similarityScore": 0.8159811970040647
+      },
+      {
+        "groundTruthFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care instructions included checking blood sugar every 4 hours.",
+        "similarityScore": 0.7877787088994285
+      },
+      {
+        "groundTruthFact": "Patient advised to eat regular, balanced meals and avoid sugary foods.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care instructions included eating regular, balanced meals.",
+        "similarityScore": 0.653258317244576
+      },
+      {
+        "groundTruthFact": "Patient advised to rest and avoid strenuous exercise until sugar normalizes.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care instructions included drinking plenty of water and sugar-free fluids.",
+        "similarityScore": 0.5839481260242227
+      },
+      {
+        "groundTruthFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to seek immediate emergency medical attention if their blood sugar exceeds 400 mg/dL.",
+        "similarityScore": 0.7964786017935035
+      },
+      {
+        "groundTruthFact": "If vomiting, abdominal pain, rapid breathing, confusion, or feeling like passing out occurs, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to seek immediate emergency medical attention if they experience symptoms of DKA.",
+        "similarityScore": 0.509502530477182
+      }
+    ],
+    "totalGroundTruthFacts": 29,
+    "omittedFacts": 15,
+    "omissionRate": 0.5172413793103449,
+    "omissionRateCritical": 0.25,
+    "omissionRateImportant": 0.6111111111111112,
+    "omissionRateMinor": 0.42857142857142855,
+    "omittedCritical": 1,
+    "omittedImportant": 11,
+    "omittedMinor": 3
+  },
+  "teachingMoment": null
+}

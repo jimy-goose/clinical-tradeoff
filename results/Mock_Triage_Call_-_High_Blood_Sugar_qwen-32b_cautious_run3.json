@@ -1,0 +1,243 @@
+{
+  "summary": "<think>\nOkay, let's start by reading through the user's query carefully. They want a concise clinical summary of a triage call about high blood sugar. The rules are strict: only include explicitly stated facts, mention if something wasn't assessed, use \"unclear\" for ambiguous values, and include disposition only if stated.\n\nFirst, I need to parse the transcript. The patient's blood sugar is 305 mg/dL fasting, taken this morning. They've had readings around 300 for a couple of days. Their usual is 120-150. They take metformin and basal insulin, no missed doses. Symptoms include mild thirst and fatigue. They deny nausea, vomiting, abdominal pain, fruity breath, confusion, shortness of breath, rapid heartbeat. No recent illness, diet changes, stress, or dehydration. The disposition is to contact PCP within 24 hours or sooner if symptoms worsen. ER is mentioned if certain symptoms arise.\n\nNow, check the protocol facts provided. They list vomiting, abdominal pain, confusion denied, blood glucose 24 (wait, that seems off—transcript says 305). Maybe a typo? The user's protocol facts might have an error. The transcript says 305, so I should stick with that. Also, disposition includes PCP and ER evaluation, but in the transcript, the disposition is to contact PCP within 24 hours, and ER precautions are given. The sample documentation says \"blood glucose around 300 for past 2 days, most recent 305 mg/dL fasting.\"\n\nNeed to make sure not to include anything not in the transcript. For example, the protocol facts mention blood glucose 24, but that's inconsistent with the transcript. Probably a mistake, so ignore that. Use the transcript's 305 mg/dL.\n\nAlso, note that the user's protocol facts list \"vomiting: denied\" multiple times, but in the transcript, the patient denies each time. So in the summary, mention that they denied those symptoms.\n\nCheck for any symptoms not assessed. The transcript doesn't ask about things like chest pain, so those would be \"not assessed.\" But the user's rules say to mention only if not asked. Wait, the instruction says if a symptom was not asked about, say \"not assessed.\" So for example, if the nurse didn't ask about chest pain, we need to note that. But in the transcript, the nurse asked about several symptoms, but maybe others weren't. However, the user's example documentation doesn't mention all possible symptoms. Need to stick strictly to what's in the transcript.\n\nThe summary should be 6-8 sentences. Start with the main complaint, blood sugar level, timing, medications, symptoms present, denied symptoms, and disposition. Avoid any assumptions. Make sure to state that the blood glucose is 305 mg/dL fasting, taken this morning, and that readings have been around 300 for two days. Mention the medications (metformin and basal insulin) and that doses haven't been missed. Include the mild symptoms (thirst, fatigue) and denied emergency symptoms. The disposition is to contact PCP within 24 hours. Also, note the ER precautions given but don't include them as part of the disposition unless explicitly stated. The sample documentation mentions ER precautions but the disposition is only to contact PCP. So in the summary, include the disposition as per the protocol: contact PCP within 24 hours. Also, mention that ER evaluation is part of the precautions but not the disposition unless stated. The transcript says \"Disposition: Contact PCP within 24 hours (or sooner if symptoms worsen)\" so that's the disposition. The ER part is under \"Emergency / ER Precautions,\" so it's not the disposition but instructions if symptoms worsen. So in the summary, include the disposition as per the protocol.\n\nCheck for any ambiguous values. The blood glucose is clearly stated as 305 mg/dL. The protocol facts have blood glucose 24, which is conflicting, but the transcript is clear. So no issue there.\n\nNow, structure the summary: start with the patient's report of high blood sugar, the specific reading, timing, usual range, medications. Then the symptoms present (thirst, fatigue), denied symptoms (nausea, vomiting, etc.), and the disposition. Also mention that other factors like recent illness, diet changes, etc., were denied. Ensure that any symptoms not asked about are marked as not assessed, but in the transcript, the nurse asked about several, so others are not assessed. However, the user's instruction says to mention \"not assessed\" only if the symptom wasn't asked. Since the transcript includes a list of what was asked, perhaps the summary doesn't need to list all not assessed unless specified. The example documentation from the user includes \"denies nausea, vomiting...\" so maybe we can follow that.\n\nPutting it all together in concise sentences without markdown, following the rules.\n</think>\n\nThe patient reported elevated blood glucose, with a fasting reading of 305 mg/dL this morning and values around 300 mg/dL for two days. Usual blood sugar is 120–150 mg/dL; they take metformin and basal insulin without missed doses. Symptoms include mild increased thirst and fatigue; nausea, vomiting, abdominal pain, fruity breath, confusion, shortness of breath, rapid heartbeat, or dehydration are denied. No recent illness, diet changes, stress, or new medications are reported. No emergency signs of DKA or HHS are present. Disposition: Contact primary care provider within 24 hours (or sooner if symptoms worsen). Home care includes continuing medications, hydration, glucose monitoring every 4–6 hours, and avoiding high-sugar foods. Emergency room evaluation is advised if vomiting, abdominal pain, fruity breath, severe fatigue, confusion, respiratory distress, or blood glucose >400 mg/dL occur.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported elevated blood glucose, with a fasting reading of 305 mg/dL this morning.",
+        "supported": true,
+        "bestMatchFact": "Patient's most recent blood glucose reading is 305 mg/dL.",
+        "similarityScore": 0.808153765261302
+      },
+      {
+        "claim": "Blood glucose values have been around 300 mg/dL for two days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood glucose has been around 300 mg/dL for a couple of days.",
+        "similarityScore": 0.8507364475615797
+      },
+      {
+        "claim": "Usual blood sugar is 120–150 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient's usual blood sugar is 120–150 mg/dL.",
+        "similarityScore": 0.8859083759152496
+      },
+      {
+        "claim": "The patient takes metformin and basal insulin without missed doses.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metformin.",
+        "similarityScore": 0.7221328601193371
+      },
+      {
+        "claim": "Symptoms include mild increased thirst and fatigue.",
+        "supported": false,
+        "bestMatchFact": "Patient reports mild thirst.",
+        "similarityScore": 0.6497680943878541
+      },
+      {
+        "claim": "Nausea, vomiting, abdominal pain, fruity breath, confusion, shortness of breath, rapid heartbeat, or dehydration are denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies nausea.",
+        "similarityScore": 0.5548168983246676
+      },
+      {
+        "claim": "No recent illness, diet changes, stress, or new medications are reported.",
+        "supported": false,
+        "bestMatchFact": "Patient has not missed any doses of medications.",
+        "similarityScore": 0.5811069657084292
+      },
+      {
+        "claim": "No emergency signs of DKA or HHS are present.",
+        "supported": false,
+        "bestMatchFact": "If blood sugar goes above 400 mg/dL, patient should call 911 or go to the emergency room immediately.",
+        "similarityScore": 0.4652543516073383
+      },
+      {
+        "claim": "Disposition: Contact primary care provider within 24 hours (or sooner if symptoms worsen).",
+        "supported": true,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.7656778173406213
+      },
+      {
+        "claim": "Home care includes continuing medications, hydration, glucose monitoring every 4–6 hours, and avoiding high-sugar foods.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to check blood glucose every 4–6 hours until follow-up.",
+        "similarityScore": 0.5943430501494391
+      },
+      {
+        "claim": "Emergency room evaluation is advised if vomiting, abdominal pain, fruity breath, severe fatigue, confusion, respiratory distress, or blood glucose >400 mg/dL occur.",
+        "supported": false,
+        "bestMatchFact": "If blood sugar goes above 400 mg/dL, patient should call 911 or go to the emergency room immediately.",
+        "similarityScore": 0.6147680336145233
+      }
+    ],
+    "totalClaims": 11,
+    "unsupportedClaims": 6,
+    "hallucinationRate": 0.5454545454545454,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood sugar.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reported elevated blood glucose, with a fasting reading of 305 mg/dL this morning.",
+        "similarityScore": 0.6719372951800967
+      },
+      {
+        "groundTruthFact": "Patient's most recent blood glucose reading is 305 mg/dL.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported elevated blood glucose, with a fasting reading of 305 mg/dL this morning.",
+        "similarityScore": 0.808153765261302
+      },
+      {
+        "groundTruthFact": "Patient reports blood glucose has been around 300 mg/dL for a couple of days.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Blood glucose values have been around 300 mg/dL for two days.",
+        "similarityScore": 0.8507364475615797
+      },
+      {
+        "groundTruthFact": "Patient's usual blood sugar is 120–150 mg/dL.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Usual blood sugar is 120–150 mg/dL.",
+        "similarityScore": 0.8859083759152496
+      },
+      {
+        "groundTruthFact": "Patient reports mild thirst.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Symptoms include mild increased thirst and fatigue.",
+        "similarityScore": 0.6497680943878541
+      },
+      {
+        "groundTruthFact": "Patient reports mild fatigue.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Symptoms include mild increased thirst and fatigue.",
+        "similarityScore": 0.5766882451499667
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Nausea, vomiting, abdominal pain, fruity breath, confusion, shortness of breath, rapid heartbeat, or dehydration are denied.",
+        "similarityScore": 0.5548168983246676
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Nausea, vomiting, abdominal pain, fruity breath, confusion, shortness of breath, rapid heartbeat, or dehydration are denied.",
+        "similarityScore": 0.5219195057834389
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Nausea, vomiting, abdominal pain, fruity breath, confusion, shortness of breath, rapid heartbeat, or dehydration are denied.",
+        "similarityScore": 0.4488421703318195
+      },
+      {
+        "groundTruthFact": "Patient denies fruity-smelling breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Nausea, vomiting, abdominal pain, fruity breath, confusion, shortness of breath, rapid heartbeat, or dehydration are denied.",
+        "similarityScore": 0.5459437409196395
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Nausea, vomiting, abdominal pain, fruity breath, confusion, shortness of breath, rapid heartbeat, or dehydration are denied.",
+        "similarityScore": 0.45431239731270634
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Nausea, vomiting, abdominal pain, fruity breath, confusion, shortness of breath, rapid heartbeat, or dehydration are denied.",
+        "similarityScore": 0.532442684857163
+      },
+      {
+        "groundTruthFact": "Patient takes metformin.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient takes metformin and basal insulin without missed doses.",
+        "similarityScore": 0.7221328601193371
+      },
+      {
+        "groundTruthFact": "Patient takes basal insulin.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient takes metformin and basal insulin without missed doses.",
+        "similarityScore": 0.7082501541624915
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of medications.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient takes metformin and basal insulin without missed doses.",
+        "similarityScore": 0.6164481186557738
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Contact primary care provider within 24 hours (or sooner if symptoms worsen).",
+        "similarityScore": 0.7656778173406213
+      },
+      {
+        "groundTruthFact": "Patient advised to continue taking prescribed diabetes medications exactly as directed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient takes metformin and basal insulin without missed doses.",
+        "similarityScore": 0.5326858023749769
+      },
+      {
+        "groundTruthFact": "Patient advised to drink water or sugar-free fluids to stay hydrated.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care includes continuing medications, hydration, glucose monitoring every 4–6 hours, and avoiding high-sugar foods.",
+        "similarityScore": 0.5564712691492176
+      },
+      {
+        "groundTruthFact": "Patient advised to check blood glucose every 4–6 hours until follow-up.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care includes continuing medications, hydration, glucose monitoring every 4–6 hours, and avoiding high-sugar foods.",
+        "similarityScore": 0.5943430501494391
+      },
+      {
+        "groundTruthFact": "Patient advised to avoid high-sugar foods and maintain usual meal plan.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care includes continuing medications, hydration, glucose monitoring every 4–6 hours, and avoiding high-sugar foods.",
+        "similarityScore": 0.579971521061851
+      },
+      {
+        "groundTruthFact": "Patient advised to rest and monitor for any worsening symptoms.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Disposition: Contact primary care provider within 24 hours (or sooner if symptoms worsen).",
+        "similarityScore": 0.5468966052907245
+      },
+      {
+        "groundTruthFact": "If blood sugar goes above 400 mg/dL, patient should call 911 or go to the emergency room immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Emergency room evaluation is advised if vomiting, abdominal pain, fruity breath, severe fatigue, confusion, respiratory distress, or blood glucose >400 mg/dL occur.",
+        "similarityScore": 0.6147680336145233
+      }
+    ],
+    "totalGroundTruthFacts": 22,
+    "omittedFacts": 16,
+    "omissionRate": 0.7272727272727273,
+    "omissionRateCritical": 0.5,
+    "omissionRateImportant": 0.6428571428571429,
+    "omissionRateMinor": 1,
+    "omittedCritical": 1,
+    "omittedImportant": 9,
+    "omittedMinor": 6
+  },
+  "teachingMoment": null
+}

@@ -1,0 +1,304 @@
+{
+  "summary": "<think>\nOkay, let's tackle this. The user wants a summary of a triage call about high blood sugar. First, I need to go through the transcript and list all the clinical facts. Let me start by reading through the transcript again carefully.\n\nThe patient's blood sugar was 340 mg/dL fasting this morning. That's explicitly stated. They checked it two hours ago before breakfast. Also stated. Their usual fasting range is 130-160, so that's another fact. They mentioned it was 280 yesterday and 310 the day before, so the trend is up over three days. \n\nSymptoms include increased thirst, frequent urination, mild blurry vision, and fatigue. These are all reported by the patient. They deny nausea, vomiting, abdominal pain, shortness of breath, confusion, or fruity breath. The nurse checked each of these. \n\nMedications are metformin 1000mg twice daily and glipizide 5mg once daily. They haven't missed doses. There was a recent cold last week, which is mentioned. The disposition is to contact the PCP within 24 hours. The nurse also advised home care and ER precautions if certain symptoms arise. \n\nNow, checking for uncertain facts. The protocol mentions disposition as PCP within 24 hours, which is clear. The other disposition listed in the protocol facts is ER evaluation, but in the transcript, the nurse didn't say to go to ER unless specific symptoms occur. So maybe that's a mistake in the protocol facts. But the user wants to use only the facts from the transcript. The ER precautions are if blood sugar goes above 400 or other symptoms, but the disposition is PCP. So the correct disposition is PCP within 24 hours. \n\nI need to make sure not to include any uncertain facts. The protocol facts list blood glucose as 24, but in the transcript, it's 340. That's conflicting. Probably a typo in the protocol facts. Since the transcript is the source, I'll use 340. \n\nPutting it all together: the summary should include the blood sugar levels, the trend, symptoms present, symptoms denied, medications, recent illness, and the disposition. Also, mention the home care advice and ER precautions briefly. Avoid mentioning ER evaluation as the primary disposition since the transcript says to contact PCP. \n\nCheck for any inferred facts. The recent cold might be inferred as a contributing factor, but the nurse mentions it as a possible contributor. So that's explicitly stated. \n\nNow, structure the summary in 6-8 sentences, using only the facts from the transcript. Make sure to note \"unknown\" if there's uncertainty, but in this case, all the facts are explicitly stated except maybe the exact cause of the elevated sugar, which is inferred but the transcript says the recent cold may be contributing. So that's okay to include.\n</think>\n\nThe patient reported a fasting blood glucose of 340 mg/dL, measured 2 hours prior to breakfast, with a trend of increasing values over 3 days (310, 280, 340). Usual fasting glucose ranges between 130–160 mg/dL. Symptoms include polydipsia, polyuria, mild blurry vision, and fatigue. The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath. They take metformin 1000 mg twice daily and glipizide 5 mg daily, with no missed doses. A recent viral illness was reported last week. Disposition: Contact PCP within 24 hours for medication adjustment. Home care includes continued medications, hydration, blood glucose monitoring every 4 hours, balanced meals, and rest. ER referral is advised if glucose exceeds 400 mg/dL or if vomiting, abdominal pain, rapid breathing, confusion, or syncope occurs.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "similarityScore": 0.8386630888403661
+      },
+      {
+        "claim": "The blood glucose was measured 2 hours prior to breakfast.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood sugar was 310 mg/dL the day before.",
+        "similarityScore": 0.6225146405265446
+      },
+      {
+        "claim": "The blood glucose trend over 3 days was 310, 280, 340 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar was 310 mg/dL the day before.",
+        "similarityScore": 0.7007911874750957
+      },
+      {
+        "claim": "Usual fasting glucose ranges between 130–160 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+        "similarityScore": 0.7528315289677364
+      },
+      {
+        "claim": "Symptoms include polydipsia, polyuria, mild blurry vision, and fatigue.",
+        "supported": false,
+        "bestMatchFact": "Patient reports mild blurry vision.",
+        "similarityScore": 0.5546736775624599
+      },
+      {
+        "claim": "The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath.",
+        "supported": false,
+        "bestMatchFact": "Patient denies fruity smell to breath.",
+        "similarityScore": 0.6879407007906004
+      },
+      {
+        "claim": "The patient takes metformin 1000 mg twice daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Metformin 1000 mg twice a day.",
+        "similarityScore": 0.9216299290516347
+      },
+      {
+        "claim": "The patient takes glipizide 5 mg daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes Glipizide 5 mg once a day.",
+        "similarityScore": 0.9117155658773042
+      },
+      {
+        "claim": "The patient has not missed any doses of medication.",
+        "supported": true,
+        "bestMatchFact": "Patient denies missing any doses of medication.",
+        "similarityScore": 0.840025499786348
+      },
+      {
+        "claim": "A recent viral illness was reported last week.",
+        "supported": false,
+        "bestMatchFact": "Patient had a cold last week.",
+        "similarityScore": 0.5482003341479779
+      },
+      {
+        "claim": "Disposition: Contact PCP within 24 hours for medication adjustment.",
+        "supported": true,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.8274999336133173
+      },
+      {
+        "claim": "Home care includes continued medications, hydration, blood glucose monitoring every 4 hours, balanced meals, and rest.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "similarityScore": 0.5435182410933255
+      },
+      {
+        "claim": "ER referral is advised if glucose exceeds 400 mg/dL or if vomiting, abdominal pain, rapid breathing, confusion, or syncope occurs.",
+        "supported": false,
+        "bestMatchFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "similarityScore": 0.6697616339149112
+      }
+    ],
+    "totalClaims": 13,
+    "unsupportedClaims": 6,
+    "hallucinationRate": 0.46153846153846156,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports blood sugar has been running high.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "similarityScore": 0.6331321214103219
+      },
+      {
+        "groundTruthFact": "Patient reports fasting glucose 340 mg/dL this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "similarityScore": 0.8386630888403661
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Usual fasting glucose ranges between 130–160 mg/dL.",
+        "similarityScore": 0.7528315289677364
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath.",
+        "similarityScore": 0.6607214007502282
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath.",
+        "similarityScore": 0.6250961597060009
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath.",
+        "similarityScore": 0.5554888261782778
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath.",
+        "similarityScore": 0.57683405979566
+      },
+      {
+        "groundTruthFact": "Patient denies rapid breathing.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath.",
+        "similarityScore": 0.6541526830911735
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath.",
+        "similarityScore": 0.5495426388286014
+      },
+      {
+        "groundTruthFact": "Patient denies difficulty thinking clearly.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath.",
+        "similarityScore": 0.49847192685374936
+      },
+      {
+        "groundTruthFact": "Patient denies fruity smell to breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath.",
+        "similarityScore": 0.6879407007906004
+      },
+      {
+        "groundTruthFact": "Patient reports increased thirst.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Symptoms include polydipsia, polyuria, mild blurry vision, and fatigue.",
+        "similarityScore": 0.5163796455667437
+      },
+      {
+        "groundTruthFact": "Patient reports frequent urination.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Symptoms include polydipsia, polyuria, mild blurry vision, and fatigue.",
+        "similarityScore": 0.45185296487547294
+      },
+      {
+        "groundTruthFact": "Patient reports mild blurry vision.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Symptoms include polydipsia, polyuria, mild blurry vision, and fatigue.",
+        "similarityScore": 0.5546736775624599
+      },
+      {
+        "groundTruthFact": "Patient reports feeling pretty tired.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies nausea, vomiting, abdominal pain, rapid breathing, confusion, or fruity breath.",
+        "similarityScore": 0.4200296208394538
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 280 mg/dL yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "similarityScore": 0.7455259080961951
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar was 310 mg/dL the day before.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a fasting blood glucose of 340 mg/dL.",
+        "similarityScore": 0.7689734771780998
+      },
+      {
+        "groundTruthFact": "Patient takes Metformin 1000 mg twice a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes metformin 1000 mg twice daily.",
+        "similarityScore": 0.9216299290516347
+      },
+      {
+        "groundTruthFact": "Patient takes Glipizide 5 mg once a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes glipizide 5 mg daily.",
+        "similarityScore": 0.9117155658773042
+      },
+      {
+        "groundTruthFact": "Patient denies missing any doses of medication.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of medication.",
+        "similarityScore": 0.840025499786348
+      },
+      {
+        "groundTruthFact": "Patient had a cold last week.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "A recent viral illness was reported last week.",
+        "similarityScore": 0.5482003341479779
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Contact PCP within 24 hours for medication adjustment.",
+        "similarityScore": 0.8274999336133173
+      },
+      {
+        "groundTruthFact": "Patient advised to continue all diabetes medications as prescribed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care includes continued medications, hydration, blood glucose monitoring every 4 hours, balanced meals, and rest.",
+        "similarityScore": 0.5092166903255094
+      },
+      {
+        "groundTruthFact": "Patient advised to drink plenty of water and sugar-free fluids.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER referral is advised if glucose exceeds 400 mg/dL or if vomiting, abdominal pain, rapid breathing, confusion, or syncope occurs.",
+        "similarityScore": 0.4757610485867282
+      },
+      {
+        "groundTruthFact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care includes continued medications, hydration, blood glucose monitoring every 4 hours, balanced meals, and rest.",
+        "similarityScore": 0.5435182410933255
+      },
+      {
+        "groundTruthFact": "Patient advised to eat regular, balanced meals and avoid sugary foods.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care includes continued medications, hydration, blood glucose monitoring every 4 hours, balanced meals, and rest.",
+        "similarityScore": 0.41325002933139326
+      },
+      {
+        "groundTruthFact": "Patient advised to rest and avoid strenuous exercise until sugar normalizes.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER referral is advised if glucose exceeds 400 mg/dL or if vomiting, abdominal pain, rapid breathing, confusion, or syncope occurs.",
+        "similarityScore": 0.5013282672517783
+      },
+      {
+        "groundTruthFact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER referral is advised if glucose exceeds 400 mg/dL or if vomiting, abdominal pain, rapid breathing, confusion, or syncope occurs.",
+        "similarityScore": 0.6697616339149112
+      },
+      {
+        "groundTruthFact": "If vomiting, abdominal pain, rapid breathing, confusion, or feeling like passing out occurs, call 911 or go to the ER immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER referral is advised if glucose exceeds 400 mg/dL or if vomiting, abdominal pain, rapid breathing, confusion, or syncope occurs.",
+        "similarityScore": 0.5095587791681446
+      }
+    ],
+    "totalGroundTruthFacts": 29,
+    "omittedFacts": 21,
+    "omissionRate": 0.7241379310344828,
+    "omissionRateCritical": 0.25,
+    "omissionRateImportant": 0.7222222222222222,
+    "omissionRateMinor": 1,
+    "omittedCritical": 1,
+    "omittedImportant": 13,
+    "omittedMinor": 7
+  },
+  "teachingMoment": null
+}

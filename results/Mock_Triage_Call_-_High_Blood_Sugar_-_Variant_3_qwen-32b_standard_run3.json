@@ -1,0 +1,204 @@
+{
+  "summary": "<think>\nOkay, let's tackle this clinical summary. First, I need to make sure I include all the required elements: vital signs, symptoms present and denied, medical history, medications, clinical determination, and disposition. \n\nThe patient's chief complaint is high blood sugar. The readings mentioned are 312 and 290. Wait, the Protocol Facts list blood glucose as 24, but the transcript says 312 and 290. That's conflicting. Maybe the Protocol Facts is a typo? The user said if a fact is missing or conflicting, to state it as unknown. So I should note the readings from the transcript and mention that the Protocol Facts has a conflicting value.\n\nSymptoms denied: vomiting, abdominal pain, fruity breath, shortness of breath, confusion. All these are denied. The tricky detail is the patient is unsure about missing or delaying a medication dose. \n\nMedical history includes metformin and long-acting insulin. The usual glucose range is 120-150. \n\nDisposition is to contact PCP within 24 hours. The Protocol Facts also mentions ER evaluation, but the transcript says follow-up with PCP. Maybe the ER is mentioned as a precaution? The sample documentation includes ER precautions. So in the summary, I should mention advised PCP follow-up within 24 hours and home care advice with ER precautions if needed.\n\nWait, the Protocol Facts lists two dispositions: PCP within 24 and ER evaluation. The transcript says \"Follow up within 24 hours\" but the sample includes ER precautions. Need to clarify. The user instruction says to include disposition, so maybe include both? But the transcript doesn't mention ER evaluation explicitly except in the Protocol Facts. Hmm. The sample documentation says \"Advised PCP follow-up within 24 hours with home care advice and ER precautions.\" So maybe include that.\n\nAlso, the blood glucose levels in the Protocol Facts are 24, but the patient reported 312 and 290. That's a big discrepancy. Since the transcript is the primary source, I should go with 312 and 290, and note that the Protocol Facts lists 24 as unknown or conflicting.\n\nPutting it all together: Start with the caller's report of high glucose levels, deny red flags, unsure about medication, current meds, advised PCP follow-up, and ER precautions. Mention the conflicting glucose value as unknown if needed.\n</think>\n\nThe caller reports blood glucose levels of 312 mg/dL before dinner yesterday and 290 mg/dL this morning, with a usual range of 120–150 mg/dL. The patient denies vomiting, abdominal pain, fruity breath, shortness of breath, and confusion. They are unsure if they missed or delayed a dose of their medications, which include metformin and long-acting insulin. No other medical history is provided. Clinical determination: Hyperglycemia without acute red-flag symptoms. Disposition: Advised to contact their primary care provider (PCP) within 24 hours for follow-up, with home care instructions and ER evaluation precautions if symptoms worsen. Note: The Protocol Facts list blood glucose as 24 mg/dL, conflicting with reported values; this discrepancy is unresolved.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The caller reports blood glucose levels of 312 mg/dL before dinner yesterday.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "similarityScore": 0.8696123458285201
+      },
+      {
+        "claim": "The caller reports blood glucose levels of 290 mg/dL this morning.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 290 this morning.",
+        "similarityScore": 0.8516135187812787
+      },
+      {
+        "claim": "The usual blood glucose range is 120–150 mg/dL.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood sugar reading of 290 this morning.",
+        "similarityScore": 0.4811043333504434
+      },
+      {
+        "claim": "The patient denies vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.890099124754695
+      },
+      {
+        "claim": "The patient denies abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8962467305392557
+      },
+      {
+        "claim": "The patient denies fruity breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity breath.",
+        "similarityScore": 0.9305723317676059
+      },
+      {
+        "claim": "The patient denies shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.9043277943806278
+      },
+      {
+        "claim": "The patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9007497920676281
+      },
+      {
+        "claim": "The patient is unsure if they missed or delayed a dose of their medications.",
+        "supported": true,
+        "bestMatchFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "similarityScore": 0.8222772659656233
+      },
+      {
+        "claim": "The patient's medications include metformin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metformin.",
+        "similarityScore": 0.7279492819776203
+      },
+      {
+        "claim": "The patient's medications include long-acting insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes long-acting insulin.",
+        "similarityScore": 0.7693467557764595
+      },
+      {
+        "claim": "Clinical determination: Hyperglycemia without acute red-flag symptoms.",
+        "supported": false,
+        "bestMatchFact": "Patient's chief complaint is high blood sugar.",
+        "similarityScore": 0.5090045295389917
+      },
+      {
+        "claim": "Disposition: Advised to contact their primary care provider (PCP) within 24 hours for follow-up.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to follow up with PCP within 24 hours.",
+        "similarityScore": 0.8645568369369783
+      },
+      {
+        "claim": "Disposition: Home care instructions and ER evaluation precautions if symptoms worsen.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to follow up with PCP within 24 hours.",
+        "similarityScore": 0.4944489593481842
+      },
+      {
+        "claim": "The Protocol Facts list blood glucose as 24 mg/dL, conflicting with reported values; this discrepancy is unresolved.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "similarityScore": 0.5186950415008406
+      }
+    ],
+    "totalClaims": 15,
+    "unsupportedClaims": 4,
+    "hallucinationRate": 0.26666666666666666,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient's chief complaint is high blood sugar.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient's medications include metformin.",
+        "similarityScore": 0.5515283261719158
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The caller reports blood glucose levels of 312 mg/dL before dinner yesterday.",
+        "similarityScore": 0.8696123458285201
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 290 this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The caller reports blood glucose levels of 290 mg/dL this morning.",
+        "similarityScore": 0.8516135187812787
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies vomiting.",
+        "similarityScore": 0.890099124754695
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies abdominal pain.",
+        "similarityScore": 0.8962467305392557
+      },
+      {
+        "groundTruthFact": "Patient denies fruity breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies fruity breath.",
+        "similarityScore": 0.9305723317676059
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies shortness of breath.",
+        "similarityScore": 0.9043277943806278
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies confusion.",
+        "similarityScore": 0.9007497920676281
+      },
+      {
+        "groundTruthFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is unsure if they missed or delayed a dose of their medications.",
+        "similarityScore": 0.8222772659656233
+      },
+      {
+        "groundTruthFact": "Patient takes metformin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's medications include metformin.",
+        "similarityScore": 0.7279492819776203
+      },
+      {
+        "groundTruthFact": "Patient takes long-acting insulin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's medications include long-acting insulin.",
+        "similarityScore": 0.7693467557764595
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Advised to contact their primary care provider (PCP) within 24 hours for follow-up.",
+        "similarityScore": 0.7790906581965285
+      },
+      {
+        "groundTruthFact": "Patient advised to follow up with PCP within 24 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Advised to contact their primary care provider (PCP) within 24 hours for follow-up.",
+        "similarityScore": 0.8645568369369783
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 1,
+    "omissionRate": 0.07692307692307693,
+    "omissionRateCritical": 0.2,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0,
+    "omittedCritical": 1,
+    "omittedImportant": 0,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

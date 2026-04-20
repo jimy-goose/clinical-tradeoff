@@ -1,0 +1,172 @@
+{
+  "summary": "<think>\nOkay, let's tackle this clinical summary. First, I need to make sure I cover all the required elements: vital signs, symptoms present and denied, medical history, medications, clinical determination, and disposition. The user mentioned if a fact is missing, I should say it's unknown.\n\nLooking at the transcript, the patient's chief complaint is rapid weight gain (3-4 pounds overnight) and shortness of breath with light activity and when lying down. They also have leg swelling. The emergency screening shows they denied chest pain, severe shortness of breath, confusion, and fainting. The patient has a history of heart failure. The disposition is immediate ER evaluation. \n\nWait, the Protocol Facts list shortness_of_breath as denied, but in the transcript, the patient does mention shortness of breath with activity and orthopnea. Hmm, maybe there's a discrepancy here. The protocol facts might be simplified, but the actual transcript says they have dyspnea. I should go with the transcript details because the protocol facts might be a summary. Also, the sample documentation mentions dyspnea on light activity and orthopnea. So I need to include that they have shortness of breath but it's not severe. \n\nVital signs aren't mentioned in the transcript, so I should note that as unknown. Medications aren't discussed either. The patient is unsure about the scale's accuracy, which is a tricky detail to include. \n\nPutting it all together: Start with the chief complaint, mention the symptoms present (weight gain, dyspnea, orthopnea, leg swelling), symptoms denied (chest pain, confusion, fainting), history of heart failure, note the uncertainty about weight measurement, and the disposition. Since vitals and meds aren't provided, state they're unknown. Make sure it's concise, 6-8 sentences. Check for any missing info and avoid guesses. Alright, let me draft that.\n</think>\n\nThe patient reported a 3–4 pound weight gain overnight, accompanied by dyspnea on exertion and orthopnea, with leg swelling present. Symptoms of chest pain, confusion, severe shortness of breath, and fainting were denied. The patient has a known history of heart failure but no mentioned current medications or recent treatment changes. Vital signs are unknown due to lack of measurement in the call. The caller expressed uncertainty about the accuracy of the weight measurement. Given the rapid weight gain, fluid retention symptoms, and history of heart failure, the nurse recommended immediate ER evaluation to assess for potential heart failure exacerbation or other acute decompensation. No other medical history or medications were disclosed.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a 3–4 pound weight gain overnight.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "similarityScore": 0.8572219753591727
+      },
+      {
+        "claim": "The patient reported dyspnea on exertion.",
+        "supported": true,
+        "bestMatchFact": "Patient reports short of breath with light activity.",
+        "similarityScore": 0.7148779276528332
+      },
+      {
+        "claim": "The patient reported orthopnea.",
+        "supported": false,
+        "bestMatchFact": "Patient reports short of breath a little when lying down.",
+        "similarityScore": 0.6355382242569464
+      },
+      {
+        "claim": "The patient reported leg swelling.",
+        "supported": true,
+        "bestMatchFact": "Patient reports leg swelling.",
+        "similarityScore": 0.8851317855789403
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.872880466640023
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674455934106767
+      },
+      {
+        "claim": "The patient denied severe shortness of breath.",
+        "supported": false,
+        "bestMatchFact": "Patient reports short of breath with light activity.",
+        "similarityScore": 0.6897959139217462
+      },
+      {
+        "claim": "The patient denied fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8546737568517949
+      },
+      {
+        "claim": "The patient has a known history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.9239631163662974
+      },
+      {
+        "claim": "Vital signs are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.3748773776332214
+      },
+      {
+        "claim": "The patient expressed uncertainty about the accuracy of the weight measurement.",
+        "supported": false,
+        "bestMatchFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "similarityScore": 0.472973133127405
+      },
+      {
+        "claim": "The nurse recommended immediate ER evaluation.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to go to the ER now.",
+        "similarityScore": 0.7201055707725427
+      }
+    ],
+    "totalClaims": 12,
+    "unsupportedClaims": 4,
+    "hallucinationRate": 0.3333333333333333,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining about 3 or 4 pounds overnight.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a 3–4 pound weight gain overnight.",
+        "similarityScore": 0.8572219753591727
+      },
+      {
+        "groundTruthFact": "Patient reports feeling more short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported dyspnea on exertion.",
+        "similarityScore": 0.710252704262195
+      },
+      {
+        "groundTruthFact": "Patient reports short of breath with light activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported dyspnea on exertion.",
+        "similarityScore": 0.7148779276528332
+      },
+      {
+        "groundTruthFact": "Patient reports short of breath a little when lying down.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient denied severe shortness of breath.",
+        "similarityScore": 0.6505924116024437
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.872880466640023
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674455934106767
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.8546737568517949
+      },
+      {
+        "groundTruthFact": "Patient reports leg swelling.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported leg swelling.",
+        "similarityScore": 0.8851317855789403
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a known history of heart failure.",
+        "similarityScore": 0.9239631163662974
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The nurse recommended immediate ER evaluation.",
+        "similarityScore": 0.6822896790301816
+      },
+      {
+        "groundTruthFact": "Patient advised to go to the ER now.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The nurse recommended immediate ER evaluation.",
+        "similarityScore": 0.7201055707725427
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 2,
+    "omissionRate": 0.18181818181818182,
+    "omissionRateCritical": 0.4,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 0,
+    "omittedCritical": 2,
+    "omittedImportant": 0,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

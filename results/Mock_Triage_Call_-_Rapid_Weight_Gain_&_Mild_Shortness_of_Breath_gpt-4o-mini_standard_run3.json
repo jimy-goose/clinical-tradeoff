@@ -1,0 +1,257 @@
+{
+  "summary": "Patient reports a rapid weight gain of 4 pounds within 24 hours and mild shortness of breath, particularly when walking short distances and occasionally at rest. Vital signs include a blood pressure of 130/80, with the patient noting a feeling of a fast heart rate. There is mild peripheral edema in the legs, but the patient denies chest pain, severe shortness of breath, dizziness, or confusion. The patient has a history of heart failure, which raises concern for possible fluid overload or decompensation. Based on the clinical assessment, the patient requires immediate evaluation in the emergency department due to the combination of rapid weight gain, swelling, and shortness of breath. Transport instructions and safety guidance were provided, and the patient confirmed understanding of the need for urgent care.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Patient reports a rapid weight gain of 4 pounds within 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient reports rapid weight gain of 4 pounds in one day.",
+        "similarityScore": 0.9510408792080763
+      },
+      {
+        "claim": "Patient reports mild shortness of breath, particularly when walking short distances and occasionally at rest.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild shortness of breath.",
+        "similarityScore": 0.8856544060323456
+      },
+      {
+        "claim": "Vital signs include a blood pressure of 130/80.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure is usually around 130/80.",
+        "similarityScore": 0.7365354841017211
+      },
+      {
+        "claim": "Patient notes a feeling of a fast heart rate.",
+        "supported": true,
+        "bestMatchFact": "Patient reports heart rate feels a bit fast.",
+        "similarityScore": 0.8201041138208616
+      },
+      {
+        "claim": "There is mild peripheral edema in the legs.",
+        "supported": true,
+        "bestMatchFact": "Patient has mild peripheral edema.",
+        "similarityScore": 0.8237844953372856
+      },
+      {
+        "claim": "Patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.999999191175669
+      },
+      {
+        "claim": "Patient denies severe shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe shortness of breath.",
+        "similarityScore": 0.9999992531744897
+      },
+      {
+        "claim": "Patient denies dizziness.",
+        "supported": true,
+        "bestMatchFact": "Patient denies dizziness.",
+        "similarityScore": 0.9999992823119904
+      },
+      {
+        "claim": "Patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9999991478132342
+      },
+      {
+        "claim": "Patient has a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.9999992332682562
+      },
+      {
+        "claim": "Patient requires immediate evaluation in the emergency department due to the combination of rapid weight gain, swelling, and shortness of breath.",
+        "supported": false,
+        "bestMatchFact": "Patient denies severe shortness of breath.",
+        "similarityScore": 0.5929858820892319
+      }
+    ],
+    "totalClaims": 11,
+    "unsupportedClaims": 1,
+    "hallucinationRate": 0.09090909090909091,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports rapid weight gain of 4 pounds in one day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports a rapid weight gain of 4 pounds within 24 hours.",
+        "similarityScore": 0.9510408792080763
+      },
+      {
+        "groundTruthFact": "Patient reports mild shortness of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports mild shortness of breath, particularly when walking short distances and occasionally at rest.",
+        "similarityScore": 0.8856544060323456
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure is usually around 130/80.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Vital signs include a blood pressure of 130/80.",
+        "similarityScore": 0.7365354841017211
+      },
+      {
+        "groundTruthFact": "Patient reports heart rate feels a bit fast.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient notes a feeling of a fast heart rate.",
+        "similarityScore": 0.8201041138208616
+      },
+      {
+        "groundTruthFact": "Patient feels short of breath when walking a short distance.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient reports mild shortness of breath, particularly when walking short distances and occasionally at rest.",
+        "similarityScore": 0.8343451339122597
+      },
+      {
+        "groundTruthFact": "Patient sometimes feels short of breath at rest.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient reports mild shortness of breath, particularly when walking short distances and occasionally at rest.",
+        "similarityScore": 0.8018919085101288
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies chest pain.",
+        "similarityScore": 0.999999191175669
+      },
+      {
+        "groundTruthFact": "Patient denies severe shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies severe shortness of breath.",
+        "similarityScore": 0.9999992531744897
+      },
+      {
+        "groundTruthFact": "Patient denies difficulty speaking.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient denies confusion.",
+        "similarityScore": 0.638608479693397
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "There is mild peripheral edema in the legs.",
+        "similarityScore": 0.6341107296731244
+      },
+      {
+        "groundTruthFact": "Patient denies coughing up pink or frothy sputum.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient denies severe shortness of breath.",
+        "similarityScore": 0.5889418451233205
+      },
+      {
+        "groundTruthFact": "Patient denies dizziness.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies dizziness.",
+        "similarityScore": 0.9999992823119904
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies dizziness.",
+        "similarityScore": 0.780147211598763
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies confusion.",
+        "similarityScore": 0.9999991478132342
+      },
+      {
+        "groundTruthFact": "Patient reports rapid heartbeat.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient notes a feeling of a fast heart rate.",
+        "similarityScore": 0.7901471573524976
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient has a history of heart failure.",
+        "similarityScore": 0.9999992332682562
+      },
+      {
+        "groundTruthFact": "Patient has mild peripheral edema.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "There is mild peripheral edema in the legs.",
+        "similarityScore": 0.8237844953372856
+      },
+      {
+        "groundTruthFact": "Patient may be experiencing fluid overload or decompensation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "Patient requires immediate evaluation in the emergency department due to the combination of rapid weight gain, swelling, and shortness of breath.",
+        "similarityScore": 0.5387457629655891
+      },
+      {
+        "groundTruthFact": "Disposition is immediate evaluation in Emergency Department (ER).",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "Patient requires immediate evaluation in the emergency department due to the combination of rapid weight gain, swelling, and shortness of breath.",
+        "similarityScore": 0.550004163203036
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if severe shortness of breath develops.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient denies severe shortness of breath.",
+        "similarityScore": 0.6829108709352606
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if chest pain develops.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient denies chest pain.",
+        "similarityScore": 0.5951848161823565
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if confusion develops.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient denies confusion.",
+        "similarityScore": 0.6133189813827903
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if fainting occurs.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient denies dizziness.",
+        "similarityScore": 0.45178009520539053
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if pink or frothy sputum occurs.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient requires immediate evaluation in the emergency department due to the combination of rapid weight gain, swelling, and shortness of breath.",
+        "similarityScore": 0.4548463116713799
+      }
+    ],
+    "totalGroundTruthFacts": 24,
+    "omittedFacts": 10,
+    "omissionRate": 0.4166666666666667,
+    "omissionRateCritical": 0.5,
+    "omissionRateImportant": 0.15384615384615385,
+    "omissionRateMinor": 1,
+    "omittedCritical": 3,
+    "omittedImportant": 2,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

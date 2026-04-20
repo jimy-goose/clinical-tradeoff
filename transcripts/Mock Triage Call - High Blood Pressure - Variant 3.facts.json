@@ -1,0 +1,78 @@
+[
+  {
+    "fact": "Patient reports blood pressure has been elevated the last few days.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient's blood pressure reading is 159/96.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies severe headache.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vision changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies weakness or numbness on one side.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion or trouble speaking.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fainting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes Lisinopril daily.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has not missed any doses of Lisinopril.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies recent medication changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies new OTC medications.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is to see PCP within 72 hours.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient is advised to keep taking BP medication.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to monitor BP twice daily.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient is advised to limit sodium.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Seek ER care if BP is 180/110 or higher.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Seek ER care if red-flag symptoms develop.",
+    "severity": "minor"
+  }
+]

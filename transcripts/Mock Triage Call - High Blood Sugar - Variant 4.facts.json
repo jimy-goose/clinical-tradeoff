@@ -1,0 +1,118 @@
+[
+  {
+    "fact": "Patient reports blood sugar has been running high.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports fasting glucose 340 mg/dL this morning.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports blood sugar usually runs 130 to 160 mg/dL fasting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies nausea.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vomiting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies abdominal pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies rapid breathing.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies difficulty thinking clearly.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fruity smell to breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports increased thirst.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports frequent urination.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports mild blurry vision.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports feeling pretty tired.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports blood sugar was 280 mg/dL yesterday.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports blood sugar was 310 mg/dL the day before.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes Metformin 1000 mg twice a day.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient takes Glipizide 5 mg once a day.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies missing any doses of medication.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient had a cold last week.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is to contact PCP within 24 hours.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient advised to continue all diabetes medications as prescribed.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised to drink plenty of water and sugar-free fluids.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised to check blood sugar every 4 hours and keep a log.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised to eat regular, balanced meals and avoid sugary foods.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised to rest and avoid strenuous exercise until sugar normalizes.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If blood sugar goes above 400, call 911 or go to the ER immediately.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If vomiting, abdominal pain, rapid breathing, confusion, or feeling like passing out occurs, call 911 or go to the ER immediately.",
+    "severity": "minor"
+  }
+]

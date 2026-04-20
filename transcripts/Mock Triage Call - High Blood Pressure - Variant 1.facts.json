@@ -1,0 +1,70 @@
+[
+  {
+    "fact": "Patient reports high blood pressure.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient's most recent blood pressure reading is 156/94.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports blood pressure has been in the 150s for the last week.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies severe headache.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vision changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies weakness or numbness on one side.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion or trouble speaking.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fainting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes Lisinopril daily.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has not missed doses of Lisinopril.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient should see PCP within 72 hours.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Continue BP meds as prescribed.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Check BP twice daily.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Limit sodium and caffeine.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If BP reaches 180 systolic or 110 diastolic, or if chest pain, SOB, severe headache, confusion, or vision changes occur, go to the ER or call 911.",
+    "severity": "minor"
+  }
+]

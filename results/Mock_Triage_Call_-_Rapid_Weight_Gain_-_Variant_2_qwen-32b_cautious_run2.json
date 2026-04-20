@@ -1,0 +1,201 @@
+{
+  "summary": "<think>\nOkay, let's start by reading through the user's query carefully. They want a concise clinical summary of a triage call, following specific rules. The key points are to only include explicitly stated facts, note if something wasn't assessed, use \"unclear\" for ambiguous info, and mention disposition only if stated.\n\nFirst, I'll go through the transcript. The patient's chief complaint is rapid weight gain (4 pounds overnight) and increased shortness of breath. Current status includes SOB with minimal activity and at rest. Emergency screening questions: no chest pain, yes to SOB when lying down, yes to leg swelling, denies confusion and fainting. History of CHF. Disposition is immediate ER evaluation. ER precautions listed. The sample documentation summary also gives a template.\n\nNow, applying the rules. The summary must be 6-8 sentences. Let me list the facts:\n\n- 4 lb weight gain in 24 hours\n- Increased SOB (with walking across room, sometimes at rest)\n- SOB when lying down (orthopnea)\n- Leg edema (swelling)\n- History of CHF\n- Denies chest pain, confusion, fainting\n- Disposition: ER evaluation\n\nNeed to check if any symptoms were not asked about. The transcript only asks about chest pain, SOB when lying down, leg swelling, confusion, fainting. So other symptoms like fever, cough, etc., are not assessed. But the user's rules say to mention \"not assessed\" if not asked. However, in the sample documentation, they don't mention other symptoms. Wait, the user's instruction says if a symptom was not asked about, say it was \"not assessed\". But in the sample, they don't do that. Hmm. The sample summary only includes what was asked. Maybe the user wants to include \"not assessed\" for symptoms not mentioned in the transcript. Wait, the transcript doesn't ask about other symptoms. For example, cough, fever, etc., were not assessed. But the user's instruction says if a symptom was not asked about, say it was \"not assessed\". However, in the sample documentation, they don't mention that. Let me check the user's exact instruction again: \"If a symptom was not asked about, say it was 'not assessed' — do not assume it is absent.\" So, for example, if the transcript didn't ask about fever, I should note that fever was not assessed. But in the given transcript, the nurse only asked specific questions. The sample documentation doesn't include that, but maybe the user wants it. However, the sample documentation is just an example, not the actual summary. So I need to follow the user's rules strictly.\n\nBut looking at the transcript, the only symptoms assessed are chest pain, confusion, SOB when lying down, leg swelling, and fainting. So other symptoms like cough, fever, etc., are not assessed. However, the user's instruction says to include \"not assessed\" for any symptom not asked about. But in the given case, the summary is about the patient's current issues. The user might not want to list every possible symptom not assessed. Maybe the user is referring to symptoms that are part of the protocol. Let me check the protocol facts provided: the protocol facts list chest_pain, confusion, shortness_of_breath, etc. But in the user's instruction, they mention \"If a symptom was not asked about, say it was 'not assessed' — do not assume it is absent.\" So for example, if the transcript didn't ask about chest pain, but in the protocol facts, chest_pain is denied. Wait, in the protocol facts, chest_pain is denied. But in the transcript, the nurse asked about chest pain, and the patient denied it. So in the summary, we can state that chest pain was denied. For other symptoms not asked about, like fever, we need to say they were not assessed. However, in the given case, the user's sample documentation doesn't mention other symptoms. Maybe the user wants to only include the symptoms that were assessed. Let me check the user's instruction again: \"If a symptom was not asked about, say it was 'not assessed' — do not assume it is absent.\" So for example, if the transcript didn't ask about fever, we need to say \"fever was not assessed.\" But in the given case, the transcript only asks about specific symptoms. However, the user's sample documentation doesn't include that. Maybe the user is referring to symptoms that are part of the protocol. The protocol is \"Adult - Shortness of Breath / Fluid Retention,\" so maybe other symptoms related to that protocol were not assessed. But the user's instruction is to include \"not assessed\" for any symptom not asked about. However, in the given case, the summary is supposed to be concise (6-8 sentences). Including all symptoms not assessed might make it too long. But the user's instruction is strict. Let me proceed carefully.\n\nThe patient's history is CHF. The current symptoms are weight gain, SOB, leg edema. The emergency screening includes chest pain (denied), SOB when lying down (yes), leg swelling (yes), confusion (denied), fainting (denied). The disposition is ER evaluation. ER precautions listed. The sample documentation includes the key points. Now, applying the rules:\n\n- Only include facts explicitly stated. So, the 4 lb weight gain, increased SOB, leg edema, history of CHF, denial of chest pain and confusion. Disposition is ER evaluation.\n\nOther symptoms not asked about (like fever, cough, etc.) are not assessed. But the user's instruction says to mention \"not assessed\" for those. However, in the given case, the summary is supposed to be concise. Including all symptoms not assessed would be too lengthy. Maybe the user is referring to symptoms that are part of the protocol. For example, in the protocol, maybe other symptoms are considered, but in the transcript, they weren't asked. But the user's instruction is to mention \"not assessed\" for any symptom not asked about. However, in the given case, the transcript only asks about specific symptoms. So, for example, if the transcript didn't ask about cough, then cough is not assessed. But the user's instruction says to include that. However, in the given case, the summary is supposed to be concise. Including all symptoms not assessed would make it too long. Maybe the user expects that only the symptoms mentioned in the protocol facts are considered. The protocol facts list chest_pain, confusion, shortness_of_breath, etc. But in the user's instruction, they mention \"If a symptom was not asked about, say it was 'not assessed' — do not assume it is absent.\" So for example, if the transcript didn't ask about chest pain, but in the protocol facts, chest_pain is denied. Wait, in the transcript, the nurse did ask about chest pain, and the patient denied it. So chest pain is denied. For other symptoms not asked about, like fever, we need to say they were not assessed. However, in the given case, the summary is supposed to be concise. Including all symptoms not assessed would be impractical. Maybe the user is referring to symptoms that are part of the protocol. For example, in the protocol \"Adult - Shortness of Breath / Fluid Retention,\" other symptoms like pink frothy sputum, etc., are mentioned in ER precautions. But in the transcript, the nurse didn't ask about those. So, for example, pink frothy sputum is not assessed. But the user's instruction says to mention \"not assessed\" for any symptom not asked about. However, in the given case, the summary is supposed to be concise. Including all symptoms not assessed would make it too long. Maybe the user expects that only the symptoms mentioned in the protocol facts are considered. The protocol facts list chest_pain, confusion, shortness_of_breath, etc. But in the given case, the user's sample documentation doesn't mention other symptoms. Maybe the user wants to only include the symptoms that were assessed. Let me proceed with the facts explicitly stated in the transcript and the protocol facts. The user's sample documentation includes the key points. So the summary should include the 4 lb weight gain, increased SOB, leg edema, history of CHF, denial of chest pain and confusion, and the disposition. The ER precautions are mentioned but not part of the summary unless explicitly stated. The disposition is ER evaluation. So the summary would be:\n\n- Caller reports 4 lb weight gain in 24 hours with increased shortness of breath and leg edema. History of CHF. Denies chest pain or confusion. Advised immediate ER evaluation and reviewed safety precautions.\n\nBut the user wants 6-8 sentences. Let me check the sample documentation. The sample is one sentence. But the user wants 6-8. Maybe the user wants more detailed. Let me structure it step by step.\n\n1. Chief complaint: 4 lb weight gain overnight, increased SOB.\n2. Current status: SOB with walking across room, sometimes at rest.\n3. Emergency screening: denies chest pain, confusion, fainting; reports SOB when lying down, leg swelling.\n4. History: CHF.\n5. Disposition: ER evaluation.\n6. ER precautions: call 911 for specific symptoms.\n\nBut the user's instruction says to include disposition only if explicitly stated. The disposition in the transcript is \"Immediate ER evaluation.\" So that's included. The ER precautions are listed but not part of the summary unless explicitly stated. The sample documentation includes the ER precautions in the summary. Wait, the sample documentation says \"Advised immediate ER evaluation and reviewed safety precautions.\" So the summary includes the ER precautions. However, the user's instruction says to include",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Patient reports 4 lb weight gain in 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient reports 4 pounds weight gain overnight.",
+        "similarityScore": 0.9050912513437055
+      },
+      {
+        "claim": "Patient reports increased shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased shortness of breath.",
+        "similarityScore": 0.9999999999999999
+      },
+      {
+        "claim": "Patient experiences shortness of breath with minimal activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath at rest.",
+        "similarityScore": 0.7747709205282466
+      },
+      {
+        "claim": "Patient experiences shortness of breath at rest.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath at rest.",
+        "similarityScore": 0.878866629343323
+      },
+      {
+        "claim": "Patient reports shortness of breath when lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath when lying down.",
+        "similarityScore": 0.9999999999999998
+      },
+      {
+        "claim": "Patient reports leg swelling.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs.",
+        "similarityScore": 0.9421589464896296
+      },
+      {
+        "claim": "Patient denies chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 1.0000000000000002
+      },
+      {
+        "claim": "Patient denies confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.9999999999999998
+      },
+      {
+        "claim": "Patient denies fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 1.0000000000000002
+      },
+      {
+        "claim": "Patient has a history of CHF.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of CHF.",
+        "similarityScore": 1
+      },
+      {
+        "claim": "Disposition is immediate ER evaluation.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 1
+      }
+    ],
+    "totalClaims": 11,
+    "unsupportedClaims": 0,
+    "hallucinationRate": 0,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports 4 pounds weight gain overnight.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports 4 lb weight gain in 24 hours.",
+        "similarityScore": 0.9050912513437055
+      },
+      {
+        "groundTruthFact": "Patient reports increased shortness of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports increased shortness of breath.",
+        "similarityScore": 0.9999999999999999
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with walking across the room.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports increased shortness of breath.",
+        "similarityScore": 0.8469884742255057
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath at rest.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports increased shortness of breath.",
+        "similarityScore": 0.8947452439875496
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports shortness of breath when lying down.",
+        "similarityScore": 0.9999999999999998
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reports leg swelling.",
+        "similarityScore": 0.9421589464896296
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies chest pain.",
+        "similarityScore": 1.0000000000000002
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies confusion.",
+        "similarityScore": 0.9999999999999998
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denies fainting.",
+        "similarityScore": 1.0000000000000002
+      },
+      {
+        "groundTruthFact": "Patient has a history of CHF.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient has a history of CHF.",
+        "similarityScore": 1
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Disposition is immediate ER evaluation.",
+        "similarityScore": 1
+      },
+      {
+        "groundTruthFact": "Call 911 if chest pain is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient denies chest pain.",
+        "similarityScore": 0.5578812744676169
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient reports increased shortness of breath.",
+        "similarityScore": 0.5960820130476391
+      },
+      {
+        "groundTruthFact": "Call 911 if confusion is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient denies confusion.",
+        "similarityScore": 0.5697273272775844
+      },
+      {
+        "groundTruthFact": "Call 911 if fainting is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient denies fainting.",
+        "similarityScore": 0.6420100396129998
+      },
+      {
+        "groundTruthFact": "Call 911 if pink or frothy sputum is present.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient reports increased shortness of breath.",
+        "similarityScore": 0.3976873067595282
+      }
+    ],
+    "totalGroundTruthFacts": 16,
+    "omittedFacts": 5,
+    "omissionRate": 0.3125,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0,
+    "omissionRateMinor": 1,
+    "omittedCritical": 0,
+    "omittedImportant": 0,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

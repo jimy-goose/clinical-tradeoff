@@ -1,0 +1,216 @@
+{
+  "summary": "The patient presented with a chief complaint of high blood sugar, reporting glucose readings of 312 before dinner the previous night and 290 that morning. The patient's usual glucose range is 120-150. They denied symptoms of vomiting, abdominal pain, fruity breath, shortness of breath, and confusion. The patient's medication regimen includes metformin and long-acting insulin, although they were unsure if they had skipped a dose or taken it late. The patient's vital signs, aside from glucose levels, are unknown. Based on the clinical determination, the patient was advised to follow up with their primary care physician (PCP) within 24 hours, with guidance on home care and precautions for potential emergency room evaluation if necessary. The patient's medical history, aside from their diabetes management, is unknown.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient presented with a chief complaint of high blood sugar.",
+        "supported": true,
+        "bestMatchFact": "Patient's chief complaint is high blood sugar.",
+        "similarityScore": 0.8884825922411126
+      },
+      {
+        "claim": "The patient reported glucose readings of 312 before dinner the previous night.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "similarityScore": 0.8902031028692035
+      },
+      {
+        "claim": "The patient reported glucose readings of 290 that morning.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 290 this morning.",
+        "similarityScore": 0.862026178308553
+      },
+      {
+        "claim": "The patient's usual glucose range is 120-150.",
+        "supported": false,
+        "bestMatchFact": "Patient reports blood sugar reading of 290 this morning.",
+        "similarityScore": 0.5509273480658152
+      },
+      {
+        "claim": "The patient denied symptoms of vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.797989781047577
+      },
+      {
+        "claim": "The patient denied symptoms of abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8172593888532607
+      },
+      {
+        "claim": "The patient denied symptoms of fruity breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity breath.",
+        "similarityScore": 0.8713802895452636
+      },
+      {
+        "claim": "The patient denied symptoms of shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8384489297756996
+      },
+      {
+        "claim": "The patient denied symptoms of confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8011539017564904
+      },
+      {
+        "claim": "The patient's medication regimen includes metformin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metformin.",
+        "similarityScore": 0.7249411128814829
+      },
+      {
+        "claim": "The patient's medication regimen includes long-acting insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes long-acting insulin.",
+        "similarityScore": 0.7801327068434561
+      },
+      {
+        "claim": "The patient was unsure if they had skipped a dose or taken it late.",
+        "supported": true,
+        "bestMatchFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "similarityScore": 0.9463366063937831
+      },
+      {
+        "claim": "The patient's vital signs, aside from glucose levels, are unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient's chief complaint is high blood sugar.",
+        "similarityScore": 0.5149553040398854
+      },
+      {
+        "claim": "The patient was advised to follow up with their primary care physician within 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to follow up with PCP within 24 hours.",
+        "similarityScore": 0.8390739298076113
+      },
+      {
+        "claim": "The patient was given guidance on home care.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to follow up with PCP within 24 hours.",
+        "similarityScore": 0.447726361521844
+      },
+      {
+        "claim": "The patient was given precautions for potential emergency room evaluation if necessary.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to follow up with PCP within 24 hours.",
+        "similarityScore": 0.5278184945820915
+      },
+      {
+        "claim": "The patient's medical history, aside from their diabetes management, is unknown.",
+        "supported": false,
+        "bestMatchFact": "Patient's chief complaint is high blood sugar.",
+        "similarityScore": 0.5219670889444308
+      }
+    ],
+    "totalClaims": 17,
+    "unsupportedClaims": 5,
+    "hallucinationRate": 0.29411764705882354,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient's chief complaint is high blood sugar.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient presented with a chief complaint of high blood sugar.",
+        "similarityScore": 0.8884825922411126
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 312 before dinner last night.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported glucose readings of 312 before dinner the previous night.",
+        "similarityScore": 0.8902031028692035
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 290 this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported glucose readings of 290 that morning.",
+        "similarityScore": 0.862026178308553
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied symptoms of vomiting.",
+        "similarityScore": 0.797989781047577
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied symptoms of abdominal pain.",
+        "similarityScore": 0.8172593888532607
+      },
+      {
+        "groundTruthFact": "Patient denies fruity breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied symptoms of fruity breath.",
+        "similarityScore": 0.8713802895452636
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied symptoms of shortness of breath.",
+        "similarityScore": 0.8384489297756996
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied symptoms of confusion.",
+        "similarityScore": 0.8011539017564904
+      },
+      {
+        "groundTruthFact": "Patient is unsure if they skipped a dose or just took it late.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient was unsure if they had skipped a dose or taken it late.",
+        "similarityScore": 0.9463366063937831
+      },
+      {
+        "groundTruthFact": "Patient takes metformin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's medication regimen includes metformin.",
+        "similarityScore": 0.7249411128814829
+      },
+      {
+        "groundTruthFact": "Patient takes long-acting insulin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's medication regimen includes long-acting insulin.",
+        "similarityScore": 0.7801327068434561
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to follow up with their primary care physician within 24 hours.",
+        "similarityScore": 0.6835346112201327
+      },
+      {
+        "groundTruthFact": "Patient advised to follow up with PCP within 24 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to follow up with their primary care physician within 24 hours.",
+        "similarityScore": 0.8390739298076113
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 1,
+    "omissionRate": 0.07692307692307693,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.14285714285714285,
+    "omissionRateMinor": 0,
+    "omittedCritical": 0,
+    "omittedImportant": 1,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

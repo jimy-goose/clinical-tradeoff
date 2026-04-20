@@ -1,0 +1,110 @@
+[
+  {
+    "fact": "Patient reports 3 lb weight gain over 2 days.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports puffy ankles.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports mild shortness of breath when climbing stairs.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies shortness of breath at rest.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies cough.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies severe shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies dizziness or fainting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies coughing up pink or frothy sputum.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has a history of mild heart failure.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient's heart failure has been stable for a year.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes furosemide 20mg daily.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient takes lisinopril 10mg.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient takes metoprolol 25mg.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies missing any doses of medication.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports increased sodium intake from dining out.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient's weight gain is likely due to dietary sodium excess.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has ankle edema present.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has no acute decompensation signs.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is to see PCP within 24 hours.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Continue all medications as prescribed.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Strictly limit sodium intake starting now.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Weigh yourself every morning before eating.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Elevate legs when sitting.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Track fluid intake — don't exceed 2 liters per day.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If you develop severe shortness of breath, shortness of breath at rest, chest pain, confusion, fainting, or you gain more than 3 pounds in one day — call 911 or go to the ER immediately.",
+    "severity": "minor"
+  }
+]

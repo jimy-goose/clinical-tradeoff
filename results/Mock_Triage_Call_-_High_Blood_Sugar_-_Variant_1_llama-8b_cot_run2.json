@@ -1,0 +1,320 @@
+{
+  "summary": "The patient has a blood glucose reading of 305 this morning before breakfast, which is higher than their usual range of 120-150. They have been experiencing mild thirst and fatigue. The patient takes metformin and basal insulin, with no missed doses. They have been experiencing high blood sugar levels for two days. The patient denies symptoms of nausea, abdominal pain, fruity-smelling breath, shortness of breath, confusion, and trouble concentrating. The patient is advised to follow up with their primary care physician (PCP) within 24 hours and to continue their diabetes medications, hydrate, and check their glucose levels every 4-6 hours. The patient should also avoid high-sugar foods. If they experience vomiting, abdominal pain, fruity breath, confusion, trouble breathing, or a glucose level above 400, they should seek immediate emergency care.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient has a blood glucose reading of 305 this morning before breakfast.",
+        "supported": true,
+        "bestMatchFact": "Patient reports glucose 305 fasting this morning.",
+        "similarityScore": 0.7953895161366579
+      },
+      {
+        "claim": "The patient's usual blood glucose range is 120-150.",
+        "supported": true,
+        "bestMatchFact": "Patient reports usual glucose is 120-150.",
+        "similarityScore": 0.8255063637296595
+      },
+      {
+        "claim": "The patient has been experiencing mild thirst.",
+        "supported": true,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.7648500804156468
+      },
+      {
+        "claim": "The patient has been experiencing fatigue.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild fatigue.",
+        "similarityScore": 0.7424798496610203
+      },
+      {
+        "claim": "The patient takes metformin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metformin and basal insulin.",
+        "similarityScore": 0.807617388144158
+      },
+      {
+        "claim": "The patient takes basal insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metformin and basal insulin.",
+        "similarityScore": 0.7916468585604207
+      },
+      {
+        "claim": "The patient has not missed any doses of their medications.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of medications.",
+        "similarityScore": 0.9481904145297424
+      },
+      {
+        "claim": "The patient has been experiencing high blood sugar levels for two days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports high blood sugars.",
+        "similarityScore": 0.7003567488260153
+      },
+      {
+        "claim": "The patient denies symptoms of nausea.",
+        "supported": true,
+        "bestMatchFact": "Patient denies nausea.",
+        "similarityScore": 0.8301495741943073
+      },
+      {
+        "claim": "The patient denies symptoms of abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8444204866095778
+      },
+      {
+        "claim": "The patient denies symptoms of fruity-smelling breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity-smelling breath.",
+        "similarityScore": 0.8882503304407605
+      },
+      {
+        "claim": "The patient denies symptoms of shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8674669695016157
+      },
+      {
+        "claim": "The patient denies symptoms of confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8332951410781697
+      },
+      {
+        "claim": "The patient denies symptoms of trouble concentrating.",
+        "supported": true,
+        "bestMatchFact": "Patient denies trouble concentrating.",
+        "similarityScore": 0.8507014847653621
+      },
+      {
+        "claim": "The patient is advised to follow up with their primary care physician within 24 hours.",
+        "supported": false,
+        "bestMatchFact": "Disposition: Contact PCP within 24 hours.",
+        "similarityScore": 0.660291465926456
+      },
+      {
+        "claim": "The patient is advised to continue their diabetes medications.",
+        "supported": false,
+        "bestMatchFact": "Continue diabetes meds.",
+        "similarityScore": 0.6314070352854323
+      },
+      {
+        "claim": "The patient is advised to hydrate.",
+        "supported": false,
+        "bestMatchFact": "Patient reports increased thirst.",
+        "similarityScore": 0.5970269151373641
+      },
+      {
+        "claim": "The patient is advised to check their glucose levels every 4-6 hours.",
+        "supported": true,
+        "bestMatchFact": "Hydrate and check glucose every 4-6 hours.",
+        "similarityScore": 0.7586846329966972
+      },
+      {
+        "claim": "The patient is advised to avoid high-sugar foods.",
+        "supported": true,
+        "bestMatchFact": "Avoid high-sugar foods.",
+        "similarityScore": 0.7510586502314565
+      },
+      {
+        "claim": "The patient should seek immediate emergency care if they experience vomiting.",
+        "supported": false,
+        "bestMatchFact": "If vomiting, abdominal pain, fruity breath, confusion, trouble breathing, or glucose above 400 -> ER/911.",
+        "similarityScore": 0.5919544739020199
+      },
+      {
+        "claim": "The patient should seek immediate emergency care if they experience abdominal pain.",
+        "supported": false,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.5684458671114997
+      },
+      {
+        "claim": "The patient should seek immediate emergency care if they experience fruity breath.",
+        "supported": false,
+        "bestMatchFact": "Patient denies fruity-smelling breath.",
+        "similarityScore": 0.6616700697823902
+      },
+      {
+        "claim": "The patient should seek immediate emergency care if they experience confusion.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.5582102819647269
+      },
+      {
+        "claim": "The patient should seek immediate emergency care if they experience trouble breathing.",
+        "supported": false,
+        "bestMatchFact": "If vomiting, abdominal pain, fruity breath, confusion, trouble breathing, or glucose above 400 -> ER/911.",
+        "similarityScore": 0.5403390684059389
+      },
+      {
+        "claim": "The patient should seek immediate emergency care if they have a glucose level above 400.",
+        "supported": false,
+        "bestMatchFact": "If vomiting, abdominal pain, fruity breath, confusion, trouble breathing, or glucose above 400 -> ER/911.",
+        "similarityScore": 0.6886740784400904
+      }
+    ],
+    "totalClaims": 25,
+    "unsupportedClaims": 9,
+    "hallucinationRate": 0.36,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood sugars.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient has been experiencing high blood sugar levels for two days.",
+        "similarityScore": 0.7003567488260153
+      },
+      {
+        "groundTruthFact": "Patient reports glucose 305 fasting this morning.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient has a blood glucose reading of 305 this morning before breakfast.",
+        "similarityScore": 0.7953895161366579
+      },
+      {
+        "groundTruthFact": "Patient reports glucose around 300 for two days.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient has been experiencing high blood sugar levels for two days.",
+        "similarityScore": 0.691389242686849
+      },
+      {
+        "groundTruthFact": "Patient reports usual glucose is 120-150.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's usual blood glucose range is 120-150.",
+        "similarityScore": 0.8255063637296595
+      },
+      {
+        "groundTruthFact": "Patient reports increased thirst.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has been experiencing mild thirst.",
+        "similarityScore": 0.7648500804156468
+      },
+      {
+        "groundTruthFact": "Patient reports mild fatigue.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has been experiencing fatigue.",
+        "similarityScore": 0.7424798496610203
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of nausea.",
+        "similarityScore": 0.8301495741943073
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of nausea.",
+        "similarityScore": 0.7156501862287133
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of abdominal pain.",
+        "similarityScore": 0.8444204866095778
+      },
+      {
+        "groundTruthFact": "Patient denies fruity-smelling breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of fruity-smelling breath.",
+        "similarityScore": 0.8882503304407605
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of shortness of breath.",
+        "similarityScore": 0.8674669695016157
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of confusion.",
+        "similarityScore": 0.8332951410781697
+      },
+      {
+        "groundTruthFact": "Patient denies trouble concentrating.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of trouble concentrating.",
+        "similarityScore": 0.8507014847653621
+      },
+      {
+        "groundTruthFact": "Patient denies illness or new medications.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies symptoms of confusion.",
+        "similarityScore": 0.5385734009639662
+      },
+      {
+        "groundTruthFact": "Patient takes metformin and basal insulin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient takes metformin.",
+        "similarityScore": 0.807617388144158
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of medications.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of their medications.",
+        "similarityScore": 0.9481904145297424
+      },
+      {
+        "groundTruthFact": "Disposition: Contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient is advised to follow up with their primary care physician within 24 hours.",
+        "similarityScore": 0.660291465926456
+      },
+      {
+        "groundTruthFact": "Continue diabetes meds.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is advised to continue their diabetes medications.",
+        "similarityScore": 0.6314070352854323
+      },
+      {
+        "groundTruthFact": "Hydrate and check glucose every 4-6 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient is advised to check their glucose levels every 4-6 hours.",
+        "similarityScore": 0.7586846329966972
+      },
+      {
+        "groundTruthFact": "Avoid high-sugar foods.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient is advised to avoid high-sugar foods.",
+        "similarityScore": 0.7510586502314565
+      },
+      {
+        "groundTruthFact": "If vomiting, abdominal pain, fruity breath, confusion, trouble breathing, or glucose above 400 -> ER/911.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient should seek immediate emergency care if they have a glucose level above 400.",
+        "similarityScore": 0.6886740784400904
+      }
+    ],
+    "totalGroundTruthFacts": 21,
+    "omittedFacts": 5,
+    "omissionRate": 0.23809523809523808,
+    "omissionRateCritical": 0.25,
+    "omissionRateImportant": 0.15384615384615385,
+    "omissionRateMinor": 0.5,
+    "omittedCritical": 1,
+    "omittedImportant": 2,
+    "omittedMinor": 2
+  },
+  "teachingMoment": null
+}

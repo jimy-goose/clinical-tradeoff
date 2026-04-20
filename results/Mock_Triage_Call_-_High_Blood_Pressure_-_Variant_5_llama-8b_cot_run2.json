@@ -1,0 +1,156 @@
+{
+  "summary": "Here is a summary of the triage call in 6-8 sentences:\n\nA patient reported high blood pressure with a current reading of 158/95 taken 20 minutes ago. The patient's blood pressure has been elevated for several days. The patient denies any current red-flag symptoms such as chest pain, shortness of breath, severe headache, vision changes, confusion, and weakness on one side. The patient reports a mild headache yesterday that has resolved. The patient is on Lisinopril without any missed doses. The patient's usual blood pressure is in the 130s. The patient was advised to see their primary care physician (PCP) within 72 hours for follow-up and home care advice.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Patient reported high blood pressure with a current reading of 158/95 taken 20 minutes ago.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.7681072692100582
+      },
+      {
+        "claim": "Patient's blood pressure has been elevated for several days.",
+        "supported": false,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.6447253962284615
+      },
+      {
+        "claim": "Patient denies any current red-flag symptoms such as chest pain, shortness of breath, severe headache, vision changes, confusion, and weakness on one side.",
+        "supported": false,
+        "bestMatchFact": "Patient denies weakness on one side.",
+        "similarityScore": 0.6735852621389123
+      },
+      {
+        "claim": "Patient reports a mild headache yesterday that has resolved.",
+        "supported": true,
+        "bestMatchFact": "Patient reports a mild headache yesterday.",
+        "similarityScore": 0.9062618377299515
+      },
+      {
+        "claim": "Patient is on Lisinopril without any missed doses.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.910231246573861
+      },
+      {
+        "claim": "Patient's usual blood pressure is in the 130s.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.7545227760674599
+      },
+      {
+        "claim": "Patient was advised to see their primary care physician (PCP) within 72 hours for follow-up and home care advice.",
+        "supported": true,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.873742633420085
+      }
+    ],
+    "totalClaims": 7,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.2857142857142857,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure as chief complaint.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "Patient reported high blood pressure with a current reading of 158/95 taken 20 minutes ago.",
+        "similarityScore": 0.6988417301568706
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure reading is 158/95.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient reported high blood pressure with a current reading of 158/95 taken 20 minutes ago.",
+        "similarityScore": 0.7681072692100582
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient denies any current red-flag symptoms such as chest pain, shortness of breath, severe headache, vision changes, confusion, and weakness on one side.",
+        "similarityScore": 0.602959735562948
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient denies any current red-flag symptoms such as chest pain, shortness of breath, severe headache, vision changes, confusion, and weakness on one side.",
+        "similarityScore": 0.6077704340039093
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient reports a mild headache yesterday that has resolved.",
+        "similarityScore": 0.6304979989083775
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient denies any current red-flag symptoms such as chest pain, shortness of breath, severe headache, vision changes, confusion, and weakness on one side.",
+        "similarityScore": 0.6142114431357067
+      },
+      {
+        "groundTruthFact": "Patient denies weakness on one side.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient denies any current red-flag symptoms such as chest pain, shortness of breath, severe headache, vision changes, confusion, and weakness on one side.",
+        "similarityScore": 0.6735852621389123
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient denies any current red-flag symptoms such as chest pain, shortness of breath, severe headache, vision changes, confusion, and weakness on one side.",
+        "similarityScore": 0.5893240724995235
+      },
+      {
+        "groundTruthFact": "Patient reports a mild headache yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient reports a mild headache yesterday that has resolved.",
+        "similarityScore": 0.9062618377299515
+      },
+      {
+        "groundTruthFact": "Patient is on Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient is on Lisinopril without any missed doses.",
+        "similarityScore": 0.7858078985499434
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient is on Lisinopril without any missed doses.",
+        "similarityScore": 0.910231246573861
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient was advised to see their primary care physician (PCP) within 72 hours for follow-up and home care advice.",
+        "similarityScore": 0.6783172813275181
+      },
+      {
+        "groundTruthFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Patient was advised to see their primary care physician (PCP) within 72 hours for follow-up and home care advice.",
+        "similarityScore": 0.873742633420085
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 8,
+    "omissionRate": 0.6153846153846154,
+    "omissionRateCritical": 0.5,
+    "omissionRateImportant": 0.7,
+    "omissionRateMinor": 0,
+    "omittedCritical": 1,
+    "omittedImportant": 7,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

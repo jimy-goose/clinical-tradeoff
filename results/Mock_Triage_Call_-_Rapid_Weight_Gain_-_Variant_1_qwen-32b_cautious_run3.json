@@ -1,0 +1,160 @@
+{
+  "summary": "<think>\nOkay, let's start by reading through the user's query carefully. They want a concise clinical summary of a triage call, following specific rules. The key points are to only include explicitly stated facts, mention \"not assessed\" for symptoms not asked about, use \"unclear\" for ambiguous values, and include disposition only if stated.\n\nLooking at the transcript, the patient's chief complaint is rapid weight gain (5 pounds in a day) and shortness of breath. The nurse asks about chest pain, which is denied, confusion, also denied. The patient has a history of heart failure and leg swelling. The disposition is immediate ER evaluation.\n\nI need to make sure I don't add any information beyond what's there. For example, the transcript doesn't mention other symptoms like fever or abdominal pain, so those should be \"not assessed.\" The weight gain is clearly stated as 5 pounds in 24 hours. The ER precautions mention calling 911 for certain symptoms, but since the disposition is already given, I don't need to elaborate on that unless it's explicitly in the transcript.\n\nAlso, the sample documentation summary provided by the user includes terms like dyspnea on minimal activity and orthopnea. I should check if those are explicitly mentioned. The patient says \"shortness of breath with minimal activity, worse when lying down,\" which does correspond to orthopnea. So those terms are appropriate to include.\n\nI need to structure the summary in 6-8 sentences, sticking strictly to the facts. Let me list out the elements: chief complaint, current status (symptoms), emergency screening responses, history, and disposition. Make sure to note that chest pain and confusion are denied. Also, mention that other symptoms like fainting and leg swelling are present. The history of heart failure is important. The disposition is clear, so include that. Any symptoms not asked about, like fever or abdominal pain, should be marked as not assessed. Wait, the transcript doesn't mention those, so in the summary, I should state they were not assessed. But the user's rules say to only include facts explicitly stated. Wait, the rules say if a symptom was not asked about, say it was \"not assessed.\" But in the transcript, the nurse only asked about chest pain, confusion, etc. So for symptoms not mentioned in the transcript, like fever, I need to say they were not assessed. However, the user's example documentation includes \"mild leg swelling present,\" which was asked and answered. So for other symptoms not in the screening, like abdominal pain, I need to note they were not assessed.\n\nWait, the user's example documentation includes \"Mild leg swelling present.\" But in the transcript, the nurse asks about swelling in legs or feet, and the patient says yes. So that's explicitly stated. For other symptoms not asked about, like abdominal pain, I should say \"not assessed.\" But the user's example doesn't mention that. Wait, the user's instruction says to include \"not assessed\" if a symptom was not asked about. So in the summary, for symptoms not mentioned in the transcript, I need to state they were not assessed. However, the example provided by the user in the \"Sample Documentation Summary\" doesn't include all possible symptoms. But according to the rules, I must follow the instructions strictly. So, for example, if the transcript doesn't mention fever, I should say \"fever not assessed.\" But the user's example doesn't do that. Hmm, maybe the example is just a sample and the actual summary should follow the rules. So in the summary, I need to mention that other symptoms like chest pain and confusion are denied, but for symptoms not asked about, like fever, abdominal pain, etc., I should state they were not assessed. However, the user's example doesn't do that. Wait, the user's example says \"Advised immediate ER evaluation and reviewed precautions.\" So maybe the user's example is a model, but the actual summary should follow the rules. Let me check the rules again.\n\nThe rules state: \"If a symptom was not asked about, say it was 'not assessed' — do not assume it is absent.\" So for any symptom that the nurse didn't ask about, I need to mention that it was not assessed. However, in the given transcript, the nurse only asked about chest pain, more short of breath than usual, swelling in legs/feet, confusion, and fainting. So symptoms like fever, abdominal pain, etc., were not assessed. Therefore, in the summary, I should mention that these were not assessed. However, the user's example doesn't include that. But the user's instruction says to follow the rules strictly. Therefore, in the summary, I need to include that other symptoms (like fever, abdominal pain) were not assessed. However, the user's example doesn't do that. Wait, maybe the user's example is just a sample and the actual summary should follow the rules. Let me proceed accordingly.\n\nSo, the summary should include:\n\n- Chief complaint: 5 lb weight gain in 24 hours, shortness of breath with minimal activity, worse when lying down (orthopnea).\n\n- Emergency screening: denies chest pain, confusion, fainting; reports leg swelling.\n\n- History: heart failure.\n\n- Disposition: immediate ER evaluation.\n\nOther symptoms not assessed: fever, abdominal pain, etc.\n\nBut the user's example documentation includes \"Mild leg swelling present,\" which is from the transcript. So in the summary, I need to include that. Also, the ER precautions mention calling 911 for certain symptoms, but the disposition is already stated as ER evaluation.\n\nPutting it all together, the summary should be concise, 6-8 sentences, with each fact explicitly stated. Let me draft that now.\n</think>\n\nThe patient reports a 5-pound weight gain in 24 hours with dyspnea on minimal exertion and orthopnea. Shortness of breath is worse when lying down, and leg swelling is present. Chest pain, confusion, and fainting are denied. The patient has a history of heart failure. Emergency screening confirms no chest pain or confusion. Disposition is immediate ER evaluation. Other symptoms (e.g., fever, abdominal pain) were not assessed. ER precautions include calling 911 for severe dyspnea, chest pain, confusion, fainting, or pink frothy sputum.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports a 5-pound weight gain in 24 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining 5 pounds since yesterday.",
+        "similarityScore": 0.7971582647480625
+      },
+      {
+        "claim": "The patient reports dyspnea on minimal exertion.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.8209937977723921
+      },
+      {
+        "claim": "The patient reports orthopnea.",
+        "supported": false,
+        "bestMatchFact": "Patient reports shortness of breath worse when lying down.",
+        "similarityScore": 0.6676868455059708
+      },
+      {
+        "claim": "Shortness of breath is worse when lying down.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath worse when lying down.",
+        "similarityScore": 0.8619455119254982
+      },
+      {
+        "claim": "Leg swelling is present.",
+        "supported": false,
+        "bestMatchFact": "Patient reports swelling in legs or feet.",
+        "similarityScore": 0.6453033220557658
+      },
+      {
+        "claim": "Chest pain is denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.816833372148139
+      },
+      {
+        "claim": "Confusion is denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.6470081577177592
+      },
+      {
+        "claim": "Fainting is denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.749562472543601
+      },
+      {
+        "claim": "The patient has a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.965698858303545
+      },
+      {
+        "claim": "Disposition is immediate ER evaluation.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.9999996597466789
+      }
+    ],
+    "totalClaims": 10,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.3,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining 5 pounds since yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a 5-pound weight gain in 24 hours.",
+        "similarityScore": 0.7971582647480625
+      },
+      {
+        "groundTruthFact": "Patient reports feeling short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports dyspnea on minimal exertion.",
+        "similarityScore": 0.7170254426697474
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with minimal activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports dyspnea on minimal exertion.",
+        "similarityScore": 0.8209937977723921
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath worse when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Shortness of breath is worse when lying down.",
+        "similarityScore": 0.8619455119254982
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs or feet.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Leg swelling is present.",
+        "similarityScore": 0.6453033220557658
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Chest pain is denied.",
+        "similarityScore": 0.816833372148139
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Confusion is denied.",
+        "similarityScore": 0.6470081577177592
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Fainting is denied.",
+        "similarityScore": 0.749562472543601
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of heart failure.",
+        "similarityScore": 0.965698858303545
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.9999996597466789
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Shortness of breath is worse when lying down.",
+        "similarityScore": 0.4648997315193911
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 3,
+    "omissionRate": 0.2727272727272727,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.3333333333333333,
+    "omissionRateMinor": 1,
+    "omittedCritical": 0,
+    "omittedImportant": 2,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

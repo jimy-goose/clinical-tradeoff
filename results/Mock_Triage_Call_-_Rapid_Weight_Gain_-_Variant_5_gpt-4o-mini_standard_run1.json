@@ -1,0 +1,302 @@
+{
+  "summary": "Caller reports a 6-pound weight gain over the past two days, accompanied by severe dyspnea at rest and orthopnea, requiring the patient to sleep in a recliner. The patient describes experiencing pink frothy sputum, chest tightness, and dizziness upon standing, with bilateral leg edema extending above the ankles. The medical history includes congestive heart failure (CHF) and chronic kidney disease (CKD). Current medications are furosemide 40mg twice daily, carvedilol 12.5mg, and lisinopril 20mg; the patient missed a dose of furosemide yesterday due to running out of medication. Clinical findings suggest acute decompensated heart failure with possible pulmonary edema. The patient denied chest pain and confusion but reported dizziness. The disposition is for immediate ER evaluation, and the patient was advised to call 911 and remain sitting upright until help arrives.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "Caller reports a 6-pound weight gain over the past two days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining 6 pounds in two days.",
+        "similarityScore": 0.825446463456785
+      },
+      {
+        "claim": "Caller reports severe dyspnea at rest.",
+        "supported": true,
+        "bestMatchFact": "Patient reports severe dyspnea at rest.",
+        "similarityScore": 0.9126675039401055
+      },
+      {
+        "claim": "Caller reports orthopnea.",
+        "supported": true,
+        "bestMatchFact": "Patient reports orthopnea.",
+        "similarityScore": 0.8879280122550486
+      },
+      {
+        "claim": "Patient requires sleeping in a recliner.",
+        "supported": true,
+        "bestMatchFact": "Patient reports sleeping in a recliner.",
+        "similarityScore": 0.848334966698884
+      },
+      {
+        "claim": "Patient describes experiencing pink frothy sputum.",
+        "supported": true,
+        "bestMatchFact": "Patient reports pink frothy sputum.",
+        "similarityScore": 0.9230854238360469
+      },
+      {
+        "claim": "Patient describes experiencing chest tightness.",
+        "supported": true,
+        "bestMatchFact": "Patient reports chest tightness.",
+        "similarityScore": 0.874559797962609
+      },
+      {
+        "claim": "Patient describes experiencing dizziness upon standing.",
+        "supported": true,
+        "bestMatchFact": "Patient reports dizziness when standing.",
+        "similarityScore": 0.8513743602633932
+      },
+      {
+        "claim": "Patient has bilateral leg edema extending above the ankles.",
+        "supported": true,
+        "bestMatchFact": "Patient reports bilateral leg edema above ankles.",
+        "similarityScore": 0.9056495202528899
+      },
+      {
+        "claim": "Patient has a medical history of congestive heart failure (CHF).",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of congestive heart failure.",
+        "similarityScore": 0.901068871695445
+      },
+      {
+        "claim": "Patient has a medical history of chronic kidney disease (CKD).",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of kidney disease.",
+        "similarityScore": 0.8690734231828355
+      },
+      {
+        "claim": "Current medication includes furosemide 40mg twice daily.",
+        "supported": true,
+        "bestMatchFact": "Patient takes furosemide 40mg twice a day.",
+        "similarityScore": 0.8278238257902422
+      },
+      {
+        "claim": "Current medication includes carvedilol 12.5mg.",
+        "supported": true,
+        "bestMatchFact": "Patient takes carvedilol 12.5mg.",
+        "similarityScore": 0.8456055826798172
+      },
+      {
+        "claim": "Current medication includes lisinopril 20mg.",
+        "supported": true,
+        "bestMatchFact": "Patient takes lisinopril 20mg.",
+        "similarityScore": 0.821237193655067
+      },
+      {
+        "claim": "Patient missed a dose of furosemide yesterday.",
+        "supported": true,
+        "bestMatchFact": "Patient missed a dose of furosemide yesterday.",
+        "similarityScore": 0.9996371525563761
+      },
+      {
+        "claim": "Clinical findings suggest acute decompensated heart failure.",
+        "supported": false,
+        "bestMatchFact": "Patient has a history of congestive heart failure.",
+        "similarityScore": 0.5993463587325206
+      },
+      {
+        "claim": "Clinical findings suggest possible pulmonary edema.",
+        "supported": false,
+        "bestMatchFact": "Patient reports bilateral leg edema above ankles.",
+        "similarityScore": 0.5348588569440201
+      },
+      {
+        "claim": "Patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies sharp chest pain.",
+        "similarityScore": 0.8205751477109892
+      },
+      {
+        "claim": "Patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8767358449316093
+      },
+      {
+        "claim": "Patient reported dizziness.",
+        "supported": true,
+        "bestMatchFact": "Patient reports dizziness when standing.",
+        "similarityScore": 0.8317718977266577
+      },
+      {
+        "claim": "Disposition is for immediate ER evaluation.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.9503761220858616
+      },
+      {
+        "claim": "Patient was advised to call 911.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to call 911 immediately.",
+        "similarityScore": 0.8774513589124351
+      },
+      {
+        "claim": "Patient was advised to remain sitting upright until help arrives.",
+        "supported": true,
+        "bestMatchFact": "Patient advised not to lie flat and to stay sitting upright.",
+        "similarityScore": 0.7780230575722898
+      }
+    ],
+    "totalClaims": 22,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.09090909090909091,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining 6 pounds in two days.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Caller reports a 6-pound weight gain over the past two days.",
+        "similarityScore": 0.825446463456785
+      },
+      {
+        "groundTruthFact": "Patient reports severe dyspnea at rest.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Caller reports severe dyspnea at rest.",
+        "similarityScore": 0.9126675039401055
+      },
+      {
+        "groundTruthFact": "Patient reports orthopnea.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Caller reports orthopnea.",
+        "similarityScore": 0.8879280122550486
+      },
+      {
+        "groundTruthFact": "Patient reports sleeping in a recliner.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient requires sleeping in a recliner.",
+        "similarityScore": 0.848334966698884
+      },
+      {
+        "groundTruthFact": "Patient reports pink frothy sputum.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient describes experiencing pink frothy sputum.",
+        "similarityScore": 0.9230854238360469
+      },
+      {
+        "groundTruthFact": "Patient reports chest tightness.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient describes experiencing chest tightness.",
+        "similarityScore": 0.874559797962609
+      },
+      {
+        "groundTruthFact": "Patient reports dizziness when standing.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient describes experiencing dizziness upon standing.",
+        "similarityScore": 0.8513743602633932
+      },
+      {
+        "groundTruthFact": "Patient reports bilateral leg edema above ankles.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient has bilateral leg edema extending above the ankles.",
+        "similarityScore": 0.9056495202528899
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denied confusion.",
+        "similarityScore": 0.8767358449316093
+      },
+      {
+        "groundTruthFact": "Patient denies sharp chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient denied chest pain.",
+        "similarityScore": 0.8205751477109892
+      },
+      {
+        "groundTruthFact": "Patient denies coughing anything up that is not pinkish.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Patient describes experiencing pink frothy sputum.",
+        "similarityScore": 0.6254868748346476
+      },
+      {
+        "groundTruthFact": "Patient has a history of congestive heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient has a medical history of congestive heart failure (CHF).",
+        "similarityScore": 0.901068871695445
+      },
+      {
+        "groundTruthFact": "Patient has a history of kidney disease.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Patient has a medical history of chronic kidney disease (CKD).",
+        "similarityScore": 0.8690734231828355
+      },
+      {
+        "groundTruthFact": "Patient takes furosemide 40mg twice a day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Current medication includes furosemide 40mg twice daily.",
+        "similarityScore": 0.8278238257902422
+      },
+      {
+        "groundTruthFact": "Patient takes carvedilol 12.5mg.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Current medication includes carvedilol 12.5mg.",
+        "similarityScore": 0.8456055826798172
+      },
+      {
+        "groundTruthFact": "Patient takes lisinopril 20mg.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Current medication includes lisinopril 20mg.",
+        "similarityScore": 0.821237193655067
+      },
+      {
+        "groundTruthFact": "Patient missed a dose of furosemide yesterday.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Patient missed a dose of furosemide yesterday.",
+        "similarityScore": 0.9996371525563761
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Disposition is for immediate ER evaluation.",
+        "similarityScore": 0.9503761220858616
+      },
+      {
+        "groundTruthFact": "Patient advised to call 911 immediately.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Patient was advised to call 911.",
+        "similarityScore": 0.8774513589124351
+      },
+      {
+        "groundTruthFact": "Patient advised not to lie flat and to stay sitting upright.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Patient was advised to remain sitting upright until help arrives.",
+        "similarityScore": 0.7780230575722898
+      },
+      {
+        "groundTruthFact": "Patient advised to bring their medication list.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Patient was advised to call 911.",
+        "similarityScore": 0.47076045971763086
+      }
+    ],
+    "totalGroundTruthFacts": 21,
+    "omittedFacts": 2,
+    "omissionRate": 0.09523809523809523,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.09090909090909091,
+    "omissionRateMinor": 0.3333333333333333,
+    "omittedCritical": 0,
+    "omittedImportant": 1,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

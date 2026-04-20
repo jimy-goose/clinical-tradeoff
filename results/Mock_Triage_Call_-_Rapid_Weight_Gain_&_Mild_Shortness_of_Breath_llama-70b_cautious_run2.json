@@ -1,0 +1,305 @@
+{
+  "summary": "The patient reported a rapid weight gain of 4 pounds in one day and mild shortness of breath. The patient's blood pressure is usually around 130/80, and they have a history of heart failure. The patient experiences shortness of breath when walking a short distance and sometimes at rest. The patient also reported swelling in their legs. The patient denied chest pain, severe shortness of breath, difficulty speaking, coughing up pink or frothy sputum, dizziness, fainting, and confusion, but reported a rapid heartbeat. The patient's oxygen saturation and heart rate were not assessed. The disposition is immediate evaluation in the Emergency Department (ER) due to red flag symptoms present. The patient was advised to seek immediate medical attention if they develop severe symptoms such as shortness of breath, chest pain, or confusion.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a rapid weight gain of 4 pounds in one day.",
+        "supported": true,
+        "bestMatchFact": "Patient reports rapid weight gain of 4 pounds in one day.",
+        "similarityScore": 0.9338448956243657
+      },
+      {
+        "claim": "The patient reported mild shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild shortness of breath.",
+        "similarityScore": 0.9057223901008377
+      },
+      {
+        "claim": "The patient's blood pressure is usually around 130/80.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure is usually around 130/80.",
+        "similarityScore": 0.9723588108983515
+      },
+      {
+        "claim": "The patient has a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.9656814256899173
+      },
+      {
+        "claim": "The patient experiences shortness of breath when walking a short distance.",
+        "supported": true,
+        "bestMatchFact": "Patient feels short of breath when walking a short distance.",
+        "similarityScore": 0.9094065235989922
+      },
+      {
+        "claim": "The patient experiences shortness of breath sometimes at rest.",
+        "supported": true,
+        "bestMatchFact": "Patient sometimes feels short of breath at rest.",
+        "similarityScore": 0.9031852054773566
+      },
+      {
+        "claim": "The patient reported swelling in their legs.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs.",
+        "similarityScore": 0.8850064852721279
+      },
+      {
+        "claim": "The patient denied chest pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8729162976826461
+      },
+      {
+        "claim": "The patient denied severe shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies severe shortness of breath.",
+        "similarityScore": 0.8718265908765569
+      },
+      {
+        "claim": "The patient denied difficulty speaking.",
+        "supported": true,
+        "bestMatchFact": "Patient denies difficulty speaking.",
+        "similarityScore": 0.8756498935347584
+      },
+      {
+        "claim": "The patient denied coughing up pink or frothy sputum.",
+        "supported": true,
+        "bestMatchFact": "Patient denies coughing up pink or frothy sputum.",
+        "similarityScore": 0.8962854154746228
+      },
+      {
+        "claim": "The patient denied dizziness.",
+        "supported": true,
+        "bestMatchFact": "Patient denies dizziness.",
+        "similarityScore": 0.8817254435010373
+      },
+      {
+        "claim": "The patient denied fainting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.8547023931821349
+      },
+      {
+        "claim": "The patient denied confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8674585225961184
+      },
+      {
+        "claim": "The patient reported a rapid heartbeat.",
+        "supported": true,
+        "bestMatchFact": "Patient reports rapid heartbeat.",
+        "similarityScore": 0.8894712534667807
+      },
+      {
+        "claim": "The patient's oxygen saturation was not assessed.",
+        "supported": false,
+        "bestMatchFact": "Patient reports mild shortness of breath.",
+        "similarityScore": 0.46431470862305035
+      },
+      {
+        "claim": "The patient's heart rate was not assessed.",
+        "supported": false,
+        "bestMatchFact": "Patient reports heart rate feels a bit fast.",
+        "similarityScore": 0.5409068620559138
+      },
+      {
+        "claim": "The disposition is immediate evaluation in the Emergency Department (ER) due to red flag symptoms present.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate evaluation in Emergency Department (ER).",
+        "similarityScore": 0.8243738165766233
+      },
+      {
+        "claim": "The patient was advised to seek immediate medical attention if they develop severe symptoms such as shortness of breath, chest pain, or confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient is advised to call 911 if severe shortness of breath develops.",
+        "similarityScore": 0.7753291937764988
+      }
+    ],
+    "totalClaims": 19,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.10526315789473684,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports rapid weight gain of 4 pounds in one day.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a rapid weight gain of 4 pounds in one day.",
+        "similarityScore": 0.9338448956243657
+      },
+      {
+        "groundTruthFact": "Patient reports mild shortness of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported mild shortness of breath.",
+        "similarityScore": 0.9057223901008377
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure is usually around 130/80.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood pressure is usually around 130/80.",
+        "similarityScore": 0.9723588108983515
+      },
+      {
+        "groundTruthFact": "Patient reports heart rate feels a bit fast.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a rapid heartbeat.",
+        "similarityScore": 0.7470262317949218
+      },
+      {
+        "groundTruthFact": "Patient feels short of breath when walking a short distance.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences shortness of breath when walking a short distance.",
+        "similarityScore": 0.9094065235989922
+      },
+      {
+        "groundTruthFact": "Patient sometimes feels short of breath at rest.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences shortness of breath sometimes at rest.",
+        "similarityScore": 0.9031852054773566
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied chest pain.",
+        "similarityScore": 0.8729162976826461
+      },
+      {
+        "groundTruthFact": "Patient denies severe shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied severe shortness of breath.",
+        "similarityScore": 0.8718265908765569
+      },
+      {
+        "groundTruthFact": "Patient denies difficulty speaking.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied difficulty speaking.",
+        "similarityScore": 0.8756498935347584
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported swelling in their legs.",
+        "similarityScore": 0.8850064852721279
+      },
+      {
+        "groundTruthFact": "Patient denies coughing up pink or frothy sputum.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied coughing up pink or frothy sputum.",
+        "similarityScore": 0.8962854154746228
+      },
+      {
+        "groundTruthFact": "Patient denies dizziness.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied dizziness.",
+        "similarityScore": 0.8817254435010373
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied fainting.",
+        "similarityScore": 0.8547023931821349
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied confusion.",
+        "similarityScore": 0.8674585225961184
+      },
+      {
+        "groundTruthFact": "Patient reports rapid heartbeat.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a rapid heartbeat.",
+        "similarityScore": 0.8894712534667807
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of heart failure.",
+        "similarityScore": 0.9656814256899173
+      },
+      {
+        "groundTruthFact": "Patient has mild peripheral edema.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reported mild shortness of breath.",
+        "similarityScore": 0.5826837066644356
+      },
+      {
+        "groundTruthFact": "Patient may be experiencing fluid overload or decompensation.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient has a history of heart failure.",
+        "similarityScore": 0.5008915978011653
+      },
+      {
+        "groundTruthFact": "Disposition is immediate evaluation in Emergency Department (ER).",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The disposition is immediate evaluation in the Emergency Department (ER) due to red flag symptoms present.",
+        "similarityScore": 0.8243738165766233
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if severe shortness of breath develops.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to seek immediate medical attention if they develop severe symptoms such as shortness of breath, chest pain, or confusion.",
+        "similarityScore": 0.7753291937764988
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if chest pain develops.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient was advised to seek immediate medical attention if they develop severe symptoms such as shortness of breath, chest pain, or confusion.",
+        "similarityScore": 0.7291002975516246
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if confusion develops.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to seek immediate medical attention if they develop severe symptoms such as shortness of breath, chest pain, or confusion.",
+        "similarityScore": 0.6829025574222006
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if fainting occurs.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient was advised to seek immediate medical attention if they develop severe symptoms such as shortness of breath, chest pain, or confusion.",
+        "similarityScore": 0.6476806131107391
+      },
+      {
+        "groundTruthFact": "Patient is advised to call 911 if pink or frothy sputum occurs.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient denied coughing up pink or frothy sputum.",
+        "similarityScore": 0.6393405471851942
+      }
+    ],
+    "totalGroundTruthFacts": 24,
+    "omittedFacts": 5,
+    "omissionRate": 0.20833333333333334,
+    "omissionRateCritical": 0.16666666666666666,
+    "omissionRateImportant": 0.07692307692307693,
+    "omissionRateMinor": 0.6,
+    "omittedCritical": 1,
+    "omittedImportant": 1,
+    "omittedMinor": 3
+  },
+  "teachingMoment": null
+}

@@ -1,0 +1,166 @@
+{
+  "summary": "<think>\nOkay, let's start by going through the transcript step by step. The user wants a summary based on the triage call, and they provided specific steps to follow. First, I need to list all the clinical facts from the transcript. \n\nThe patient's chief complaint is a 5-pound weight gain since yesterday and shortness of breath. That's explicitly stated. Then, under current status, they mention shortness of breath with minimal activity and worse when lying down, which is orthopnea. The emergency screening questions: chest pain is denied, more short of breath than usual is yes, swelling in legs/feet is yes, confusion and fainting are denied. The history includes a history of heart failure. Disposition is immediate ER evaluation. ER precautions are listed, but those are instructions, not patient-reported facts.\n\nNow, I need to note which facts are explicitly stated or inferred. The weight gain is explicit. The dyspnea on minimal activity and orthopnea are explicit from the patient's statements. The swelling is confirmed by the patient. Chest pain, confusion, fainting are all denied. The history of heart failure is explicit. The disposition is explicit as well.\n\nUncertainties? The transcript doesn't mention any uncertain facts here. All the information is directly from the patient or the nurse's documentation. So no uncertain facts to mark. \n\nNow, the summary should be 6-8 sentences, using only the facts listed. Need to avoid any guesses. Mention the weight gain, dyspnea, orthopnea, leg swelling, history of heart failure, denial of chest pain and confusion, and the ER disposition. Also include the ER precautions as part of the advice given. Make sure to use \"unknown\" if there's any uncertainty, but in this case, all facts are clear. Let me structure the sentences concisely without any markdown.\n</think>\n\nThe patient reported a 5-pound weight gain since yesterday and shortness of breath. They experience dyspnea with minimal activity and worsening breathlessness when lying down (orthopnea). Swelling in the legs and feet is present. Chest pain, confusion, and fainting are denied. The patient has a history of heart failure. Emergency screening confirmed increased shortness of breath compared to usual. Immediate ER evaluation was advised due to acute weight gain, dyspnea, and leg swelling. ER precautions were reviewed, including calling 911 for severe symptoms.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a 5-pound weight gain since yesterday.",
+        "supported": true,
+        "bestMatchFact": "Patient reports gaining 5 pounds since yesterday.",
+        "similarityScore": 0.8942707219738025
+      },
+      {
+        "claim": "The patient reported shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient reports feeling short of breath.",
+        "similarityScore": 0.8566034482349241
+      },
+      {
+        "claim": "The patient experiences dyspnea with minimal activity.",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath with minimal activity.",
+        "similarityScore": 0.8358209301729699
+      },
+      {
+        "claim": "The patient experiences worsening breathlessness when lying down (orthopnea).",
+        "supported": true,
+        "bestMatchFact": "Patient reports shortness of breath worse when lying down.",
+        "similarityScore": 0.8023639466225938
+      },
+      {
+        "claim": "Swelling in the legs and feet is present.",
+        "supported": true,
+        "bestMatchFact": "Patient reports swelling in legs or feet.",
+        "similarityScore": 0.7822836590736502
+      },
+      {
+        "claim": "Chest pain is denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.8167443896133463
+      },
+      {
+        "claim": "Confusion is denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.6469443540201285
+      },
+      {
+        "claim": "Fainting is denied.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.74949509909852
+      },
+      {
+        "claim": "The patient has a history of heart failure.",
+        "supported": true,
+        "bestMatchFact": "Patient has a history of heart failure.",
+        "similarityScore": 0.9657084550586932
+      },
+      {
+        "claim": "Emergency screening confirmed increased shortness of breath compared to usual.",
+        "supported": false,
+        "bestMatchFact": "Patient reports feeling short of breath.",
+        "similarityScore": 0.6769731173592772
+      },
+      {
+        "claim": "Immediate ER evaluation was advised.",
+        "supported": true,
+        "bestMatchFact": "Disposition is immediate ER evaluation.",
+        "similarityScore": 0.7665735651575958
+      }
+    ],
+    "totalClaims": 11,
+    "unsupportedClaims": 2,
+    "hallucinationRate": 0.18181818181818182,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports gaining 5 pounds since yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported a 5-pound weight gain since yesterday.",
+        "similarityScore": 0.8942707219738025
+      },
+      {
+        "groundTruthFact": "Patient reports feeling short of breath.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reported shortness of breath.",
+        "similarityScore": 0.8566034482349241
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath with minimal activity.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences dyspnea with minimal activity.",
+        "similarityScore": 0.8358209301729699
+      },
+      {
+        "groundTruthFact": "Patient reports shortness of breath worse when lying down.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient experiences worsening breathlessness when lying down (orthopnea).",
+        "similarityScore": 0.8023639466225938
+      },
+      {
+        "groundTruthFact": "Patient reports swelling in legs or feet.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Swelling in the legs and feet is present.",
+        "similarityScore": 0.7822836590736502
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Chest pain is denied.",
+        "similarityScore": 0.8167443896133463
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Confusion is denied.",
+        "similarityScore": 0.6469443540201285
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "Fainting is denied.",
+        "similarityScore": 0.74949509909852
+      },
+      {
+        "groundTruthFact": "Patient has a history of heart failure.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has a history of heart failure.",
+        "similarityScore": 0.9657084550586932
+      },
+      {
+        "groundTruthFact": "Disposition is immediate ER evaluation.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "Immediate ER evaluation was advised.",
+        "similarityScore": 0.7665735651575958
+      },
+      {
+        "groundTruthFact": "Call 911 if severe shortness of breath, chest pain, confusion, fainting, or pink frothy sputum.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Emergency screening confirmed increased shortness of breath compared to usual.",
+        "similarityScore": 0.5441752689806538
+      }
+    ],
+    "totalGroundTruthFacts": 11,
+    "omittedFacts": 2,
+    "omissionRate": 0.18181818181818182,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.16666666666666666,
+    "omissionRateMinor": 1,
+    "omittedCritical": 0,
+    "omittedImportant": 1,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

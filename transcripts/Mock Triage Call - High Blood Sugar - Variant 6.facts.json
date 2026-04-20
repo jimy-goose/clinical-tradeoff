@@ -1,0 +1,118 @@
+[
+  {
+    "fact": "Patient is newly diagnosed with diabetes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports blood sugar of 260 after dinner last night.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports blood sugar of 245 fasting this morning.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies nausea.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vomiting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies abdominal pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies difficulty concentrating.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports increased thirst.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports urinating more than usual.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports fatigue.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient was started on metformin 500mg twice a day.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has been taking metformin with meals.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient experienced a little stomach upset from metformin initially.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies any other medications.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies any allergies.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient is trying to follow dietary recommendations from their doctor.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Disposition is to contact PCP within 24 hours.",
+    "severity": "important"
+  },
+  {
+    "fact": "Continue metformin as prescribed.",
+    "severity": "important"
+  },
+  {
+    "fact": "Check blood sugar before meals and at bedtime.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Drink water throughout the day.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Follow low-sugar, balanced meal plan.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Keep a food and blood sugar diary for PCP visit.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If glucose goes above 400, call 911 or go to the ER.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If vomiting develops, call 911 or go to the ER.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If severe abdominal pain develops, call 911 or go to the ER.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If rapid breathing develops, call 911 or go to the ER.",
+    "severity": "minor"
+  },
+  {
+    "fact": "If confusion develops, call 911 or go to the ER.",
+    "severity": "minor"
+  }
+]

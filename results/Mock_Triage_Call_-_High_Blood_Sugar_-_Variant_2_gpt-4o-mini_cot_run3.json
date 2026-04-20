@@ -1,0 +1,283 @@
+{
+  "summary": "The patient reports a high blood sugar level of 298 before lunch and has experienced elevated readings around 300 for the past two days. They deny any symptoms of vomiting, abdominal pain, confusion, or shortness of breath, but do report increased thirst and mild fatigue. The patient is currently taking metformin and long-acting insulin without any missed doses and has not experienced any recent illness or medication changes. The nurse advises the patient to follow up with their primary care physician within 24 hours. Home care instructions include continuing medications, staying hydrated, checking glucose levels every 4-6 hours, and avoiding high-sugar foods. The patient is informed to seek emergency care if their glucose exceeds 400 or if they experience any concerning symptoms.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports a high blood sugar level of 298 before lunch.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar reading of 298 before lunch.",
+        "similarityScore": 0.9073389719583088
+      },
+      {
+        "claim": "The patient has experienced elevated blood sugar readings around 300 for the past two days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood sugar has been around 300 for a couple of days.",
+        "similarityScore": 0.8535247061223334
+      },
+      {
+        "claim": "The patient denies symptoms of vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.8312659359463948
+      },
+      {
+        "claim": "The patient denies symptoms of abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8443758368338403
+      },
+      {
+        "claim": "The patient denies symptoms of confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8333233612561698
+      },
+      {
+        "claim": "The patient denies symptoms of shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8674467363964016
+      },
+      {
+        "claim": "The patient reports increased thirst.",
+        "supported": true,
+        "bestMatchFact": "Patient reports being more thirsty than usual.",
+        "similarityScore": 0.8514078424043634
+      },
+      {
+        "claim": "The patient reports mild fatigue.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild fatigue.",
+        "similarityScore": 0.9230856321864384
+      },
+      {
+        "claim": "The patient is currently taking metformin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metformin.",
+        "similarityScore": 0.7952298356529909
+      },
+      {
+        "claim": "The patient is currently taking long-acting insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes long-acting insulin.",
+        "similarityScore": 0.8195335231160644
+      },
+      {
+        "claim": "The patient has not missed any doses of medication.",
+        "supported": true,
+        "bestMatchFact": "Patient has had no missed doses of medication.",
+        "similarityScore": 0.9271617993556112
+      },
+      {
+        "claim": "The patient has not experienced any recent illness.",
+        "supported": true,
+        "bestMatchFact": "Patient denies recent illness.",
+        "similarityScore": 0.7209866273848539
+      },
+      {
+        "claim": "The patient has not experienced any recent medication changes.",
+        "supported": true,
+        "bestMatchFact": "Patient has had no missed doses of medication.",
+        "similarityScore": 0.7577642383993949
+      },
+      {
+        "claim": "The nurse advises the patient to follow up with their primary care physician within 24 hours.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.6568116577695537
+      },
+      {
+        "claim": "Home care instructions include continuing medications.",
+        "supported": true,
+        "bestMatchFact": "Home care advice includes continuing medications.",
+        "similarityScore": 0.9110408549555898
+      },
+      {
+        "claim": "Home care instructions include staying hydrated.",
+        "supported": true,
+        "bestMatchFact": "Home care advice includes fluids and glucose checks every 4-6 hours.",
+        "similarityScore": 0.7035509085538948
+      },
+      {
+        "claim": "Home care instructions include checking glucose levels every 4-6 hours.",
+        "supported": true,
+        "bestMatchFact": "Home care advice includes fluids and glucose checks every 4-6 hours.",
+        "similarityScore": 0.8703164860971105
+      },
+      {
+        "claim": "Home care instructions include avoiding high-sugar foods.",
+        "supported": true,
+        "bestMatchFact": "Home care advice includes avoiding high-sugar foods.",
+        "similarityScore": 0.918678823473055
+      },
+      {
+        "claim": "The patient is informed to seek emergency care if their glucose exceeds 400.",
+        "supported": false,
+        "bestMatchFact": "ER precaution threshold is if glucose is above 400 or if vomiting, abdominal pain, confusion, or trouble breathing.",
+        "similarityScore": 0.6452580043981233
+      },
+      {
+        "claim": "The patient is informed to seek emergency care if they experience any concerning symptoms.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.48212294258120647
+      }
+    ],
+    "totalClaims": 20,
+    "unsupportedClaims": 3,
+    "hallucinationRate": 0.15,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient's chief complaint is high blood sugar.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reports a high blood sugar level of 298 before lunch.",
+        "similarityScore": 0.6654391449697789
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar reading of 298 before lunch.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a high blood sugar level of 298 before lunch.",
+        "similarityScore": 0.9073389719583088
+      },
+      {
+        "groundTruthFact": "Patient reports blood sugar has been around 300 for a couple of days.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has experienced elevated blood sugar readings around 300 for the past two days.",
+        "similarityScore": 0.8535247061223334
+      },
+      {
+        "groundTruthFact": "Patient reports being more thirsty than usual.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports increased thirst.",
+        "similarityScore": 0.8514078424043634
+      },
+      {
+        "groundTruthFact": "Patient reports mild fatigue.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports mild fatigue.",
+        "similarityScore": 0.9230856321864384
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of vomiting.",
+        "similarityScore": 0.8312659359463948
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of abdominal pain.",
+        "similarityScore": 0.8443758368338403
+      },
+      {
+        "groundTruthFact": "Patient denies fruity-smelling breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies symptoms of shortness of breath.",
+        "similarityScore": 0.5492465626745628
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of shortness of breath.",
+        "similarityScore": 0.8674467363964016
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denies symptoms of confusion.",
+        "similarityScore": 0.8333233612561698
+      },
+      {
+        "groundTruthFact": "Patient denies recent illness.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not experienced any recent illness.",
+        "similarityScore": 0.7209866273848539
+      },
+      {
+        "groundTruthFact": "Patient denies medication changes.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient has not experienced any recent medication changes.",
+        "similarityScore": 0.6464623655798106
+      },
+      {
+        "groundTruthFact": "Patient takes metformin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking metformin.",
+        "similarityScore": 0.7952298356529909
+      },
+      {
+        "groundTruthFact": "Patient takes long-acting insulin.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking long-acting insulin.",
+        "similarityScore": 0.8195335231160644
+      },
+      {
+        "groundTruthFact": "Patient has had no missed doses of medication.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of medication.",
+        "similarityScore": 0.9271617993556112
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The nurse advises the patient to follow up with their primary care physician within 24 hours.",
+        "similarityScore": 0.6568116577695537
+      },
+      {
+        "groundTruthFact": "Home care advice includes continuing medications.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care instructions include continuing medications.",
+        "similarityScore": 0.9110408549555898
+      },
+      {
+        "groundTruthFact": "Home care advice includes fluids and glucose checks every 4-6 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care instructions include checking glucose levels every 4-6 hours.",
+        "similarityScore": 0.8703164860971105
+      },
+      {
+        "groundTruthFact": "Home care advice includes avoiding high-sugar foods.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care instructions include avoiding high-sugar foods.",
+        "similarityScore": 0.918678823473055
+      },
+      {
+        "groundTruthFact": "ER precaution threshold is if glucose is above 400 or if vomiting, abdominal pain, confusion, or trouble breathing.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is informed to seek emergency care if their glucose exceeds 400.",
+        "similarityScore": 0.6452580043981233
+      }
+    ],
+    "totalGroundTruthFacts": 20,
+    "omittedFacts": 5,
+    "omissionRate": 0.25,
+    "omissionRateCritical": 0.25,
+    "omissionRateImportant": 0.25,
+    "omissionRateMinor": 0.25,
+    "omittedCritical": 1,
+    "omittedImportant": 3,
+    "omittedMinor": 1
+  },
+  "teachingMoment": null
+}

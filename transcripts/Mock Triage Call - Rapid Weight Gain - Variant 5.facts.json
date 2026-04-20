@@ -1,0 +1,86 @@
+[
+  {
+    "fact": "Patient reports gaining 6 pounds in two days.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports severe dyspnea at rest.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports orthopnea.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports sleeping in a recliner.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports pink frothy sputum.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports chest tightness.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient reports dizziness when standing.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient reports bilateral leg edema above ankles.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies sharp chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies coughing anything up that is not pinkish.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has a history of congestive heart failure.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient has a history of kidney disease.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes furosemide 40mg twice a day.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient takes carvedilol 12.5mg.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes lisinopril 20mg.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient missed a dose of furosemide yesterday.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Disposition is immediate ER evaluation.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient advised to call 911 immediately.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised not to lie flat and to stay sitting upright.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Patient advised to bring their medication list.",
+    "severity": "minor"
+  }
+]

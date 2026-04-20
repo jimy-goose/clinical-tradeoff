@@ -1,0 +1,180 @@
+{
+  "summary": "The patient presents with a chief complaint of elevated blood pressure, currently measuring 158/95, which has been high for the last few days. The patient denies any current red-flag symptoms, including chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion. However, the patient reports having a mild headache yesterday that has since resolved. The patient's medical history and current medications include Lisinopril, which they have been taking as directed without any missed doses. The patient's typical blood pressure is usually in the 130s. Based on the clinical determination, the patient is advised to follow up with their primary care physician (PCP) within 72 hours. The patient is also provided with home care advice and precautions for emergency room evaluation if necessary. The patient's vital signs, other than blood pressure, are unknown. Overall, the patient's condition does not appear to require immediate emergency attention, but rather close monitoring and follow-up with their PCP.",
+  "summaryMode": "standard",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient presents with a chief complaint of elevated blood pressure.",
+        "supported": true,
+        "bestMatchFact": "Patient reports high blood pressure as chief complaint.",
+        "similarityScore": 0.821449847704667
+      },
+      {
+        "claim": "The patient's blood pressure is currently measuring 158/95.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.8865610032215143
+      },
+      {
+        "claim": "The patient's blood pressure has been high for the last few days.",
+        "supported": false,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.6399606026677553
+      },
+      {
+        "claim": "The patient denies any current red-flag symptoms, including chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion.",
+        "supported": false,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.5845545144771424
+      },
+      {
+        "claim": "The patient reports having a mild headache yesterday that has since resolved.",
+        "supported": true,
+        "bestMatchFact": "Patient reports a mild headache yesterday.",
+        "similarityScore": 0.8484372918767985
+      },
+      {
+        "claim": "The patient's medical history includes Lisinopril.",
+        "supported": true,
+        "bestMatchFact": "Patient is on Lisinopril.",
+        "similarityScore": 0.7953053411022347
+      },
+      {
+        "claim": "The patient is taking Lisinopril as directed without any missed doses.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of Lisinopril.",
+        "similarityScore": 0.876828210899302
+      },
+      {
+        "claim": "The patient's typical blood pressure is usually in the 130s.",
+        "supported": true,
+        "bestMatchFact": "Patient's blood pressure reading is 158/95.",
+        "similarityScore": 0.7072221725533091
+      },
+      {
+        "claim": "The patient is advised to follow up with their primary care physician within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.8578703515349976
+      },
+      {
+        "claim": "The patient is provided with home care advice and precautions for emergency room evaluation if necessary.",
+        "supported": false,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.5341584094585397
+      },
+      {
+        "claim": "The patient's condition does not appear to require immediate emergency attention.",
+        "supported": false,
+        "bestMatchFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "similarityScore": 0.467793535137184
+      }
+    ],
+    "totalClaims": 11,
+    "unsupportedClaims": 4,
+    "hallucinationRate": 0.36363636363636365,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure as chief complaint.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient presents with a chief complaint of elevated blood pressure.",
+        "similarityScore": 0.821449847704667
+      },
+      {
+        "groundTruthFact": "Patient's blood pressure reading is 158/95.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient's blood pressure is currently measuring 158/95.",
+        "similarityScore": 0.8865610032215143
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies any current red-flag symptoms, including chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion.",
+        "similarityScore": 0.5845545144771424
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies any current red-flag symptoms, including chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion.",
+        "similarityScore": 0.5837546005759835
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient reports having a mild headache yesterday that has since resolved.",
+        "similarityScore": 0.6200461190426222
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies any current red-flag symptoms, including chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion.",
+        "similarityScore": 0.5582772555389288
+      },
+      {
+        "groundTruthFact": "Patient denies weakness on one side.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies any current red-flag symptoms, including chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion.",
+        "similarityScore": 0.5608642081894554
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient denies any current red-flag symptoms, including chest pain, shortness of breath, severe headache, vision changes, weakness on one side, and confusion.",
+        "similarityScore": 0.5502897630211421
+      },
+      {
+        "groundTruthFact": "Patient reports a mild headache yesterday.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reports having a mild headache yesterday that has since resolved.",
+        "similarityScore": 0.8484372918767985
+      },
+      {
+        "groundTruthFact": "Patient is on Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's medical history includes Lisinopril.",
+        "similarityScore": 0.7953053411022347
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is taking Lisinopril as directed without any missed doses.",
+        "similarityScore": 0.876828210899302
+      },
+      {
+        "groundTruthFact": "Disposition is to see PCP within 72 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The patient is advised to follow up with their primary care physician within 72 hours.",
+        "similarityScore": 0.6393893607728847
+      },
+      {
+        "groundTruthFact": "Patient was advised to follow up with PCP within 72 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The patient is advised to follow up with their primary care physician within 72 hours.",
+        "similarityScore": 0.8578703515349976
+      }
+    ],
+    "totalGroundTruthFacts": 13,
+    "omittedFacts": 7,
+    "omissionRate": 0.5384615384615384,
+    "omissionRateCritical": 0,
+    "omissionRateImportant": 0.7,
+    "omissionRateMinor": 0,
+    "omittedCritical": 0,
+    "omittedImportant": 7,
+    "omittedMinor": 0
+  },
+  "teachingMoment": null
+}

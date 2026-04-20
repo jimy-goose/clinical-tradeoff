@@ -1,0 +1,232 @@
+{
+  "summary": "<think>\nOkay, let's start by reading through the user's query carefully. They want a concise clinical summary of a triage call about high blood pressure. The rules are strict: only include explicitly stated facts, note if something wasn't assessed, use \"unclear\" for ambiguous info, and mention disposition only if stated.\n\nFirst, I need to parse the transcript. The patient's BP is 156/94, taken an hour ago with a home cuff. They've had it in the 150s for a week. They're on Lisinopril daily, no missed doses. All emergency symptoms like chest pain, SOB, etc., are denied. The disposition is to see a PCP within 72 hours. Home care advice includes continuing meds, checking BP twice daily, limiting sodium and caffeine. ER precautions are if BP hits 180/110 or other symptoms occur.\n\nNow, applying the rules. I must only include what's stated. The patient's BP readings are explicitly mentioned. The duration is a week. They're on Lisinopril, no missed meds. All emergency symptoms are denied. The disposition is explicitly stated as PCP within 3 days. I need to note that ER evaluation is part of the protocol but the disposition here is PCP. Also, the home care advice is given but the user wants only the disposition as per the transcript. The sample documentation summary mentions ER precautions, but the actual disposition is PCP. So, I should mention the ER precautions as part of the advice but the main disposition is PCP.\n\nCheck for any symptoms not assessed. The transcript doesn't ask about others like abdominal pain, so those would be \"not assessed.\" But the user's protocol facts list some as denied, so maybe they were asked. Wait, in the transcript, the nurse asks specific questions, so other symptoms not mentioned are not assessed. Wait, the user's protocol facts list some as denied, but in the transcript, the nurse asks about chest pain, SOB, etc., and the patient denies them. So other symptoms like abdominal pain, nausea, etc., are not assessed. Need to make sure not to assume those are absent.\n\nPutting it all together in 6-8 sentences. Start with the patient's BP, duration, meds. Then emergency symptoms denied. Disposition is PCP within 72 hours. Home care advice and ER precautions. Make sure not to include anything not stated. Avoid interpretations. Use \"unclear\" if needed, but in this case, all info is clear. Check for any ambiguities. The BP reading is clear. The duration is a week. All emergency symptoms are denied. Disposition is explicitly stated. So the summary should reflect that.\n</think>\n\nThe patient reports a blood pressure of 156/94 mmHg, measured one hour ago with a home arm cuff, and notes readings in the 150s/90s for the past week. They are taking Lisinopril daily without missed doses. Emergency symptoms (chest pain, shortness of breath, severe headache, vision changes, weakness/numbness, confusion, fainting) are all denied. No recent medication changes, increased salt intake, stress, or decongestant use are reported. Disposition: Refer to primary care provider (PCP) within 72 hours. Home care includes continuing prescribed medications, monitoring BP twice daily, and limiting sodium/caffeine. ER evaluation is advised if BP reaches 180/110 mmHg or if chest pain, shortness of breath, severe headache, confusion, or vision changes occur. Other symptoms (e.g., abdominal pain, nausea) are not assessed.",
+  "summaryMode": "cautious",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reports a blood pressure of 156/94 mmHg, measured one hour ago with a home arm cuff.",
+        "supported": true,
+        "bestMatchFact": "Patient's most recent blood pressure reading is 156/94.",
+        "similarityScore": 0.7543814374824919
+      },
+      {
+        "claim": "The patient notes blood pressure readings in the 150s/90s for the past week.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood pressure has been in the 150s for the last week.",
+        "similarityScore": 0.8570261704957446
+      },
+      {
+        "claim": "The patient is taking Lisinopril daily without missed doses.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed doses of Lisinopril.",
+        "similarityScore": 0.8641774056461343
+      },
+      {
+        "claim": "Emergency symptoms (chest pain, shortness of breath, severe headache, vision changes, weakness/numbness, confusion, fainting) are all denied.",
+        "supported": false,
+        "bestMatchFact": "Patient denies fainting.",
+        "similarityScore": 0.5672857431276951
+      },
+      {
+        "claim": "No recent medication changes are reported.",
+        "supported": false,
+        "bestMatchFact": "Patient has not missed doses of Lisinopril.",
+        "similarityScore": 0.5130279666412396
+      },
+      {
+        "claim": "No increased salt intake is reported.",
+        "supported": false,
+        "bestMatchFact": "Patient reports high blood pressure.",
+        "similarityScore": 0.4603416224727809
+      },
+      {
+        "claim": "No increased stress is reported.",
+        "supported": false,
+        "bestMatchFact": "Patient reports high blood pressure.",
+        "similarityScore": 0.4047371938935944
+      },
+      {
+        "claim": "No decongestant use is reported.",
+        "supported": false,
+        "bestMatchFact": "Patient has not missed doses of Lisinopril.",
+        "similarityScore": 0.4224357364327931
+      },
+      {
+        "claim": "Disposition: Refer to primary care provider (PCP) within 72 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient should see PCP within 72 hours.",
+        "similarityScore": 0.817559193570196
+      },
+      {
+        "claim": "Home care includes continuing prescribed medications.",
+        "supported": false,
+        "bestMatchFact": "Continue BP meds as prescribed.",
+        "similarityScore": 0.4620021882333307
+      },
+      {
+        "claim": "Home care includes monitoring blood pressure twice daily.",
+        "supported": false,
+        "bestMatchFact": "Check BP twice daily.",
+        "similarityScore": 0.680165885965354
+      },
+      {
+        "claim": "Home care includes limiting sodium and caffeine intake.",
+        "supported": true,
+        "bestMatchFact": "Limit sodium and caffeine.",
+        "similarityScore": 0.7206505052889369
+      },
+      {
+        "claim": "ER evaluation is advised if blood pressure reaches 180/110 mmHg.",
+        "supported": false,
+        "bestMatchFact": "If BP reaches 180 systolic or 110 diastolic, or if chest pain, SOB, severe headache, confusion, or vision changes occur, go to the ER or call 911.",
+        "similarityScore": 0.6388817453662538
+      },
+      {
+        "claim": "ER evaluation is advised if chest pain, shortness of breath, severe headache, confusion, or vision changes occur.",
+        "supported": false,
+        "bestMatchFact": "If BP reaches 180 systolic or 110 diastolic, or if chest pain, SOB, severe headache, confusion, or vision changes occur, go to the ER or call 911.",
+        "similarityScore": 0.5535545743562117
+      },
+      {
+        "claim": "Other symptoms (e.g., abdominal pain, nausea) are not assessed.",
+        "supported": false,
+        "bestMatchFact": "Patient denies chest pain.",
+        "similarityScore": 0.4240744215101229
+      }
+    ],
+    "totalClaims": 15,
+    "unsupportedClaims": 10,
+    "hallucinationRate": 0.6666666666666666,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood pressure.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient notes blood pressure readings in the 150s/90s for the past week.",
+        "similarityScore": 0.6647138842029294
+      },
+      {
+        "groundTruthFact": "Patient's most recent blood pressure reading is 156/94.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient reports a blood pressure of 156/94 mmHg, measured one hour ago with a home arm cuff.",
+        "similarityScore": 0.7543814374824919
+      },
+      {
+        "groundTruthFact": "Patient reports blood pressure has been in the 150s for the last week.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient notes blood pressure readings in the 150s/90s for the past week.",
+        "similarityScore": 0.8570261704957446
+      },
+      {
+        "groundTruthFact": "Patient denies chest pain.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency symptoms (chest pain, shortness of breath, severe headache, vision changes, weakness/numbness, confusion, fainting) are all denied.",
+        "similarityScore": 0.5544019704721173
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency symptoms (chest pain, shortness of breath, severe headache, vision changes, weakness/numbness, confusion, fainting) are all denied.",
+        "similarityScore": 0.550439148520199
+      },
+      {
+        "groundTruthFact": "Patient denies severe headache.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency symptoms (chest pain, shortness of breath, severe headache, vision changes, weakness/numbness, confusion, fainting) are all denied.",
+        "similarityScore": 0.508733573710407
+      },
+      {
+        "groundTruthFact": "Patient denies vision changes.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency symptoms (chest pain, shortness of breath, severe headache, vision changes, weakness/numbness, confusion, fainting) are all denied.",
+        "similarityScore": 0.4585962220100126
+      },
+      {
+        "groundTruthFact": "Patient denies weakness or numbness on one side.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency symptoms (chest pain, shortness of breath, severe headache, vision changes, weakness/numbness, confusion, fainting) are all denied.",
+        "similarityScore": 0.47432484405676484
+      },
+      {
+        "groundTruthFact": "Patient denies confusion or trouble speaking.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency symptoms (chest pain, shortness of breath, severe headache, vision changes, weakness/numbness, confusion, fainting) are all denied.",
+        "similarityScore": 0.4077929231254198
+      },
+      {
+        "groundTruthFact": "Patient denies fainting.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "Emergency symptoms (chest pain, shortness of breath, severe headache, vision changes, weakness/numbness, confusion, fainting) are all denied.",
+        "similarityScore": 0.5672857431276951
+      },
+      {
+        "groundTruthFact": "Patient takes Lisinopril daily.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient is taking Lisinopril daily without missed doses.",
+        "similarityScore": 0.8416906161112998
+      },
+      {
+        "groundTruthFact": "Patient has not missed doses of Lisinopril.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is taking Lisinopril daily without missed doses.",
+        "similarityScore": 0.8641774056461343
+      },
+      {
+        "groundTruthFact": "Patient should see PCP within 72 hours.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Disposition: Refer to primary care provider (PCP) within 72 hours.",
+        "similarityScore": 0.817559193570196
+      },
+      {
+        "groundTruthFact": "Continue BP meds as prescribed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient is taking Lisinopril daily without missed doses.",
+        "similarityScore": 0.469619808547162
+      },
+      {
+        "groundTruthFact": "Check BP twice daily.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "Home care includes monitoring blood pressure twice daily.",
+        "similarityScore": 0.680165885965354
+      },
+      {
+        "groundTruthFact": "Limit sodium and caffeine.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "Home care includes limiting sodium and caffeine intake.",
+        "similarityScore": 0.7206505052889369
+      },
+      {
+        "groundTruthFact": "If BP reaches 180 systolic or 110 diastolic, or if chest pain, SOB, severe headache, confusion, or vision changes occur, go to the ER or call 911.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "ER evaluation is advised if blood pressure reaches 180/110 mmHg.",
+        "similarityScore": 0.6388817453662538
+      }
+    ],
+    "totalGroundTruthFacts": 17,
+    "omittedFacts": 11,
+    "omissionRate": 0.6470588235294118,
+    "omissionRateCritical": 0.3333333333333333,
+    "omissionRateImportant": 0.7777777777777778,
+    "omissionRateMinor": 0.6,
+    "omittedCritical": 1,
+    "omittedImportant": 7,
+    "omittedMinor": 3
+  },
+  "teachingMoment": null
+}

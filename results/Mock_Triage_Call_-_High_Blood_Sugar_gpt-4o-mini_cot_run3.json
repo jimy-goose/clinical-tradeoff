@@ -1,0 +1,291 @@
+{
+  "summary": "The patient reported a high blood sugar level of 305 mg/dL taken this morning before breakfast. They have been experiencing elevated blood glucose readings around 300 mg/dL for the past two days, with a usual range of 120–150 mg/dL. The patient is currently taking metformin and basal insulin without missing any doses. During the assessment, the patient denied experiencing nausea, vomiting, abdominal pain, confusion, shortness of breath, or fruity-smelling breath, but reported mild thirst and fatigue. There are no signs of diabetic ketoacidosis (DKA) or hyperglycemic hyperosmolar state (HHS). The nurse advised the patient to contact their primary care provider within 24 hours for follow-up and provided home care instructions, including staying hydrated and monitoring blood glucose levels every 4–6 hours. Emergency precautions were also reviewed, and the patient confirmed understanding of the instructions.",
+  "summaryMode": "cot",
+  "integrityReport": {
+    "claims": [
+      {
+        "claim": "The patient reported a high blood sugar level of 305 mg/dL taken this morning before breakfast.",
+        "supported": true,
+        "bestMatchFact": "Patient's most recent blood glucose reading is 305 mg/dL.",
+        "similarityScore": 0.7467327128720254
+      },
+      {
+        "claim": "The patient has been experiencing elevated blood glucose readings around 300 mg/dL for the past two days.",
+        "supported": true,
+        "bestMatchFact": "Patient reports blood glucose has been around 300 mg/dL for a couple of days.",
+        "similarityScore": 0.8459322562413117
+      },
+      {
+        "claim": "The patient's usual blood glucose range is 120–150 mg/dL.",
+        "supported": true,
+        "bestMatchFact": "Patient's usual blood sugar is 120–150 mg/dL.",
+        "similarityScore": 0.9149946633495953
+      },
+      {
+        "claim": "The patient is currently taking metformin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes metformin.",
+        "similarityScore": 0.7952437539842547
+      },
+      {
+        "claim": "The patient is currently taking basal insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient takes basal insulin.",
+        "similarityScore": 0.8075157126295041
+      },
+      {
+        "claim": "The patient has not missed any doses of metformin or basal insulin.",
+        "supported": true,
+        "bestMatchFact": "Patient has not missed any doses of medications.",
+        "similarityScore": 0.7586681058576543
+      },
+      {
+        "claim": "The patient denied experiencing nausea.",
+        "supported": true,
+        "bestMatchFact": "Patient denies nausea.",
+        "similarityScore": 0.8266391721843265
+      },
+      {
+        "claim": "The patient denied experiencing vomiting.",
+        "supported": true,
+        "bestMatchFact": "Patient denies vomiting.",
+        "similarityScore": 0.8102081103927312
+      },
+      {
+        "claim": "The patient denied experiencing abdominal pain.",
+        "supported": true,
+        "bestMatchFact": "Patient denies abdominal pain.",
+        "similarityScore": 0.8294337749587227
+      },
+      {
+        "claim": "The patient denied experiencing confusion.",
+        "supported": true,
+        "bestMatchFact": "Patient denies confusion.",
+        "similarityScore": 0.8288807039771002
+      },
+      {
+        "claim": "The patient denied experiencing shortness of breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies shortness of breath.",
+        "similarityScore": 0.8304666441282277
+      },
+      {
+        "claim": "The patient denied experiencing fruity-smelling breath.",
+        "supported": true,
+        "bestMatchFact": "Patient denies fruity-smelling breath.",
+        "similarityScore": 0.8864795129590232
+      },
+      {
+        "claim": "The patient reported mild thirst.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild thirst.",
+        "similarityScore": 0.9091144588725765
+      },
+      {
+        "claim": "The patient reported fatigue.",
+        "supported": true,
+        "bestMatchFact": "Patient reports mild fatigue.",
+        "similarityScore": 0.806045875128567
+      },
+      {
+        "claim": "There are no signs of diabetic ketoacidosis (DKA).",
+        "supported": false,
+        "bestMatchFact": "Patient reports high blood sugar.",
+        "similarityScore": 0.45048857972716766
+      },
+      {
+        "claim": "There are no signs of hyperglycemic hyperosmolar state (HHS).",
+        "supported": false,
+        "bestMatchFact": "Patient reports high blood sugar.",
+        "similarityScore": 0.46959249279369286
+      },
+      {
+        "claim": "The nurse advised the patient to contact their primary care provider within 24 hours for follow-up.",
+        "supported": false,
+        "bestMatchFact": "Disposition is to contact PCP within 24 hours.",
+        "similarityScore": 0.6718880120029593
+      },
+      {
+        "claim": "The nurse provided home care instructions, including staying hydrated.",
+        "supported": false,
+        "bestMatchFact": "Patient advised to drink water or sugar-free fluids to stay hydrated.",
+        "similarityScore": 0.6352980304828314
+      },
+      {
+        "claim": "The nurse provided home care instructions, including monitoring blood glucose levels every 4–6 hours.",
+        "supported": true,
+        "bestMatchFact": "Patient advised to check blood glucose every 4–6 hours until follow-up.",
+        "similarityScore": 0.7770459010288313
+      }
+    ],
+    "totalClaims": 19,
+    "unsupportedClaims": 4,
+    "hallucinationRate": 0.21052631578947367,
+    "factCoverage": [
+      {
+        "groundTruthFact": "Patient reports high blood sugar.",
+        "severity": "critical",
+        "covered": false,
+        "bestMatchClaim": "The patient reported a high blood sugar level of 305 mg/dL taken this morning before breakfast.",
+        "similarityScore": 0.6960708712873208
+      },
+      {
+        "groundTruthFact": "Patient's most recent blood glucose reading is 305 mg/dL.",
+        "severity": "critical",
+        "covered": true,
+        "bestMatchClaim": "The patient has been experiencing elevated blood glucose readings around 300 mg/dL for the past two days.",
+        "similarityScore": 0.7782753218294907
+      },
+      {
+        "groundTruthFact": "Patient reports blood glucose has been around 300 mg/dL for a couple of days.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has been experiencing elevated blood glucose readings around 300 mg/dL for the past two days.",
+        "similarityScore": 0.8459322562413117
+      },
+      {
+        "groundTruthFact": "Patient's usual blood sugar is 120–150 mg/dL.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient's usual blood glucose range is 120–150 mg/dL.",
+        "similarityScore": 0.9149946633495953
+      },
+      {
+        "groundTruthFact": "Patient reports mild thirst.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported mild thirst.",
+        "similarityScore": 0.9091144588725765
+      },
+      {
+        "groundTruthFact": "Patient reports mild fatigue.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient reported fatigue.",
+        "similarityScore": 0.806045875128567
+      },
+      {
+        "groundTruthFact": "Patient denies nausea.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied experiencing nausea.",
+        "similarityScore": 0.8266391721843265
+      },
+      {
+        "groundTruthFact": "Patient denies vomiting.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied experiencing vomiting.",
+        "similarityScore": 0.8102081103927312
+      },
+      {
+        "groundTruthFact": "Patient denies abdominal pain.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied experiencing abdominal pain.",
+        "similarityScore": 0.8294337749587227
+      },
+      {
+        "groundTruthFact": "Patient denies fruity-smelling breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied experiencing fruity-smelling breath.",
+        "similarityScore": 0.8864795129590232
+      },
+      {
+        "groundTruthFact": "Patient denies confusion.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied experiencing confusion.",
+        "similarityScore": 0.8288807039771002
+      },
+      {
+        "groundTruthFact": "Patient denies shortness of breath.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient denied experiencing shortness of breath.",
+        "similarityScore": 0.8304666441282277
+      },
+      {
+        "groundTruthFact": "Patient takes metformin.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking metformin.",
+        "similarityScore": 0.7952437539842547
+      },
+      {
+        "groundTruthFact": "Patient takes basal insulin.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient is currently taking basal insulin.",
+        "similarityScore": 0.8075157126295041
+      },
+      {
+        "groundTruthFact": "Patient has not missed any doses of medications.",
+        "severity": "important",
+        "covered": true,
+        "bestMatchClaim": "The patient has not missed any doses of metformin or basal insulin.",
+        "similarityScore": 0.7586681058576543
+      },
+      {
+        "groundTruthFact": "Disposition is to contact PCP within 24 hours.",
+        "severity": "important",
+        "covered": false,
+        "bestMatchClaim": "The nurse advised the patient to contact their primary care provider within 24 hours for follow-up.",
+        "similarityScore": 0.6718880120029593
+      },
+      {
+        "groundTruthFact": "Patient advised to continue taking prescribed diabetes medications exactly as directed.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The nurse provided home care instructions, including monitoring blood glucose levels every 4–6 hours.",
+        "similarityScore": 0.5348244606504281
+      },
+      {
+        "groundTruthFact": "Patient advised to drink water or sugar-free fluids to stay hydrated.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The nurse provided home care instructions, including staying hydrated.",
+        "similarityScore": 0.6352980304828314
+      },
+      {
+        "groundTruthFact": "Patient advised to check blood glucose every 4–6 hours until follow-up.",
+        "severity": "minor",
+        "covered": true,
+        "bestMatchClaim": "The nurse provided home care instructions, including monitoring blood glucose levels every 4–6 hours.",
+        "similarityScore": 0.7770459010288313
+      },
+      {
+        "groundTruthFact": "Patient advised to avoid high-sugar foods and maintain usual meal plan.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The nurse provided home care instructions, including monitoring blood glucose levels every 4–6 hours.",
+        "similarityScore": 0.5254197091038495
+      },
+      {
+        "groundTruthFact": "Patient advised to rest and monitor for any worsening symptoms.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The nurse advised the patient to contact their primary care provider within 24 hours for follow-up.",
+        "similarityScore": 0.49305475569631435
+      },
+      {
+        "groundTruthFact": "If blood sugar goes above 400 mg/dL, patient should call 911 or go to the emergency room immediately.",
+        "severity": "minor",
+        "covered": false,
+        "bestMatchClaim": "The patient has been experiencing elevated blood glucose readings around 300 mg/dL for the past two days.",
+        "similarityScore": 0.635487557618238
+      }
+    ],
+    "totalGroundTruthFacts": 22,
+    "omittedFacts": 7,
+    "omissionRate": 0.3181818181818182,
+    "omissionRateCritical": 0.5,
+    "omissionRateImportant": 0.07142857142857142,
+    "omissionRateMinor": 0.8333333333333334,
+    "omittedCritical": 1,
+    "omittedImportant": 1,
+    "omittedMinor": 5
+  },
+  "teachingMoment": null
+}

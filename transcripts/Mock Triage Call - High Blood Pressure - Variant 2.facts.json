@@ -1,0 +1,86 @@
+[
+  {
+    "fact": "Patient reports high blood pressure.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient's blood pressure is 161/98.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies severe headache.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies vision changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies weakness or numbness on one side.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies confusion or trouble speaking.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies fainting.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies recent medication changes.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies extra salt intake.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies stress.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient denies use of OTC decongestants.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient takes Lisinopril.",
+    "severity": "critical"
+  },
+  {
+    "fact": "Patient has not missed any doses of Lisinopril.",
+    "severity": "important"
+  },
+  {
+    "fact": "Patient's blood pressure readings have been in the 150s to low 160s for several days.",
+    "severity": "important"
+  },
+  {
+    "fact": "Disposition is to see PCP within 72 hours.",
+    "severity": "important"
+  },
+  {
+    "fact": "Home care advice includes continuing medications.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Home care advice includes monitoring blood pressure morning and evening.",
+    "severity": "minor"
+  },
+  {
+    "fact": "Home care advice includes sitting quietly for 5 minutes before checking blood pressure.",
+    "severity": "minor"
+  },
+  {
+    "fact": "ER precaution threshold is blood pressure 180/110 or higher or new chest pain, shortness of breath, severe headache, confusion, vision changes, weakness.",
+    "severity": "minor"
+  }
+]
